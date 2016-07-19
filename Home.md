@@ -1,16 +1,16 @@
-##Welcome To The Hack The Dinos Challenge!
+##Welcome To The Hack The Stacks Challenge!
 
-* [Challenges](https://github.com/amnh/HacktheDinos/wiki/Challenges)
-* [Online Resources And Data Sets](https://github.com/amnh/HacktheDinos/wiki/Online-Resources-And-Data-Sets)
-* [Code of Conduct](https://github.com/amnh/HacktheDinos/blob/master/README.md)
+* [Challenges](https://github.com/amnh/HacktheStacks/wiki/Challenges)
+* [Online Resources And Data Sets](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets)
+* [Code of Conduct](https://github.com/amnh/HacktheStacks/blob/master/README.md)
 
-_**Make sure you have accepted your Github invitation and are on a team in the [HackTheDinos organization](http://github.com/HackTheDinos)! Your repositories MUST all be created in the Hack the Dinos org.**_
+_**Make sure you have accepted your Github invitation and are on a team in the [HackTheStacks organization](http://github.com/HacktheStacks)! Your repositories MUST all be created in the Hack the Stacks org.**_
 
-[**Sign up for the Slack**](http://hackthedinos.herokuapp.com) and join channels related to your challenge / interests. 
+[**Sign up for the Slack**](http://hackthestacks.herokuapp.com) and join channels related to your challenge / interests. 
 
-The **Hack The Dinos** challenge is a 24 hour solution-building event produced by [AMNH's BridgeUp: STEM](http://www.amnh.org/learn-teach/adults/bridgeup-stem), an educational initiative focused on the intersection of computer science and science with an after-school program for high school girls and underrepresented youth.
+The **Hack The Stacks** challenge is a 24 hour solution-building event produced by [AMNH's BridgeUp: STEM](http://www.amnh.org/learn-teach/adults/bridgeup-stem), an educational initiative focused on the intersection of computer science and science with an after-school program for high school girls and underrepresented youth.
 
-The challenge starts on _**Saturday, November 21st at 3:00 p.m.**_ and runs until _**Sunday, November 22nd at 6:00 p.m.**_ Your team will have about 24 hours to build something that solves some (or all!) of a particular problem statement. You may even collaborate with several teams to work on different aspects of the same solution - Hack The Dinos is all about cooperation, not competition. The emphasis is on building working prototypes, not clickable demos; even if your project is incomplete, having a solid foundation to build upon will be a huge step forward for the advancement of paleontology and can benefit museums around the world.
+The challenge starts on _**Saturday, November 18th at X:00 p.m.**_ and runs until _**Sunday, November 20th at 6:00 p.m.**_ Your team will have about YY hours to build something that solves some (or all!) of a particular problem statement. You may even collaborate with several teams to work on different aspects of the same solution - Hack The Stacks is all about cooperation, not competition. The emphasis is on building working prototypes, not clickable demos; even if your project is incomplete, having a solid foundation to build upon will be a huge step forward for the advancement of library science and can benefit museums around the world.
 
 We hope you’ll choose to spend the night with us at the museum -- we’ll have cots and a dedicated sleeping area (just bring your sleeping bag and pillow) if you need your rest -- but if not, _you will be able to exit the museum Saturday night and return at 10:00 a.m. on Sunday_.
 
