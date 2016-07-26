@@ -1,6 +1,20 @@
+### Create Educational Aids that Tell the Story of Natural History
+
+####Background
+
+We're looking for creative ways to visualize paleontological data. A fresh look at existing data can help us discover new ways of thinking about the science of dinosaur study. What can your perspective tell us about the past?
+
+####Solutions
+
+* Show impact of evolution on skeletal structure (for example, with CT scans, fossil skull morphs to modern skull)
+* Relationships between species (ancient and modern)
+* Another example - biogeography, show diversity of species as related to location but on an ancient map instead of a modern one (see Paleobiology for fossils found in U.S. - what if it was mapped to what the continents looked like during the Cretaceous?)
+![](https://github.com/amnh/HacktheDinos/blob/master/images/150moll.jpg)
+
 Background
 
 You hear a lot about the how and what of NASA operations, but very rarely do you hear about the the "why." Tell the “why” of space exploration through the creation of compelling narratives and visualizations of the stories and data from NASA's history.
+
 Challenge Description
 
 Tell the “why” of space exploration through the creation of compelling narratives and visualizations of the stories and data from NASA's history. The best entries will go on the Why Explore Space page.
@@ -18,7 +32,8 @@ The Challenge can cover any topic but some particularly useful ones would be:
     Current research on ISS
     NASA Engagement/Challenge/Competition/Engagement
     Why Humans Should Explore Asteroids
-    Why Humans Should Explore Cis-Lunar SpaceWhy Humans Should Explore the moon
+    Why Humans Should Explore Cis-Lunar Space
+    Why Humans Should Explore the moon
     Why Humans Should Explore Mars
 
 Datasets
