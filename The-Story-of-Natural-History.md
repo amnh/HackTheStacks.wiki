@@ -1,4 +1,4 @@
-### Create Educational Aids that Tell the Story of Natural History
+### Create Educational Aids that Answer the Question: "What is Natural History?"
 
 ####Background
 
