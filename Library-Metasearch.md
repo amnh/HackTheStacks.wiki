@@ -1,4 +1,3 @@
-# **Library Metasearch**
 AKA Dynamic Reference Search Tool (_accepting alternative names!_)
 ### **Background**
 The AMNH library holds an extensive collection of publications and archives. Most of the resources can be found in catalogs available online. Additionally, the Museum’s publications are available in full text in the library’s digital repository. The Digital Special Collections holds thousands of images from digitized photographic negatives, archives and rare books. To support archive materials and primary resources, the library has been creating entity records of museum expeditions and expedition personnel, departments, permanent halls, and temporary exhibitions. These entity records provide general descriptions offering context and sometimes links to related resources in the museum.
