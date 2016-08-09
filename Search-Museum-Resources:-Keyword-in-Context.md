@@ -6,18 +6,19 @@ Unfortunately, the server that this site is running on will be taken down by end
 We need an interface that would allow us to search across library resources based on keywords and provide browsable “snippets” of information.  The user can then choose to look at the full document(s) based on these “snippet views” This is a more granular search than the “Dynamic Reference Search” challenge.
 
 ## Wish list
-* Dynamic
-* * We want this tool to access the live versions of existing databases (Omeka DSPACE, Central Archive) For Central * * * * * Archive where would cards live?
-* * We want this to be created in a way that is extensible so we can add resources (ie DAM archival resources such as press releases, correspondence)
-* Visual
-* * Display snippets of information with a link to expand
-* * User-friendly display (mobile-friendly?)
-* * Designed to be visually appealing, organizing a lot of information that is easy to read and navigate
-* * * Ideally a results page would display a list of relevant publications with a snippet of the search term in context for a user to browse without having to open a separate document.
-* Search / Browse
-* * Provide facets to allow user to narrow search to one collection (ie Annual Reports) or multiple collections (ie Annual Reports and Natural History).
-* * Autocomplete search queries based on authorities as in current Central archive search.
-* Privacy
-* * Have levels of access for public, internal museum, library staff use -- needed for certain databases (Central Archives)
-* Tracking? Analytics?
-* Might we feed this info to Biki Wiki? http://lbry-web-003.amnh.org/museum/annual_reports/sorted?m=r&srch=boas
+### Dynamic
+* We want this tool to access the live versions of existing databases (Omeka DSPACE, Central Archive) For Central * * * * * Archive where would cards live?
+* We want this to be created in a way that is extensible so we can add resources (ie DAM archival resources such as press releases, correspondence)
+### Visual
+* Display snippets of information with a link to expand
+* User-friendly display (mobile-friendly?)
+* Designed to be visually appealing, organizing a lot of information that is easy to read and navigate
+* * Ideally a results page would display a list of relevant publications with a snippet of the search term in context for a user to browse without having to open a separate document.
+### Search / Browse
+* Provide facets to allow user to narrow search to one collection (ie Annual Reports) or multiple collections (ie Annual Reports and Natural History).
+* Autocomplete search queries based on authorities as in current Central archive search.
+### Privacy
+* Have levels of access for public, internal museum, library staff use -- needed for certain databases (Central Archives)
+### Tracking? Analytics?
+### Might we feed this info to Biki Wiki?
+* [http://lbry-web-003.amnh.org/museum/annual_reports/sorted?m=r&srch=boas](http://lbry-web-003.amnh.org/museum/annual_reports/sorted?m=r&srch=boas)
