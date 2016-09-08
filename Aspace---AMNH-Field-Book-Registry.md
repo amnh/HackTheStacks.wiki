@@ -1,11 +1,14 @@
-Need to develop interfaces for ASpace
+**Developing an AMNH Field Book Registry interface for ArchivesSpace**
 
-A tool to track/manage the lifecycle of a field book no matter where it’s held or how it’s shared over time. Also a way to communicate access restrictions. To be used museum wide regardless of who owns them, or the format that the field notes are in (hard copy, electronic, bound v.s. loose sheets, photographs, video etc…)
+A tool to track/manage the lifecycle of a field book no matter where it’s held or how it’s shared over time. Also a way to communicate access restrictions. To be used museum-wide regardless of who owns them, or the format that the field notes are in (hard copy, electronic, bound v.s. loose sheets, photographs, video etc…)
 
-Problem:  Need a way to track field notes in the museum as they are identified, cataloged, scanned and made available online. There is no easy way to track these assets, there are many of them in the museum and they will always be important. Tool for historical and current field notes?
+Problem:  
+Need a way to track field notes in the museum as they are identified, cataloged, scanned and made available online. There is no easy way to track these assets, there are many of them in the museum and they will always be important. Tool for historical and current field notes?
 
-Challenge: To create a tool that would allow the museum to track field books no matter the format/ volume or location. Answering questions such as: Has it been digitized? Is it in our collection in the library? In our catalog? In an archive collection? Is it in the department? A staff person’s office? 
+Challenge: 
+To create a tool that would allow the museum to track field books no matter the format/ volume or location. Answering questions such as: Has it been digitized? Is it in our collection in the library? In our catalog? In an archive collection? Is it in the department? A staff person’s office? 
 Audience: internal museum and scientific staff
+
 Data Available: 
 Library catalog
 Department inventories
@@ -17,4 +20,5 @@ Field books primary source items or sometimes collections of items that straddle
 This would allow for tracking actions or maybe work that’s been done with them in the library without forcing our databases/tools to do things they were not meant to do. We can not create item level records in our catalog and when you digitize you ideally need an item level record to connect the digital object to.
 
 Technical Requirements:
+
 Long Term Maintenance and Documentation Needs:
