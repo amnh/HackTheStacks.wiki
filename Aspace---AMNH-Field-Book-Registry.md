@@ -2,7 +2,7 @@
 
 A tool to track/manage the lifecycle of a field book no matter where it’s held or how it’s shared over time. Also a way to communicate access restrictions. To be used museum-wide regardless of who owns them, or the format that the field notes are in (hard copy, electronic, bound v.s. loose sheets, photographs, video etc…)
 
-# Problem
+### # Problem
 Need a way to track field notes in the museum as they are identified, cataloged, scanned and made available online. There is no easy way to track these assets, there are many of them in the museum and they will always be important. Tool for historical and current field notes?
 
 Challenge# 
