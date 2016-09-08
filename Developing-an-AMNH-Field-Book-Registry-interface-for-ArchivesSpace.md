@@ -1,5 +1,3 @@
-### Developing an AMNH Field Book Registry interface for ArchivesSpace
-
 A tool to track/manage the lifecycle of a field book no matter where it’s held or how it’s shared over time. Also a way to communicate access restrictions. To be used museum-wide regardless of who owns them, or the format that the field notes are in (hard copy, electronic, bound v.s. loose sheets, photographs, video etc…)
 
 ### Problem
