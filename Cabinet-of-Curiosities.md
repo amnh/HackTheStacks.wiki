@@ -1,4 +1,5 @@
-Cabinet of Curiosities - Becca
+# Background
+
 “The Museum of the Museum”  or MetaMuseum
  
 Switch meeting to Monday morning and invite DS and MB 1030-12
@@ -9,7 +10,9 @@ The totem is static, we want our tool to be dynamic.
  
 Problem: New Space, books and memorabilia will be displayed but audience will not be able to interact.
  
-Challenge: To create an app or interface that will pull from various internal and public sources to allow the users to learn more and interact with Special Collections objects on display. 
+# Challenge
+
+: To create an app or interface that will pull from various internal and public sources to allow the users to learn more and interact with Special Collections objects on display. 
 
 Hackathon - Let’s use the items in the Reading room as the pilot. Then if it works, we could reuse the solution in the new building.  
 
@@ -23,13 +26,13 @@ Use Cases: Gessner and Sledge
 “Look at other pages of this book…” --BHL or IA
 “Explore other books by this author...”
  
-Audience: Public, interested museum staff (these collections have historically been hidden!)
  
 Background: Memorabilia is often considered the museum of the museum, it tells some of the museum’s story and usually connects with other spaces in the museum.
 
 -Staff does not have time to create exhibit label copy for the items on display. 
 -Allows us to reveal objects in our collection that we would not put on display due to conservation issues. 
 
+# Wish List
  
 Possible User experience:
 View and learn about the objects in the AMNH Special Collections: virtually leaf through a rare book or take a look at a scale model for an exhibition hall (<-- insert other memorabilia object here). Simultaneously read about the object through our resources in AMNH publications, related AMNH archives material and outside resources such as BHL or EOL, IUCN, or explore other related items in the collection.
@@ -80,7 +83,10 @@ Mike: What is your end product and how do you get there?
 
 Might come up with two separate solutions: for Objects, for Rare Books???
 
-Data Available:
+# Audience
+Public, interested museum staff (these collections have historically been hidden!)
+
+# Databases and Resources
 Library Catalog: http://www.amnh.org/our-research/research-library/library-catalog
 Omeka: http://images.library.amnh.org/digital/
 Natural History Mag??: https://archive.org/details/naturalhistorymagazine
