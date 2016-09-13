@@ -8,7 +8,7 @@ Some images are part of collections that have a large amount of historical data 
 
 ## **Challenge**
 
-The Anthropology Collections Database has images of many of the same items for which the Library has images, but with more comprehensive and reliable data.  Many images have specimen numbers and data is then manually verified by catalogers against the Anthropology Database.  Conversely, many Library images do not include specimen numbers, such as items which may be on exhibit or photographed on expedition. Recognize objects and faces and connect data between the Library's Digital Special Collections and the Anthropology Collections Database. Recognizing Specimens and Connecting Data
+ALL BELOW IN PROGRESSThe Anthropology Collections Database has images of many of the same items for which the Library has images, but with more comprehensive and reliable data.  Many images have specimen numbers and data is then manually verified by catalogers against the Anthropology Database.  Conversely, many Library images do not include specimen numbers, such as items which may be on exhibit or photographed on expedition. Recognize objects and faces and connect data between the Library's Digital Special Collections and the Anthropology Collections Database. Recognizing Specimens and Connecting Data
 Need a more automated method to identify ethnology artifacts in images and to verify library data through the Anthropology Collections database when negative sleeve data is incomplete or inaccurate.  
 
 ## **Wish List**
