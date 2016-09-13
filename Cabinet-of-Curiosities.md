@@ -2,7 +2,7 @@
 
 “The Museum of the Museum” or MetaMuseum
  
-The Museum's Library and Special Collections tells the story/history of the museum. We manage rare books, personal paper and research collections, scientific artwork, over a million photos, exhibition tools and objects which tell the story of the creation of the dioramas and displays. Our memorabilia collection is often considered the museum of the museum, like our other special collections it usually connects with other spaces in the museum.
+The Museum's Library and Special Collections tells the story/history of the museum. We manage rare books, personal paper and research collections, over a million photos, scientific artwork, and exhibition tools and objects which tell the story of the creation of the dioramas and displays. Our memorabilia collection is often considered the museum of the museum, like our other special collections it usually connects with other spaces in the museum.
 
 The museum hopes to build a new building and there will be space for a new library reading room and a public space that will allow us to display highlights from our collections. Built in earlier times and charged with mainly supporting the work of the museum scientists, the library has remained somewhat out of sight to the public and a bit of a mystery. 
 **We need some help thinking about different ways to interact with physical space. **
