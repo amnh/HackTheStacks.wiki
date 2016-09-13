@@ -45,7 +45,8 @@ Interacts with the public side of the app which serves up the resources configur
 
 "Interested in more resources??" Link out to Iris’s tool or BHL/IA?
 
-**Other Use Cases to be developed**
+### **Other Use Cases to be developed**
+
 Better interface for looking at digitized objects.
 Use Cases: Gessner and Sledge
 “Look at other pages of this book…” --BHL or IA
@@ -59,7 +60,7 @@ Perry Sledge
 Leverage the EAC records of expeditions
 Catalog records of other objects, items
 
-**Questions**
+### **Questions**
 * Could the user take a pic of an object and then leverage the image to search our resources?
 * Items on display would need: a catalog record, an eac record
 * What about a potential augmented reality app, some other key that allows this kind of access
@@ -75,7 +76,7 @@ Data to Create/Gather:
 ** Create a diagram of use case
 In order to organize by Type/ Format don't we need to make sure our records have this value for this sort of filtering? 
 
-# Databases and Resources
+## Databases and Resources
 Library Catalog: http://www.amnh.org/our-research/research-library/library-catalog
 Omeka: http://images.library.amnh.org/digital/
 Natural History Mag??: https://archive.org/details/naturalhistorymagazine
