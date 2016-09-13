@@ -1,22 +1,17 @@
 All challenge pages are listed below; each challenge's page contains links to datasets and formats or downloads of sample files specifically for the solution to that challenge. Each challenge has several solutions that a team of 5 or more people can work on; there are at least 22+ different solutions to work on - but if you have more ideas for solutions that use the data or achieve the goals of the challenge, please suggest them to Hack The Stacks organizers!
 
-* [**Backyard Expedition App**](https://github.com/amnh/HacktheDinos/wiki/Backyard-Expedition-App): Educational App For Submitting "Backyard Fossils" To The Museum (**4-5 solutions**)
+* [**AMNH API Portal**](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal): A Unified Online Gateway for AMNH APIs (**x-y solutions**)
 
-* [**Bone Explorer**](https://github.com/amnh/HacktheDinos/wiki/Bone-Explorer): A System to Browse and Download CT Scans of Specimens (**4 solutions**)
+* [**AMNH Field Book Registry Interface for ArchivesSpace**](https://github.com/amnh/HackTheStacks/wiki/AMNH-Field-Book-Registry-interface-for-ArchivesSpace): A Tool to Track/Manage the Lifecycle of a Field Book (**4 solutions**)
 
-* [**Build A Brain**](https://github.com/amnh/HacktheDinos/wiki/Build-A-Brain): Automate the Comparing of Image Values to Reverse Engineer Dinosaur Brains (**3-4 solutions**)
+* [**Cabinet of Curiosities**](https://github.com/amnh/HackTheStacks/wiki/Cabinet-of-Curiosities): Use the Museum's Library and Special Collections to Tells the Story/History of the Museum (**3-4 solutions**)
 
-* [**Card Catalog Crowdsourcer**](https://github.com/amnh/HacktheDinos/wiki/Card-Catalog-Crowdsourcer): A System To Enable Transcription Of Card Catalog Entries (**2 solutions**)
+* [**Library Metasearch**](https://github.com/amnh/HackTheStacks/wiki/Library-Metasearch): Create a Unified Interface to Browse All Internal and External Reference Descriptions (**2 solutions**)
 
-* [**Dig Up The Past**](https://github.com/amnh/HacktheDinos/wiki/Dig-Up-The-Past): A System to Transcribe Field Notes from Dinosaur Expeditions (**3 solutions**)
+* [**Museum Time Machine**](https://github.com/amnh/HackTheStacks/wiki/Museum-Time-Machine): Create a User Experience that Virtually "Recreates" the Museum at Various Points in History (**3 solutions**)
 
-* [**Digital Field Book**](https://github.com/amnh/HacktheDinos/wiki/Digital-Field-Book): Create A Mobile App To Aid Paleontologists In Documenting Expeditions (**2 solutions**)
+* [**Search Museum Resources: Keyword in Context**](https://github.com/amnh/HackTheStacks/wiki/Search-Museum-Resources:-Keyword-in-Context): Build an Interface to Keyword Search Across Library Resources and Provide "Snippets" of Search Result with Context (**2 solutions**)
 
-* [**Dino Viz**](https://github.com/amnh/HacktheDinos/wiki/Dino-Viz): Create Visualizations of Dinosaur Data (**As many solutions as needed**)
+* [**The Story of Natural History**](https://github.com/amnh/HackTheStacks/wiki/The-Story-of-Natural-History): Create A Narrative that Answers the Question: "What is Natural History?" (**As many solutions as needed**)
 
-* [**Frick Fossil Finder**](https://github.com/amnh/HacktheDinos/wiki/Frick-Fossil-Finder): Crowdsourcing System To Catalog The World Famous Frick Collection (**2 solutions**)
-
-* [**Paleo Games**](https://github.com/amnh/HacktheDinos/wiki/Paleo-Games): Make Educational Games that Teach Paleo Facts (**As many solutions as needed**)
-
-* [**Trees To Data**](https://github.com/amnh/HacktheDinos/wiki/Trees-To-Data): Convert PDFs of Evolutionary Trees into Data (**2 solutions**)
 
