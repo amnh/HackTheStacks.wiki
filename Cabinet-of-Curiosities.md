@@ -7,6 +7,9 @@ The Museum's Library and Special Collections tells the story/history of the muse
 The museum will be building a new addition soon, there will be space for a new library reading room and a library public space that will allow us to display highlights from our collections. The museum has always had a library, it was part of the founding charter. From the start the library has been charged with mainly supporting the work of the museum scientists, and so has remained somewhat out of sight to the public and therefore a bit of a mystery. 
 **We need some help thinking about different ways to reach this new audience in a dynamic and engaging way. **
 
+## Audience
+Public, interested museum staff (these collections have historically been hidden!)
+
 ## Problem
 * New Space, books and memorabilia will be displayed but audience will not be able to interact.
 * Staff does not have time to create exhibit label copy for the items on display. 
@@ -16,8 +19,7 @@ The museum will be building a new addition soon, there will be space for a new l
 **We need some help thinking about different ways to interact with physical space. **
 To create an app or interface that will pull from various internal and public sources to allow the users to learn more and interact with Special Collections objects on display. 
 
-## Audience
-Public, interested museum staff (these collections have historically been hidden!)
+
 
 ## Wish List
  
