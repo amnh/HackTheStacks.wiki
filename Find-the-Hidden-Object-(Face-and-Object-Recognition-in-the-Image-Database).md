@@ -1,16 +1,18 @@
-Background:
-Digital Special Collections (DSC) is an ongoing effort to provide Museum staff, researchers, and the general public with access to the rich Photographic Collection in the Museum's Library. More than 18,000 images are currently cataloged and public, with more added each week and assigned to 15 named collections, thus far, and a larger general collection. There are images from all of the topics in the natural sciences, including ethnology.  The Photographic Collection chronicles the history of scientific study and exploration by Museum staff around the globe since the Museum's founding in 1869. Images document field work, expeditions, science education, specimens, and exhibition preparation. Cataloging this volume and range of data with standards and controlled vocabularies is a unique and specialized effort within the digitization program.  
+## **Background**
 
-Some images are part of collections that have a large amount of historical data to organize, and some images have no data at all.  In these cases time consuming research must be done by image catalogers. Using clues, such as location or date from the image source, the cataloger goes to the Anthropology database and searches on data available, such as object name, material, culture name, or geographic location, to locate an item.  And for items with a specimen number, cross referencing is done. In both cases, data is then copied into an image record in Digital Special Collections.
+[Digital Special Collections](http://images.library.amnh.org/digital/) (DSC) is an ongoing effort to provide Museum staff, researchers, and the general public with access to the rich Photographic Collection in the Museum's Library of over a million images. More than 18,000 images are currently cataloged and public, with more added each week and assigned to 15 named collections, thus far, and a larger general collection. There are images from all of the topics in the natural sciences including ethnology.  The Photographic Collection chronicles the history of scientific study and exploration by Museum staff around the globe since the Museum's founding in 1869. Images document field work, expeditions, science education, specimens, and exhibition preparation. Cataloging this volume and range of data with standards and controlled vocabularies is a unique and specialized effort within the digitization program.  
 
-Digital Special Collections http://images.library.amnh.org/digital/
-Anthropology Collection database https://anthro.amnh.org/collections
+Some images are part of collections that have a large amount of historical data to organize, and some images have no data at all.  In these cases time consuming research must be done by image catalogers. Using clues, such as location or date from the image source, the cataloger goes to the [Anthropology Collections Database](https://anthro.amnh.org/collections) and searches on data available, such as object name, material, culture name, or geographic location, to locate an item.  And for items with a specimen number, cross referencing is done in the Anthropology database. In both cases, data is verified and/or entered into an image record in Digital Special Collections. In addition to images of specimens, exhibits, and field work, the image collections include many of images of Museum scientists, preparators, artists, and staff. Correctly identifying and naming objects and individuals is an essential task for making images searchable and creating context throughout the Museum's science topics and its history.
 
-Challenge:
+
+
+## **Challenge**
+
 The Anthropology Collections Database has images of many of the same items for which the Library has images, but with more comprehensive and reliable data.  Many images have specimen numbers and data is then manually verified by catalogers against the Anthropology Database.  Conversely, many Library images do not include specimen numbers, such as items which may be on exhibit or photographed on expedition. Recognize objects and faces and connect data between the Library's Digital Special Collections and the Anthropology Collections Database. Recognizing Specimens and Connecting Data
 Need a more automated method to identify ethnology artifacts in images and to verify library data through the Anthropology Collections database when negative sleeve data is incomplete or inaccurate.  
 
-Wish List:
+## **Wish List**
+
 Connect with and pull data from the Anthropology Collections Database into DSC.  
 Connect Anthropology image records with Library images.
 Link to additional resources and possibly provide a Museum location if an item is on exhibit.
