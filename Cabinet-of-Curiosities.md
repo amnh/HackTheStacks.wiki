@@ -71,10 +71,8 @@ Catalog records of other objects, items
 * Want to be sure to provide examples of each of the collection types: a Rare Book, artwork, archives?, memorabilia
 * Let’s use the items in the current library Reading Room for this pilot project. Then if it works, we could reuse the
 solution in the new building.  
-
-Data to Create/Gather:
-** Create a diagram of use case
-In order to organize by Type/ Format don't we need to make sure our records have this value for this sort of filtering? 
+* Create a diagram of use case
+* In order to organize by Type/ Format don't we need to make sure our records have this value for this sort of filtering? 
 
 ## Databases and Resources
 Library Catalog: http://www.amnh.org/our-research/research-library/library-catalog
@@ -86,7 +84,7 @@ Internet Archive: https://archive.org/index.php
 Others for rare books???
 Interactive Collector Table for new building space?
 
-**INSPIRATION:**
+### **INSPIRATION:**
 How does the North American Indian hall Totem Kiosk inform this challenge?
 The totem is static, we want our tool to be dynamic.  
 
@@ -97,7 +95,7 @@ Reach out to exhibitions to see what the tech requirements are for the Digital T
  
 ### Long Term Maintenance and Documentation Needs?
 --------------
-
+Notes: delete...
 Mike: Hackers will only create: App companion to the new physical space
 
 Tool to curate the information for public display interface.
