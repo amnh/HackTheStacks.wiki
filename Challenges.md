@@ -14,4 +14,6 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**Search Museum Resources: Keyword in Context**](https://github.com/amnh/HackTheStacks/wiki/Search-Museum-Resources:-Keyword-in-Context): Build an Interface to Keyword Search Across Library Resources and Provide "Snippets" of Search Result with Context (**2 solutions**) {_Mai Reitmeyer_}
 
+* [**The Evolution of Darwin's Notes**](https://github.com/amnh/HackTheStacks/wiki/The-Evolution-of-Darwins-Notes): Explore Darwin's Own "Torn" Notes on Evolution by Piecing Them Together (**As many solutions as needed**) {__}
+
 * [**The Story of Natural History**](https://github.com/amnh/HackTheStacks/wiki/The-Story-of-Natural-History): Create A Narrative that Answers the Question: "What is Natural History?" (**As many solutions as needed**) {_Mike Caprio_}
