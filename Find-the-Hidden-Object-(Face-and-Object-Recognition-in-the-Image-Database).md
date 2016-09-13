@@ -1,0 +1,60 @@
+Problem 1: Recognizing Specimens and Connecting Data
+Need a more automated method to identify ethnology artifacts in images and to verify library data through the Anthropology Collections database when negative sleeve data is incomplete or inaccurate.  
+
+Background:
+Specimens/Object Recognition:
+  In these cases time consuming research must be done. Using data from the image source, the cataloger goes to the Anthropology database and searches on data available, such as object name, material, culture name, or geographic location, to locate an item.  And for items with a specimen number, cross referencing must be done. In both cases, data is then copied.
+Digital Special Collections http://images.library.amnh.org/digital/
+Anthropology Collection database https://anthro.amnh.org/collections
+
+Challenge:
+The Anthropology Collections Database has images of many of the same items for which the Library has images, but with more comprehensive and reliable data.  Many images have specimen numbers and data is then manually verified by catalogers against the Anthropology Database.  Conversely, many Library images do not include specimen numbers, such as items which may be on exhibit or photographed on expedition.Recognize objects and faces and connect data between the Library's Digital Special Collections and the Anthropology Collections Database.
+
+Wish List:
+Connect with and pull data from the Anthropology Collections Database into DSC.  
+Connect Anthropology image records with Library images.
+Link to additional resources and possibly provide a Museum location if an item is on exhibit.
+Recognize objects for which there is no data and suggest possible matches in regard to object name, material, design, or technique and utilize the data available.
+
+
+Problem 2: Recognizing Individuals
+Need a more automated method to identify individuals associated with the Museum when negative sleeve data is incomplete or inaccurate.
+  
+Background:
+Face Recognition:
+Catalogers are faced with naming individuals in images from science departments, Museum staff, expeditions, and many other individuals for over 150 years of the Museum’s history. Often the individuals are named only by a group caption, with initials, or incorrectly and the data is incomplete in the record.  Following clues, such as years of work, department, or location is time-consuming research.  
+
+Wish List:
+Suggest matches for images of people based on EAC records using data such as image dates, image location, science department, expedition, etc. 
+Utilize this data with face recognition to suggest matches.
+Enable researchers to find portraits of scientists and others associated with the Museum over time, in the field, and within the Museum. 
+Interface for cataloger to utilize data from Anthropology
+An interface for a researcher to link out to other resources as well as get “similar items?”
+ 
+Audience: Librarians, Museum staff, Researchers, and the Public
+  
+Data Available:
+·   	Digital Special Collections http://images.library.amnh.org/digital/
+·   	Anthropology Collection database https://anthro.amnh.org/collections
+and thesaurus https://anthro.amnh.org/thesaurus
+·   	Portraits in Special Collections (would need to be digitized)
+·   	Entity records for people and expeditions.
+·   	Spreadsheets documenting Museum personal names: http://images.library.amnh.org/hiddencollections/wp-content/uploads/2011/12/MASTER_amnhPersons_20140618.pdf
+·   	Spreadsheets documenting Museum expedition terms:
+http://images.library.amnh.org/hiddencollections/wp-content/uploads/2011/12/MASTER_amnhExpeditions_20140618.pdf
+·   	Spreadsheets of Museum department staff over time?
+·   	(EAC records in xEAC forthcoming, via Iris)
+ 
+Similar Tools?
+·   	Blippar.com: Image recognition with related information about the subject of the image.
+·   	https://blippar.com/en/
+·   	ClarifAI
+·   	Crowdsaurus: Created from earlier Hackathon
+·   	Scribe of NYPL
+ 
+Long Term Maintenance and Documentation Needs:
+Periodic reindexing would be necessary to update our image collection with catalog numbers added by Anthropology.
+
+New Field: Last Verified
+ 
+Discover the gaps between our database and the Anthropology database.
