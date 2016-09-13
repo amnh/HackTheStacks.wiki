@@ -2,9 +2,9 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**AMNH API Portal**](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal): A Unified Online Gateway for AMNH APIs (**x-y solutions**) {Jen Cwiok}
 
-* [**AMNH Field Book Registry Interface for ArchivesSpace**](https://github.com/amnh/HackTheStacks/wiki/AMNH-Field-Book-Registry-interface-for-ArchivesSpace): A Tool to Track/Manage the Lifecycle of a Field Book (**4 solutions**) {Rebecca Morgan}
+* [**AMNH Field Book Registry Interface for ArchivesSpace**](https://github.com/amnh/HackTheStacks/wiki/AMNH-Field-Book-Registry-interface-for-ArchivesSpace): A Tool to Track/Manage the Lifecycle of a Field Book (**4 solutions**) {Greg Raml}
 
-* [**Cabinet of Curiosities**](https://github.com/amnh/HackTheStacks/wiki/Cabinet-of-Curiosities): Use the Museum's Library and Special Collections to Tells the Story/History of the Museum (**3-4 solutions**) {}
+* [**Cabinet of Curiosities**](https://github.com/amnh/HackTheStacks/wiki/Cabinet-of-Curiosities): Use the Museum's Library and Special Collections to Tells the Story/History of the Museum (**3-4 solutions**) {Rebecca Morgan}
 
 * [**Library Metasearch**](https://github.com/amnh/HackTheStacks/wiki/Library-Metasearch): Create a Unified Interface to Browse All Internal and External Reference Descriptions (**2 solutions**) {Iris Lee}
 
