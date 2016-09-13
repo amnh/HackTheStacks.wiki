@@ -8,9 +8,8 @@ This is an open-ended design challenge. The only requirement is that your projec
 
 ####Solutions
 
-* An infographic or series of infographics that depicts relationships between the various facets of natural history
+* An interactive, infographic, or series of infographics that depicts relationships between the various aspects of natural history
 * Develop a microsite which highlights one or more areas of impact on society that arise from the study of natural history
-* Create an interactive map of NASA workforce deployments, procurement spending etc.
 
 This Challenge can cover any topic but some particularly useful ones would be:
 
