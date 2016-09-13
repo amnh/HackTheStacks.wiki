@@ -1,4 +1,4 @@
-Wouldn’t it be cool if we could virtually “recreate” the museum from a previous point in history? Museum Time Machine will create a user experience that virtually shows people what the museum looked like and what was exhibited in the past, using images, floor plans, and information from museum publications.
+Wouldn't it be cool if we could virtually "recreate" the museum at various points in history? Museum Time Machine would create a user experience that virtually shows people what the museum has looked like and what was exhibited in the past, using images, floor plans, and information from museum publications.
 
 **Challenge**: To create a user experience that shows people what the museum looked like and what was exhibited in the past. 
 
