@@ -11,8 +11,6 @@ The Anthropology Collections Database has images of many of the same items for w
 
 ## **Wish List**
 
-**Dynamic**
-
 * Connect with and utilize data from the Anthropology Collections Database into DSC.  
 * Connect Anthropology image records with Library images.
 * Link to additional resources and possibly provide a Museum location if an item is on exhibit.
