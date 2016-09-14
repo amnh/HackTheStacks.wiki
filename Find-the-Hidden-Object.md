@@ -33,10 +33,9 @@ Image Catalogers would use the software to then make images more accessible to L
 * [Anthropology Collections Database](https://anthro.amnh.org/collections)
 * Portraits in Special Collections (would need to be digitized)
 * [Museum Personal Names](http://images.library.amnh.org/hiddencollections/wp-content/uploads/2011/12/MASTER_amnhPersons_20140618.pdf)
-* [Expedition Name Spreadsheets](http://images.library.amnh.org/hiddencollections/resources/)
-http://images.library.amnh.org/hiddencollections/wp-content/uploads/2011/12/MASTER_amnhExpeditions_20140618.pdf
-Spreadsheets of Museum department staff over time?
-(EAC records in xEAC forthcoming, via Iris)
+* [Expedition Names](http://images.library.amnh.org/hiddencollections/wp-content/uploads/2011/12/MASTER_amnhExpeditions_20140618.pdf)
+* Spreadsheets of Museum department staff over time? 
+* (EAC records in xEAC forthcoming, via Iris)
  
 
 **Long Term Maintenance and Documentation Needs**
