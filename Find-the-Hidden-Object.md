@@ -29,26 +29,16 @@ Image Catalogers would use the software to then make images more accessible to L
   
 **Data Available**
 
-Digital Special Collections http://images.library.amnh.org/digital/
-Anthropology Collection database https://anthro.amnh.org/collections
-and thesaurus https://anthro.amnh.org/thesaurus
-Portraits in Special Collections (would need to be digitized)
-Entity records for people and expeditions.
-Spreadsheets documenting Museum personal names: http://images.library.amnh.org/hiddencollections/wp-content/uploads/2011/12/MASTER_amnhPersons_20140618.pdf
-
-Spreadsheets documenting Museum expedition terms:
+* [Digital Special Collections](http://images.library.amnh.org/digital/)
+* [Anthropology Collections Database](https://anthro.amnh.org/collections)
+* Portraits in Special Collections (would need to be digitized)
+* [Museum Personal Names](http://images.library.amnh.org/hiddencollections/wp-content/uploads/2011/12/MASTER_amnhPersons_20140618.pdf)
+* [Expedition Name Spreadsheets](http://images.library.amnh.org/hiddencollections/resources/)
 http://images.library.amnh.org/hiddencollections/wp-content/uploads/2011/12/MASTER_amnhExpeditions_20140618.pdf
 Spreadsheets of Museum department staff over time?
 (EAC records in xEAC forthcoming, via Iris)
  
-**Similar Tools?**
 
-·   	Blippar.com: Image recognition with related information about the subject of the image.
-·   	https://blippar.com/en/
-·   	ClarifAI
-·   	Crowdsaurus: Created from earlier Hackathon
-·   	Scribe of NYPL
- 
 **Long Term Maintenance and Documentation Needs**
 * Periodic reindexing would be necessary to update our image collection with catalog numbers added by Anthropology.
 * A new data field would be ideal for enhancing data from other sources at different times.
