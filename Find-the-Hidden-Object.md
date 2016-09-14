@@ -13,44 +13,45 @@ The Anthropology Collections Database has images of many of the same items for w
 
 **Dynamic**
 
-Connect with and pull data from the Anthropology Collections Database into DSC.  
-Connect Anthropology image records with Library images.
-Link to additional resources and possibly provide a Museum location if an item is on exhibit.
-Recognize objects for which there is no data and suggest possible matches in regard to object name, material, design, or technique and utilize the data available.
+* Connect with and utilize data from the Anthropology Collections Database into DSC.  
+* Connect Anthropology image records with Library images.
+* Link to additional resources and possibly provide a Museum location if an item is on exhibit.
+* Recognize objects for which there is no data and suggest possible matches in regard to object name, material, design, or technique and utilize the data available.
+* Suggest matches for images of people based on EAC records using data such as image dates, image location, science department, expedition, etc. 
+* Utilize this data with face recognition to suggest matches in the cataloging interface.
+* Enable researchers to find portraits of scientists and others associated with the Museum over time, in the field, and within the Museum. 
+* Interface for cataloger to utilize data from Anthropology
+* An interface for a researcher to link out to other resources as well as get “similar items?”
  
-
-Suggest matches for images of people based on EAC records using data such as image dates, image location, science department, expedition, etc. 
-Utilize this data with face recognition to suggest matches.
-Enable researchers to find portraits of scientists and others associated with the Museum over time, in the field, and within the Museum. 
-Interface for cataloger to utilize data from Anthropology
-An interface for a researcher to link out to other resources as well as get “similar items?”
- 
-**Audience:** 
+**Audience** 
 
 Image Catalogers would use the software to then make images more accessible to Librarians, Museum staff, Researchers, and the Public.
   
-Data Available:
-·   	Digital Special Collections http://images.library.amnh.org/digital/
-·   	Anthropology Collection database https://anthro.amnh.org/collections
+**Data Available**
+
+Digital Special Collections http://images.library.amnh.org/digital/
+Anthropology Collection database https://anthro.amnh.org/collections
 and thesaurus https://anthro.amnh.org/thesaurus
-·   	Portraits in Special Collections (would need to be digitized)
-·   	Entity records for people and expeditions.
-·   	Spreadsheets documenting Museum personal names: http://images.library.amnh.org/hiddencollections/wp-content/uploads/2011/12/MASTER_amnhPersons_20140618.pdf
-·   	Spreadsheets documenting Museum expedition terms:
+Portraits in Special Collections (would need to be digitized)
+Entity records for people and expeditions.
+Spreadsheets documenting Museum personal names: http://images.library.amnh.org/hiddencollections/wp-content/uploads/2011/12/MASTER_amnhPersons_20140618.pdf
+
+Spreadsheets documenting Museum expedition terms:
 http://images.library.amnh.org/hiddencollections/wp-content/uploads/2011/12/MASTER_amnhExpeditions_20140618.pdf
-·   	Spreadsheets of Museum department staff over time?
-·   	(EAC records in xEAC forthcoming, via Iris)
+Spreadsheets of Museum department staff over time?
+(EAC records in xEAC forthcoming, via Iris)
  
-Similar Tools?
+**Similar Tools?**
+
 ·   	Blippar.com: Image recognition with related information about the subject of the image.
 ·   	https://blippar.com/en/
 ·   	ClarifAI
 ·   	Crowdsaurus: Created from earlier Hackathon
 ·   	Scribe of NYPL
  
-**Long Term Maintenance and Documentation Needs:**
-Periodic reindexing would be necessary to update our image collection with catalog numbers added by Anthropology.
-
-New Field: Last Verified
+**Long Term Maintenance and Documentation Needs**
+* Periodic reindexing would be necessary to update our image collection with catalog numbers added by Anthropology.
+* A new data field would be ideal for enhancing data from other sources at different times.
+   New Field: Last Verified
  
 
