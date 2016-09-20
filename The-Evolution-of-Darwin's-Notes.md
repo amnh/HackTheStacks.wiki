@@ -17,6 +17,7 @@ Names / Number of notebooks?
 * Lines on page
 * Dates of pages
 * Color of pages / fragments
+* Database / image catalog with additional metadata
 * How many types of paper?
 * What is the resolution of images?
 * Handwriting analysis?
