@@ -18,4 +18,4 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**The Story of Natural History**](https://github.com/amnh/HackTheStacks/wiki/The-Story-of-Natural-History): Create A Narrative that Answers the Question: "What is Natural History?" (**As many solutions as needed**) {_Mike Caprio_}
 
-* [**Mine For Specimens**]  {_Matthew Bolin_}
+* [**Mine For Specimens**]() {_Matthew Bolin_}
