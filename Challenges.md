@@ -10,6 +10,8 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**Library Metasearch**](https://github.com/amnh/HackTheStacks/wiki/Library-Metasearch): Create a Unified Interface to Browse All Internal and External Reference Descriptions (**2 solutions**) {_Iris Lee_}
 
+* [**Mine For Specimens**](https://github.com/amnh/HackTheStacks/wiki/Mine-For-Specimens) {_Matthew Bolin_}
+
 * [**Museum Time Machine**](https://github.com/amnh/HackTheStacks/wiki/Museum-Time-Machine): Create a User Experience that Virtually "Recreates" the Museum at Various Points in History (**3 solutions**) {_Tom Baione_}
 
 * [**Search Museum Resources: Keyword in Context**](https://github.com/amnh/HackTheStacks/wiki/Search-Museum-Resources:-Keyword-in-Context): Build an Interface to Keyword Search Across Library Resources and Provide "Snippets" of Search Result with Context (**2 solutions**) {_Mai Reitmeyer_}
@@ -17,5 +19,3 @@ All challenge pages are listed below; each challenge's page contains links to da
 * [**The Evolution of Darwin's Notes**](https://github.com/amnh/HackTheStacks/wiki/The-Evolution-of-Darwins-Notes): Explore Darwin's Own "Torn Out" Notes on Evolution and Piece Them Together (**As many solutions as needed**) {__}
 
 * [**The Story of Natural History**](https://github.com/amnh/HackTheStacks/wiki/The-Story-of-Natural-History): Create A Narrative that Answers the Question: "What is Natural History?" (**As many solutions as needed**) {_Mike Caprio_}
-
-* [**Mine For Specimens**](https://github.com/amnh/HackTheStacks/wiki/Mine-For-Specimens) {_Matthew Bolin_}
