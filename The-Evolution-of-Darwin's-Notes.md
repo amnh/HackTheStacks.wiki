@@ -12,14 +12,14 @@ Excised fragments
 ### Data
 
 Names / Number of notebooks?
-	He would number topics in his books
-	Marginalia
-	Lines on page
-	Dates of pages
-	Color of pages / fragments
-	How many types of paper?
-	What is the resolution of images?
-	Handwriting analysis?
+* He would number topics in his books
+* Marginalia
+* Lines on page
+* Dates of pages
+* Color of pages / fragments
+* How many types of paper?
+* What is the resolution of images?
+* Handwriting analysis?
 
 What is known?
 
