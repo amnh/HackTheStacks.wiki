@@ -1,6 +1,6 @@
-Determine the order of Darwin's thoughts
+## Determine the Order of Darwin's thoughts
 
-When he developed the theory of natural selection - moving from LaMarck to NS
+Discovering Darwin's process of writing and note taking. When he developed the theory of natural selection - show how he moved from LaMarck to natural selection.
 
 Darwin would collect torn strips and file them into portfolios (like manila folders) that were organized by topic
 
@@ -9,9 +9,7 @@ Took 4-5 years to piece together another notebook; editing 4 notebooks, along th
 Excised fragments
 
 
-
-Data
-______
+### Data
 
 Names / Number of notebooks?
 	He would number topics in his books
@@ -28,9 +26,7 @@ What is known?
 What is the format / cataloging scheme for digitized images, data
 
 
-
-Goals
-________
+### Goals
 
 Identify matching pieces (create possible match data)
 
