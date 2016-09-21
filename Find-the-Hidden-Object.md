@@ -40,5 +40,6 @@ Image Catalogers would use the software to then make images more accessible to L
 * Periodic reindexing would be necessary to update our image collection with catalog numbers added by Anthropology.
 * A new data field would be ideal for enhancing data from other sources at different times.
    New Field: Last Verified
- 
 
+**Online Resources** 
+* Google Vision API - https://cloud.google.com/vision/
