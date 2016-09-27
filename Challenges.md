@@ -14,7 +14,7 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**Museum Time Machine**](https://github.com/amnh/HackTheStacks/wiki/Museum-Time-Machine): Create a User Experience that Virtually "Recreates" the Museum at Various Points in History (**3 solutions**) {_Tom Baione_} **{Enhancing Education}**
 
-* [**Snippet Search**](https://github.com/amnh/HackTheStacks/wiki/Snippet-Search): Build an Interface to Keyword Search Across Library Resources and Provide "Snippets" of Search Result with Context (**2 solutions**) {_Mai Reitmeyer_} **{Improving AMNH Research}**
+* [**Snippet Search**](https://github.com/amnh/HackTheStacks/wiki/Snippet-Search): Build an Interface to Add Context to Keyword Searches Across Library Resources and Provide "Snippets" with Search Results (**2 solutions**) {_Mai Reitmeyer_} **{Improving AMNH Research}**
 
 * [**The Evolution of Darwin's Notes**](https://github.com/amnh/HackTheStacks/wiki/The-Evolution-of-Darwins-Notes): Explore Darwin's Own "Excised" Notes on Evolution and Piece Them Together (**As many solutions as needed**) {_David Kohn_} **{Enhancing Education}**
 
