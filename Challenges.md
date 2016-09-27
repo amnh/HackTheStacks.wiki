@@ -10,7 +10,7 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**Library Metasearch**](https://github.com/amnh/HackTheStacks/wiki/Library-Metasearch): Create a Unified Interface to Browse All Internal and External Reference Descriptions ("Instant Answers") (**2 solutions**) {_Iris Lee_} **{Expanding Public Access}**
 
-* [**Mine For Specimens**](https://github.com/amnh/HackTheStacks/wiki/Mine-For-Specimens) {_Matthew Bolin_} **{Improving AMNH Research}**
+* [**Mine For Specimens**](https://github.com/amnh/HackTheStacks/wiki/Mine-For-Specimens): Discover and Dynamically Create Reference Links Between Publications and Catalogued Specimens {_Matthew Bolin_} **{Improving AMNH Research}**
 
 * [**Museum Time Machine**](https://github.com/amnh/HackTheStacks/wiki/Museum-Time-Machine): Create a User Experience that Virtually "Recreates" the Museum at Various Points in History (**3 solutions**) {_Tom Baione_} **{Enhancing Education}**
 
