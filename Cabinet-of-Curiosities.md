@@ -75,14 +75,13 @@ solution in the new building.
 * In order to organize by Type/ Format don't we need to make sure our records have this value for this sort of filtering? 
 
 ## Databases and Resources
-Library Catalog: http://www.amnh.org/our-research/research-library/library-catalog
-Omeka: http://images.library.amnh.org/digital/
-Natural History Mag??: https://archive.org/details/naturalhistorymagazine
-BHL:http://www.biodiversitylibrary.org/
-https://biodivlib.wikispaces.com/Developer+Tools+and+API
-Internet Archive: https://archive.org/index.php
-Others for rare books???
-Interactive Collector Table for new building space?
+* Library Catalog: http://www.amnh.org/our-research/research-library/library-catalog
+* Omeka: http://images.library.amnh.org/digital/
+* Natural History Mag??: https://archive.org/details/naturalhistorymagazine
+* BHL: http://www.biodiversitylibrary.org/, https://biodivlib.wikispaces.com/Developer+Tools+and+API
+* Internet Archive: https://archive.org/index.php
+* Others for rare books???
+* Interactive Collector Table for new building space?
 
 ### **INSPIRATION:**
 How does the North American Indian hall Totem Kiosk inform this challenge?
