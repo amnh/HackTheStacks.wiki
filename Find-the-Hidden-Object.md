@@ -43,3 +43,4 @@ Image Catalogers would use the software to then make images more accessible to L
 
 **Online Resources** 
 * Google Vision API - https://cloud.google.com/vision/
+* Facebook DeepMask and SharpMask - https://github.com/facebookresearch/deepmask
