@@ -2,13 +2,13 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**AMNH API Portal**](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal): A Unified Online Gateway for AMNH APIs (**x-y solutions**) {_Jen Cwiok_} **{Expanding Public Access}**
 
-* [**AMNH Field Book Registry Interface for ArchivesSpace**](https://github.com/amnh/HackTheStacks/wiki/AMNH-Field-Book-Registry-interface-for-ArchivesSpace): A Tool to Track/Manage the Lifecycle of a Field Book (**4 solutions**) {_Greg Raml_} **{Improving AMNH Research}**
+* [**AMNH Field Book Registry Interface for ArchivesSpace**](https://github.com/amnh/HackTheStacks/wiki/AMNH-Field-Book-Registry-interface-for-ArchivesSpace): A Tool to Track/Manage the Lifecycle of Field Books and Ancillary Materials (**4 solutions**) {_Greg Raml_} **{Improving AMNH Research}**
 
-* [**Cabinet of Curiosities**](https://github.com/amnh/HackTheStacks/wiki/Cabinet-of-Curiosities): Use the Museum's Library and Special Collections to Tells the Story/History of the Museum (**3-4 solutions**) {_Rebecca Morgan_} **{Expanding Public Access}**
+* [**Cabinet of Curiosities**](https://github.com/amnh/HackTheStacks/wiki/Cabinet-of-Curiosities): Use the Museum's Library and Special Collections to Tell the Story/History of the Museum (**3-4 solutions**) {_Rebecca Morgan_} **{Expanding Public Access}**
 
 * [**Find the Hidden Object**](https://github.com/amnh/HackTheStacks/wiki/Find-the-Hidden-Object): Use Facial and Object Recognition to Tag Images with Richer Metadata (**3-4 solutions**) {_Stacy Schiff_} **{Improving AMNH Research}**
 
-* [**Library Metasearch**](https://github.com/amnh/HackTheStacks/wiki/Library-Metasearch): Create a Unified Interface to Browse All Internal and External Reference Descriptions (**2 solutions**) {_Iris Lee_} **{Expanding Public Access}**
+* [**Library Metasearch**](https://github.com/amnh/HackTheStacks/wiki/Library-Metasearch): Create a Unified Interface to Browse All Internal and External Reference Descriptions ("Instant Answers") (**2 solutions**) {_Iris Lee_} **{Expanding Public Access}**
 
 * [**Mine For Specimens**](https://github.com/amnh/HackTheStacks/wiki/Mine-For-Specimens) {_Matthew Bolin_} **{Improving AMNH Research}**
 
