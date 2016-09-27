@@ -1,12 +1,15 @@
-##Problem: Currently there is no easy way to link AMNH science publications to specimens in our research collections. We would like a solution to dynamically create bibliography that would match references to publications to specimen numbers in our collection database (KE EMu - http://kesoftware.com/).
+## Problem: 
+Currently there is no easy way to link AMNH science publications to specimens in our research collections. We would like a solution to dynamically create bibliography that would match references to publications to specimen numbers in our collection database (KE EMu - http://kesoftware.com/).
 
-##Challenge: 
+## Challenge: 
 1) Extract specimen numbers/names from digitized Scientific Publications(http://digitallibrary.amnh.org/handle/2246/5) and match them to corresponding numbers/names in collections databases and output a bibliography in XML format that could be imported into KE Emu.
 2) Extract jpegs labeled with specimen numbers/names from digitized Scientific Publications(http://digitallibrary.amnh.org/handle/2246/5)
 
-##Audience: Scientific staff, researchers, interested public
+## Audience: 
+Scientific staff, researchers, interested public
 
-#Resources: SciPubs in DSpace, Science databases online
+## Resources: 
+SciPubs in DSpace, Science databases online
 http://digitallibrary.amnh.org/handle/2246/5 
 http://sci-web-001.amnh.org/db/emuwebamnh/index.php 
 http://research.amnh.org/iz/types_db/
