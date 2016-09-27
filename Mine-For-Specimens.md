@@ -9,14 +9,14 @@ Currently there is no easy way to link AMNH science publications to specimens in
 Scientific staff, researchers, interested public
 
 ## Resources: 
--SciPubs in DSpace, Science databases online
--http://digitallibrary.amnh.org/handle/2246/5 
--http://sci-web-001.amnh.org/db/emuwebamnh/index.php 
--http://research.amnh.org/iz/types_db/
--http://research.amnh.org/paleontology/search.php
--http://kesoftware.com
+- SciPubs in DSpace, Science databases online
+- http://digitallibrary.amnh.org/handle/2246/5 
+- http://sci-web-001.amnh.org/db/emuwebamnh/index.php 
+- http://research.amnh.org/iz/types_db/
+- http://research.amnh.org/paleontology/search.php
+- http://kesoftware.com
 
--Deep Dive, Stanford
--Biodiversity Heritage Library API: “The first version of the API was limited to data related to scientific names found in the BHL collection; version 2 adds access to title, author, volume, and page information.” http://biodivlib.wikispaces.com/Developer+Tools+and+API
+- Deep Dive, Stanford
+- Biodiversity Heritage Library API: “The first version of the API was limited to data related to scientific names found in the BHL collection; version 2 adds access to title, author, volume, and page information.” http://biodivlib.wikispaces.com/Developer+Tools+and+API
 
--Text Mining Museum Specimen IDs - http://rossmounce.co.uk/2015/05/19/text-mining-for-museum-specimen-identifiers/
+- Text Mining Museum Specimen IDs - http://rossmounce.co.uk/2015/05/19/text-mining-for-museum-specimen-identifiers/
