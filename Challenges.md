@@ -1,21 +1,21 @@
 All challenge pages are listed below; each challenge's page contains links to datasets and formats or downloads of sample files specifically for the solution to that challenge. Each challenge has several solutions that a team of 5 or more people can work on; there are at least 22+ different solutions to work on - but if you have more ideas for solutions that use the data or achieve the goals of the challenge, please suggest them to Hack The Stacks organizers! Each of these challenges has a goal of expanding public access, improving AMNH research, or enhancing education.
 
-* [**AMNH API Portal**](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal): A Unified Online Gateway for AMNH APIs (**x-y solutions**) {_Jen Cwiok_} **{Expanding Public Access}**
+* [**AMNH API Portal**](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal): A Unified Online Gateway for AMNH APIs (**x-y solutions**) {_Jen Cwiok_} **_{Expanding Public Access}_**
 
-* [**AMNH Field Book Registry Interface for ArchivesSpace**](https://github.com/amnh/HackTheStacks/wiki/AMNH-Field-Book-Registry-interface-for-ArchivesSpace): A Tool to Track/Manage the Lifecycle of Field Books and Ancillary Materials (**4 solutions**) {_Greg Raml_} **{Improving AMNH Research}**
+* [**AMNH Field Book Registry Interface for ArchivesSpace**](https://github.com/amnh/HackTheStacks/wiki/AMNH-Field-Book-Registry-interface-for-ArchivesSpace): A Tool to Track/Manage the Lifecycle of Field Books and Ancillary Materials (**4 solutions**) {_Greg Raml_} **_{Improving AMNH Research}_**
 
-* [**Cabinet of Curiosities**](https://github.com/amnh/HackTheStacks/wiki/Cabinet-of-Curiosities): Use the Museum's Library and Special Collections to Tell the Story/History of the Museum (**3-4 solutions**) {_Rebecca Morgan_} **{Expanding Public Access}**
+* [**Cabinet of Curiosities**](https://github.com/amnh/HackTheStacks/wiki/Cabinet-of-Curiosities): Use the Museum's Library and Special Collections to Tell the Story/History of the Museum (**3-4 solutions**) {_Rebecca Morgan_} **_{Expanding Public Access}_**
 
-* [**Find the Hidden Object**](https://github.com/amnh/HackTheStacks/wiki/Find-the-Hidden-Object): Use Facial and Object Recognition to Tag Images with Richer Metadata (**3-4 solutions**) {_Stacy Schiff_} **{Improving AMNH Research}**
+* [**Find the Hidden Object**](https://github.com/amnh/HackTheStacks/wiki/Find-the-Hidden-Object): Use Facial and Object Recognition to Tag Images with Richer Metadata (**3-4 solutions**) {_Stacy Schiff_} **_{Improving AMNH Research}_**
 
-* [**Library Metasearch**](https://github.com/amnh/HackTheStacks/wiki/Library-Metasearch): Create a Unified Interface to Browse All Internal and External Reference Descriptions ("Instant Answers") (**2 solutions**) {_Iris Lee_} **{Expanding Public Access}**
+* [**Library Metasearch**](https://github.com/amnh/HackTheStacks/wiki/Library-Metasearch): Create a Unified Interface to Browse All Internal and External Reference Descriptions ("Instant Answers") (**2 solutions**) {_Iris Lee_} **_{Expanding Public Access}_**
 
-* [**Mine For Specimens**](https://github.com/amnh/HackTheStacks/wiki/Mine-For-Specimens): Discover and Dynamically Create Reference Links Between Publications and Catalogued Specimens {_Matthew Bolin_} **{Improving AMNH Research}**
+* [**Mine For Specimens**](https://github.com/amnh/HackTheStacks/wiki/Mine-For-Specimens): Discover and Dynamically Create Reference Links Between Publications and Catalogued Specimens {_Matthew Bolin_} **_{Improving AMNH Research}_**
 
-* [**Museum Time Machine**](https://github.com/amnh/HackTheStacks/wiki/Museum-Time-Machine): Create a User Experience that Virtually "Recreates" the Museum at Various Points in History (**3 solutions**) {_Tom Baione_} **{Enhancing Education}**
+* [**Museum Time Machine**](https://github.com/amnh/HackTheStacks/wiki/Museum-Time-Machine): Create a User Experience that Virtually "Recreates" the Museum at Various Points in History (**3 solutions**) {_Tom Baione_} **_{Enhancing Education}_**
 
-* [**Snippet Search**](https://github.com/amnh/HackTheStacks/wiki/Snippet-Search): Build an Interface to Add Context to Keyword Searches Across Library Resources and Provide "Snippets" with Search Results (**2 solutions**) {_Mai Reitmeyer_} **{Improving AMNH Research}**
+* [**Snippet Search**](https://github.com/amnh/HackTheStacks/wiki/Snippet-Search): Build an Interface to Add Context to Keyword Searches Across Library Resources and Provide "Snippets" with Search Results (**2 solutions**) {_Mai Reitmeyer_} **_{Improving AMNH Research}_**
 
-* [**The Evolution of Darwin's Notes**](https://github.com/amnh/HackTheStacks/wiki/The-Evolution-of-Darwins-Notes): Explore Darwin's Own "Excised" Notes on Evolution and Piece Them Together (**As many solutions as needed**) {_David Kohn_} **{Enhancing Education}**
+* [**The Evolution of Darwin's Notes**](https://github.com/amnh/HackTheStacks/wiki/The-Evolution-of-Darwins-Notes): Explore Darwin's Own "Excised" Notes on Evolution and Piece Them Together (**As many solutions as needed**) {_David Kohn_} **_{Enhancing Education}_**
 
-* [**The Story of Natural History**](https://github.com/amnh/HackTheStacks/wiki/The-Story-of-Natural-History): Create A Narrative that Answers the Question: "What is Natural History?" (**As many solutions as needed**) {_Mike Caprio_} **{Enhancing Education}**
+* [**The Story of Natural History**](https://github.com/amnh/HackTheStacks/wiki/The-Story-of-Natural-History): Create A Narrative that Answers the Question: "What is Natural History?" (**As many solutions as needed**) {_Mike Caprio_} **_{Enhancing Education}_**
