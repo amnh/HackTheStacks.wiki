@@ -61,3 +61,22 @@ Note: This tool will help users find a broad range of library holdings when doin
 [SNAC, International cooperative for entities] (http://socialarchive.iath.virginia.edu/snac/search)
 
 Future DAM: digitized material, including images and documents
+
+
+***
+
+# Cross-search: Sharing Vocabs -- name ???
+
+A centralized tool for controlled vocabularies used in the AMNH Library, then expanded to serve the wider museum. Consistency is key when creating useful metadata. 
+
+### **Types of Ontologies**
+* Persons
+* Corporations
+* Subject headings
+* Format
+* Titles (variant titles)
+* Geographical location
+* Roles
+* Location of material (local)
+
+
