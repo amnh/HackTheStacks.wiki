@@ -67,9 +67,9 @@ Future DAM: digitized material, including images and documents
 
 # Cross-search: Sharing Vocabs -- Snappy Name? 
 
-Consistency is the key to creating useful metadata. [need an example here... Mississippi River? Mark Twain?] 
+Consistency is the key to creating useful metadata. Applying controlled terms to resources will allow for better discovery potential. 
 
-We need a centralized tool for controlled vocabularies used in the museum: to share locally controlled names and pull controlled names from trusted sources such as the Library of Congress. This app will allow the Library to share and update controlled vocabularies with other departments in the museum. Applying controlled terms to resources will allow for better discovery potential. (Maybe a thesaurus can be built into this with synonyms of variant or alternative names added?)
+We need a centralized tool for controlled vocabularies used in the museum: to share locally controlled names and pull controlled names from trusted sources such as the Library of Congress. This app will allow the Library to share and update terms with other departments in the museum. Synonyms of variant or alternative terms should also be searchable but directed to the controlled term.
 
 ### **Types of Ontologies**
 * Persons
@@ -84,8 +84,10 @@ We need a centralized tool for controlled vocabularies used in the museum: to sh
 ### **Sources**
 [Library of Congress] (http://id.loc.gov/)
 * persons, corporations, subject headings, format, titles, geographic locations, roles
+
 [Getty, Thesaurus of Geographic Names] (http://www.getty.edu/research/tools/vocabularies/tgn/)
 * geographic locations
+
 Local lists
 * persons, corporations, location of material, and anything else that does not have an authority
 
