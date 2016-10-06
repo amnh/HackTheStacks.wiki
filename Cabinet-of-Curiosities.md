@@ -1,4 +1,4 @@
-> ###Use the Museum's Library and Special Collections to Tell the Story/History of the Museum
+> ####Use the Museum's Library and Special Collections to Tell the Story/History of the Museum
 
 ##Background
 
