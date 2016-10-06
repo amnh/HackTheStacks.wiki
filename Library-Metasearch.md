@@ -44,28 +44,37 @@ Public, librarians and archivists, researchers, staff
 Note: This tool will help users find a broad range of library holdings when doing a search. A user can drill down to specific databases in order to see further descriptions (descriptive metadata, basically) on a particular asset, but this is not a tool for finding detailed information. For that, see “Keyword in Context (Mai)”.
 
 ### **Databases & Resources**
-[Library catalog (Sierra)] (http://www.amnh.org/our-research/research-library/library-catalog/)
+Library catalog (Sierra): [http://www.amnh.org/our-research/research-library/library-catalog/] (http://www.amnh.org/our-research/research-library/library-catalog/)
 
-[Digital Special Collections (Omeka)] (http://images.library.amnh.org/digital/)
+Descriptions of holdings in the library including books, serials, archives and special collections. Also includes books from Ornithology, Osborne Library and Herpetology. Useful for mining works created by or relating to search term.
 
-[Digital Library (DSpace)] (http://digitallibrary.amnh.org/handle/2246/6049)
+Digital Special Collections (Omeka): [http://images.library.amnh.org/digital/] (http://images.library.amnh.org/digital/)
 
-[Special Collections Archives (ArchivesSpace)] (http://data.library.amnh.org:8081/)
+Digitized images from the library's vast photo negative and slide collection. Also includes Rare Books and some archives materials. Pull for image-based results.
 
-[AMNH entities (xEAC)] (http://data.library.amnh.org:8082/orbeon/xeac/)
+Digital Library (DSpace): [http://digitallibrary.amnh.org/handle/2246/6049] (http://digitallibrary.amnh.org/handle/2246/6049)
 
-[Biodiversity Heritage Library (external partner)] (http://www.biodiversitylibrary.org)
+The Library's digital repository for AMNH publications such as scientific publications, Annual Reports, and others. Also includes some research data sets, manuscripts and dissertations from the Richard Gilder Graduate School. There is duplication of metadata from the Library's catalog. Possible use of keyword search of OCR text for relevant hits. This could borrow from Snippet Search to highlight the bestmatches.
 
-[Wordpress, blog platform for special projects] (http://images.library.amnh.org/hiddencollections/)
+Special Collections Archives (ArchivesSpace): [http://data.library.amnh.org:8081/] (http://data.library.amnh.org:8081/)
 
-[SNAC, International cooperative for entities] (http://socialarchive.iath.virginia.edu/snac/search)
+Descriptions of archives on collection (general) and container (specific to series or folders) levels. An abbreviated collection description is also available in the Library catalog. The metadata in ArchivesSpace has more details about the contents of archives in the library. Can be used to pull relevant data from folder-level descriptions.
 
-Future DAM: digitized material, including images and documents
+AMNH entities (xEAC): [http://data.library.amnh.org:8082/orbeon/xeac/] (http://data.library.amnh.org:8082/orbeon/xeac/)
+
+A database of museum related entities: people, departments (some), permanent halls, expeditions. Provides general information about the entities, some more detailed than others. Includes links to related entities and related materials providing a very rich resource for entity networks. 
+
+Biodiversity Heritage Library (external partner): [http://www.biodiversitylibrary.org] (http://www.biodiversitylibrary.org)
+
+Wordpress, blog platform for special projects: [http://images.library.amnh.org/hiddencollections/] (http://images.library.amnh.org/hiddencollections/)
+
+SNAC, International cooperative for entities: [http://socialarchive.iath.virginia.edu/snac/search] (http://socialarchive.iath.virginia.edu/snac/search)
+
 
 
 ***
 
-# Cross-search: Sharing Vocabs -- Snappy Name? 
+# Sharing Vocabs
 
 Consistency is the key to creating useful metadata. Applying controlled terms to resources will allow for better discovery potential. 
 
