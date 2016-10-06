@@ -16,6 +16,6 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**Snippet Search**](https://github.com/amnh/HackTheStacks/wiki/Snippet-Search): Build an Interface to Add Context to Keyword Searches Across Library Resources and Provide "Snippets" with Search Results (**2 solutions**) {_Mai Reitmeyer_} **_{Improving AMNH Research}_**
 
-* [**The Evolution of Darwin's Notes**](https://github.com/amnh/HackTheStacks/wiki/The-Evolution-of-Darwins-Notes): Explore Darwin's Own "Excised" Notes on Evolution and Piece Them Together (**As many solutions as needed**) {_David Kohn_} **_{Enhancing Education}_**
+* [**The Evolution of Darwin's Notes**](https://github.com/amnh/HackTheStacks/wiki/The-Evolution-of-Darwin's-Notes): Explore Darwin's Own "Excised" Notes on Evolution and Piece Them Together (**As many solutions as needed**) {_David Kohn_} **_{Enhancing Education}_**
 
 * [**The Story of Natural History**](https://github.com/amnh/HackTheStacks/wiki/The-Story-of-Natural-History): Create A Narrative that Answers the Question: "What is Natural History?" (**As many solutions as needed**) {_Mike Caprio_} **_{Enhancing Education}_**
