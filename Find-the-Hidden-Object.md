@@ -7,7 +7,7 @@ Some images are part of collections that have a large amount of historical data 
 
 ## **Challenge**
 
-The Anthropology Collections Database has images of many of the same items for which the Library has images, but with more comprehensive and reliable data.  Images that include a specimen number in the source data are most helpful, and are then manually verified by catalogers against the Anthropology Database.  Conversely, many Library images do not include specimen numbers, such as images of expeditions and exhibits. Catalogers would benefit from a more automated method to identify artifacts in images and to verify library data through the Anthropology Collections database. First, it would be helpful if our software could recognize objects and specimen numbers to connect data between the Library's Digital Special Collections and the Anthropology Collections Database.  Second, it would be helpful for software to recognize individuals by searching through DSC, and possibly other AMNH sources, and providing a list of possible face matches to name individuals. _Ultimately, we want to discover the gaps between our database and the Anthropology database and enhance our data wherever possible._
+The Anthropology Collections Database has images of many of the same items for which the Library has images, but with more comprehensive and reliable data.  Images that include a specimen number in the source data are most helpful, and are then manually verified by catalogers against the Anthropology Database.  Conversely, many Library images do not include specimen numbers, such as images of expeditions and exhibits. Catalogers would benefit from a more automated method to identify artifacts in images and to verify library data through the Anthropology Collections database. It would be helpful if our software could recognize objects and specimen numbers to connect data between the Library's Digital Special Collections and the Anthropology Collections Database. _Ultimately, we want to discover the gaps between our database and the Anthropology database and enhance our data wherever possible._
 
 ## **Wish List**
 
@@ -15,9 +15,6 @@ The Anthropology Collections Database has images of many of the same items for w
 * Connect Anthropology image records with Library images.
 * Link to additional resources and possibly provide a Museum location if an item is on exhibit.
 * Recognize objects for which there is no data and suggest possible matches in regard to object name, material, design, or technique and utilize the data available.
-* Suggest matches for images of people based on EAC records using data such as image dates, image location, science department, expedition, etc. 
-* Utilize this data with face recognition to suggest matches in the cataloging interface.
-* Enable researchers to find portraits of scientists and others associated with the Museum over time, in the field, and within the Museum. 
 * Interface for cataloger to utilize data from Anthropology
 * An interface for a researcher to link out to other resources as well as get “similar items?”
  
@@ -29,7 +26,6 @@ Image Catalogers would use the software to then make images more accessible to L
 
 * [Digital Special Collections](http://images.library.amnh.org/digital/)
 * [Anthropology Collections Database](https://anthro.amnh.org/collections)
-* Portraits in Special Collections (would need to be digitized)
 * [Museum Personal Names](http://images.library.amnh.org/hiddencollections/wp-content/uploads/2011/12/MASTER_amnhPersons_20140618.pdf)
 * [Expedition Names](http://images.library.amnh.org/hiddencollections/wp-content/uploads/2011/12/MASTER_amnhExpeditions_20140618.pdf)
 * Spreadsheets of Museum department staff over time? 
