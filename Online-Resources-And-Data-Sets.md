@@ -12,3 +12,5 @@
 * [Google Vision API](https://cloud.google.com/vision/)
 
 * [Facebook DeepMask and SharpMask](https://github.com/facebookresearch/deepmask)
+
+* [ClarifAI](https://www.clarifai.com/)
