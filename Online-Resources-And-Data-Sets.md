@@ -7,6 +7,8 @@
 
 * https://github.com/HackTheDinos/saplingdetector: Derives phylogenetic tree data from images; text reading, pathfinding
 
+* [PLOS ONE Phylogeny Corpus](https://www.flickr.com/photos/123621741@N08/) (Testing data for image analysis)
+
 * Google Vision API - https://cloud.google.com/vision/
 
 * Facebook DeepMask and SharpMask - https://github.com/facebookresearch/deepmask
