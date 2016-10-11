@@ -58,9 +58,9 @@ The Library's digital repository for AMNH publications such as scientific public
 
 **Special Collections Archives (ArchivesSpace):** [http://data.library.amnh.org:8081/] (http://data.library.amnh.org:8081/)
 
-Descriptions of archives on collection and container levels which are specific to series or folders within a collection. An abbreviated collection description is also available in the Library catalog. ArchivesSpace goes deeper into describing the materials found in a collection. Can be used to pull relevant data from folder-level descriptions, offering better potential for discovery. 
+Descriptions of archives on collection and container levels which are specific to series or folders within a collection. An abbreviated collection description is also available in the Library catalog. ArchivesSpace goes deeper in describing the materials found _in a collection_. Can be used to pull relevant data from folder-level descriptions, offering better potential for discovery.
 
-**AMNH Library Authorities(xEAC):** [http://data.library.amnh.org:8082/orbeon/xeac/] (http://data.library.amnh.org:8082/orbeon/xeac/)
+**AMNH Library Authorities (xEAC):** [http://data.library.amnh.org:8082/orbeon/xeac/] (http://data.library.amnh.org:8082/orbeon/xeac/)
 
 A database of museum related entities: people, departments (some), permanent halls, expeditions. Provides general information about the entities, some more detailed than others. Includes links to related entities and related materials providing a very rich resource for entity networks, or identity constellations. See the [Whitney South Sea Expedition] (http://data.library.amnh.org:8082/orbeon/xeac/id/amnhc_2000164#relations). The names and resources have all been hard-coded into the record, but we anticipate a future where the relationships may be pulled together dynamically. Very useful to note: controlled and local versions of the names are identified, geographic locations are listed separately and linked to external databases, includes structured data such as timelines, associated dates and roles. There is huge potential for visualization using this metadata. Unlike the above resources, xEAC provides information the who, what, when, where and why of content creators. All identities in the database have unique IDs.
 
