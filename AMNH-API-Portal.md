@@ -19,13 +19,12 @@ The following library applications should be included:
 * [xEAC](http://data.library.amnh.org:8082/orbeon/xeac/)
 * [ArchivesSpace](http://lbry-web-006.amnh.org:8080/)
 
-Examples:
-
-NYPL's Digital Collections API:   [[http://api.repo.nypl.org/][http://api.repo.nypl.org/]]
-Serials Solutions API: [[http://api.summon.serialssolutions.com/][http://api.summon.serialssolutions.com/]]
-DPLA API: [[https://dp.la/info/developers/codex/][https://dp.la/info/developers/codex/]]
-NASA API: [[https://api.nasa.gov/#getting-started][https://api.nasa.gov/#getting-started]]
-BHL API: [[https://biodivlib.wikispaces.com/Developer+Tools+and+API][https://biodivlib.wikispaces.com/Developer+Tools+and+API]]
+Example API Portals:
+* NYPL's Digital Collections API:   [[http://api.repo.nypl.org/][http://api.repo.nypl.org/]]
+* Serials Solutions API: [[http://api.summon.serialssolutions.com/][http://api.summon.serialssolutions.com/]]
+* DPLA API: [[https://dp.la/info/developers/codex/][https://dp.la/info/developers/codex/]]
+* NASA API: [[https://api.nasa.gov/#getting-started][https://api.nasa.gov/#getting-started]]
+* BHL API: [[https://biodivlib.wikispaces.com/Developer+Tools+and+API][https://biodivlib.wikispaces.com/Developer+Tools+and+API]]
 
 *The Challenge Part 2 – AMNH API Portal*
 
