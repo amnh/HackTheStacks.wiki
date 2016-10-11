@@ -1,6 +1,6 @@
 ###AMNH Library Systems
 
-These systems are a central focus of the [AMNH API Portal challenge](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal). Teams working on challenges related to these systems should collaborate with teams working on the AMNH API Portal!
+These systems are the central focus of the [AMNH API Portal challenge](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal) and relate to many of the other challenges - see each challenge for details. Teams working on challenges related to these systems should collaborate with teams working on the AMNH API Portal!
 
 * [AMNH DSpace Digital Repository](http://digitallibrary.amnh.org/)
 * [DSpace OAI Harvesting](http://digitallibrary.amnh.org/oai/request?verb=Identify)
