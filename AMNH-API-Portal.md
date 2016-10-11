@@ -6,18 +6,18 @@ Since its inception, the AMNH Research library has been generating significant a
 
 Making the Research Library’s digital content available in machine-readable data and accessible via an API not only enables data sharing within AMNH, but allows for other institutions to leverage our digital assets to enrich their own collections and make valuable connections to related content. 
 
-*The Challenge Part 1 – Library API*
+###The Challenge Part 1 – Library API
 
 /Create a single Library API./
 
 The following library applications should be included:
 
 * [Omeka](http://images.library.amnh.org/digital/)
-* [[http://digitallibrary.amnh.org/][DSpace]]
-* [[https://images.library.amnh.org/hiddencollections/][WordPress]]
-* [[http://libcat1.amnh.org/][Sierra]]
-* [[http://data.library.amnh.org:8082/orbeon/xeac/][xEAC]]
-* [[http://lbry-web-006.amnh.org:8080/][ArchivesSpace]]
+* [DSpace](http://digitallibrary.amnh.org/)
+* [WordPress](https://images.library.amnh.org/hiddencollections/)
+* [Sierra](http://libcat1.amnh.org/)
+* [xEAC](http://data.library.amnh.org:8082/orbeon/xeac/)
+* [ArchivesSpace](http://lbry-web-006.amnh.org:8080/)
 
 Examples:
 
