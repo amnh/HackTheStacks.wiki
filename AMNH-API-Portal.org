@@ -12,7 +12,7 @@ Making the Research Library’s digital content available in machine-readable da
 
 The following library applications should be included:
 
-* [[http://images.library.amnh.org/digital/][Omeka]]
+* [Omeka](http://images.library.amnh.org/digital/)
 * [[http://digitallibrary.amnh.org/][DSpace]]
 * [[https://images.library.amnh.org/hiddencollections/][WordPress]]
 * [[http://libcat1.amnh.org/][Sierra]]
