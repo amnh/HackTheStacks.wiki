@@ -95,7 +95,7 @@ Administrator may issue API key and manage permissions for keys issued
 Documentation on the Omeka API
 [[https://omeka.org/codex/Managing_API_Settings][https://omeka.org/codex/Managing_API_Settings]]
 
-*Hidden Collections – WordPress site*
+*Hidden Collections – WordPress site Version 4.6.1*
 [[https://images.library.amnh.org/hiddencollections/][https://images.library.amnh.org/hiddencollections/]]
 WP REST API - plugin
-[[https://wordpress.org/plugins/json-rest-api/][https://wordpress.org/plugins/json-rest-api/]]
+[[https://wordpress.org/plugins/json-rest-api/]]
