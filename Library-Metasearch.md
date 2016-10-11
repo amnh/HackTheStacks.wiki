@@ -68,7 +68,7 @@ A database of museum related entities: people, departments (some), permanent hal
 
 Has been called the "Facebook for dead people". SNAC is also a database for entities. The current beta prototype includes hundreds of thousands of records, mostly derived from catalog and finding aid (archives) descriptions. This may not be helpful in this challenge, but we are planning to contribute many of our records to the database. Below is a rough visualization of their Whitney South Sea Expedition identity constellation.
 
-{add screen shot here}
+![Whitney South Sea Expedition identity constellation by SNAC](https://github.com/amnh/HackTheStacks/blob/master/images/snac_whitneyVisual.png)
 
 **Biodiversity Heritage Library (external partner):** [http://www.biodiversitylibrary.org] (http://www.biodiversitylibrary.org)
 
