@@ -12,12 +12,12 @@ Making the Research Library’s digital content available in machine-readable da
 
 The following library applications should be included:
 
-[[http://images.library.amnh.org/digital/][Omeka]]
-[[http://digitallibrary.amnh.org/][DSpace]]
-[[https://images.library.amnh.org/hiddencollections/][WordPress]]
-[[http://libcat1.amnh.org/][Sierra]]
-[[http://data.library.amnh.org:8082/orbeon/xeac/][xEAC]]
-[[http://lbry-web-006.amnh.org:8080/][ArchivesSpace]]
+*[[http://images.library.amnh.org/digital/][Omeka]]
+*[[http://digitallibrary.amnh.org/][DSpace]]
+*[[https://images.library.amnh.org/hiddencollections/][WordPress]]
+*[[http://libcat1.amnh.org/][Sierra]]
+*[[http://data.library.amnh.org:8082/orbeon/xeac/][xEAC]]
+*[[http://lbry-web-006.amnh.org:8080/][ArchivesSpace]]
 
 Examples:
 
