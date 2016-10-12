@@ -3,7 +3,7 @@
 These systems are the central focus of the [AMNH API Portal challenge](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal) and relate to many of the other challenges - see each [challenge](https://github.com/amnh/HackTheStacks/wiki/Challenges) for details. Teams working on challenges related to these systems should collaborate with teams working on the AMNH API Portal!
 
 * [AMNH DSpace Digital Repository](http://digitallibrary.amnh.org/)
-* [DSpace OAI Harvesting](http://digitallibrary.amnh.org/oai/request?verb=Identify)
+* [DSpace Open Archives Initiative Harvesting](http://digitallibrary.amnh.org/oai/request?verb=Identify)
 * [SWORD](https://www.digitallibrary.amnh.org/sword/)
 * [Sierra – Library OPAC*](http://libcat1.amnh.org/) - The Sierra REST API documentation, including tips on getting started, is available at https://sandbox.iii.com/docs. An important first step is generating an API key specific to your system - the API key is a part of the credentials needed to access data via the Sierra API. You'll find information on how to do so on the following Sierra Web Help page: http://csdirect.iii.com/sierrahelp/Default.htm#sadmin_other_webapps_api.html. Anyone with 1052 (API Consumers Administration) permission may generate API keys – they can be set to expire or not to expire. To access the interactive documentation on your server, use this URL: https://libcat1.amnh.org/iii/sierra-api/swagger/index.html. Also, we have recently launched a developer portal with a user forum feature that will be the ideal place to get crowd sourced assistance for many API questions. You can sign up at https://developer.iii.com.
 
