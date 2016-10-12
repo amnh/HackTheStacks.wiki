@@ -14,7 +14,8 @@ Sierra is the online catalog for all analog library media. It contains descripti
   * [Models, schema, and parameters](https://sandbox.iii.com/docs/Content/zReference/operations.htm)
   * [REST resource objects](https://sandbox.iii.com/docs/Content/zReference/resources.htm)
   * [Sierra developer portal](https://developer.iii.com) *Need to generate API keys*
- 
+
+--- 
 
 ###[Digital Special Collections (Omeka)](http://images.library.amnh.org/digital/)
 
