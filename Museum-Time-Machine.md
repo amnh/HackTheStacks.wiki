@@ -17,6 +17,8 @@ Wouldn't it be cool if we could virtually "recreate" the museum at various point
 https://web.archive.org/web/20110429074932/http://www.amnh.org/exhibitions/permanent/flash.php?framenum=1) [FILES TO BE ATTACHED]
 * [Museum website] (http://www.amnh.org)
 
+![AMNH 1880](https://github.com/amnh/HackTheStacks/blob/master/challenges/Museum_Time_Machine/images/324747_FloorPlan_1880.jpg)
+
 We want to include images that document exhibit halls over time. This includes halls whose content (i.e. exhibit) has changed, or includes some indication that the image was taken at another time (as indicated by visitor garb or by different arrangement of exhibits. 
 
 Include all images of halls that no longer exist (for example, Eskimo Hall, Earth History Hall, Oil Geology Hall, etc.). This includes permanent Halls with similar titles to current ones that have changed location.
