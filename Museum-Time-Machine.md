@@ -6,9 +6,19 @@ Wouldn't it be cool if we could virtually "recreate" the museum at various point
 
 **Challenge**: To create a user experience that shows people what the museum looked like and what was exhibited in the past. 
 
+##Solutions
+
+We want to include images that document exhibit halls over time. This includes halls whose content (i.e. exhibit) has changed, or includes some indication that the image was taken at another time (as indicated by visitor garb or by different arrangement of exhibits. 
+
+Include all images of halls that no longer exist (for example, Eskimo Hall, Earth History Hall, Oil Geology Hall, etc.). This includes permanent Halls with similar titles to current ones that have changed location.
+
+If there are images of current permanent halls from the time they opened and some element is different, they should be included: if they look identical to today's hall, they should not be included.
+
 **Audience**: Public, Researchers, Museum Staff
 
-**Data available**: 
+![AMNH 1880](https://github.com/amnh/HackTheStacks/blob/master/challenges/Museum_Time_Machine/images/324747_FloorPlan_1880.jpg)
+
+##Resources
 * Entity records for Halls
 * [Annual Reports] (http://lbry-web-003.amnh.org/museum/annual_reports)
 * [Natural History Magazine](http://digitallibrary.amnh.org/handle/2246/6049)
@@ -20,14 +30,6 @@ Wouldn't it be cool if we could virtually "recreate" the museum at various point
 * [Previous Floorplans on Internet Archive] (
 https://web.archive.org/web/20110429074932/http://www.amnh.org/exhibitions/permanent/flash.php?framenum=1) [FILES TO BE ATTACHED]
 * [Museum website] (http://www.amnh.org)
-
-![AMNH 1880](https://github.com/amnh/HackTheStacks/blob/master/challenges/Museum_Time_Machine/images/324747_FloorPlan_1880.jpg)
-
-We want to include images that document exhibit halls over time. This includes halls whose content (i.e. exhibit) has changed, or includes some indication that the image was taken at another time (as indicated by visitor garb or by different arrangement of exhibits. 
-
-Include all images of halls that no longer exist (for example, Eskimo Hall, Earth History Hall, Oil Geology Hall, etc.). This includes permanent Halls with similar titles to current ones that have changed location.
-
-If there are images of current permanent halls from the time they opened and some element is different, they should be included: if they look identical to today's hall, they should not be included.
 
 Prep step: Gather Resources:
 * Library floor plan – (Wayback Machine)
