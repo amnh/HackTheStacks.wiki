@@ -1,10 +1,12 @@
-###AMNH Library Systems
+##AMNH Library Systems
 
 These systems are the central focus of the [AMNH API Portal challenge](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal) and relate to many of the other challenges - see each [challenge](https://github.com/amnh/HackTheStacks/wiki/Challenges) for details. Teams working on challenges related to these systems should collaborate with teams working on the AMNH API Portal!
 
-**Library catalog (Sierra):** [http://www.amnh.org/our-research/research-library/library-catalog/] (http://www.amnh.org/our-research/research-library/library-catalog/)
+---
 
-Descriptions of holdings in the library including books, serials, archives and special collections. Also includes books from Ornithology, Osborne Library and Herpetology. Some records have links to DSpace and Biodiversity Heritage Library ("Click here for online version/availability"). Example: [American Museum novitates] (http://libcat1.amnh.org/search?/Xnovitates&SORT=DZ/Xnovitates&SORT=DZ&extended=1&SUBKEY=novitates/1%2C3957%2C3957%2CE/frameset&FF=Xnovitates&SORT=DZ&10%2C10%2C). Best place to begin a search as it crosses formats and location. Downside: for collections-based material, the descriptions may be too general and relevant content may not come up in a search. 
+###Library catalog (Sierra): [http://www.amnh.org/our-research/research-library/library-catalog/] (http://www.amnh.org/our-research/research-library/library-catalog/)
+
+Sierra is the online catalog for all analog library media. It contains descriptions of books, serials, archives, art, videos, and special collections. Some records have links to DSpace and Biodiversity Heritage Library ("Click here for online version/availability"). Example: [American Museum novitates](http://libcat1.amnh.org/search?/Xnovitates&SORT=DZ/Xnovitates&SORT=DZ&extended=1&SUBKEY=novitates/1%2C3957%2C3957%2CE/frameset&FF=Xnovitates&SORT=DZ&10%2C10%2C). It's the best place to begin a search as it crosses formats and location. Downside: for collections-based material, the descriptions may be too general and relevant content may not come up in a search.
 
 **Digital Special Collections (Omeka):** [http://images.library.amnh.org/digital/] (http://images.library.amnh.org/digital/)
 
