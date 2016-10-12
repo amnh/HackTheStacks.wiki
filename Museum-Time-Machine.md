@@ -1,4 +1,4 @@
-> ####Use the Museum's Library and Special Collections to Tell the Story/History of the Museum
+> ####Create a User Experience that Virtually "Recreates" the Museum at Various Points in History
 
 ##Background
 
