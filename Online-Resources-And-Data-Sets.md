@@ -5,10 +5,10 @@ These systems are the central focus of the [AMNH API Portal challenge](https://g
 * [AMNH DSpace Digital Repository](http://digitallibrary.amnh.org/)
 * [DSpace Open Archives Initiative Harvesting](http://digitallibrary.amnh.org/oai/request?verb=Identify)
 * [SWORD](https://www.digitallibrary.amnh.org/sword/)
-* [Sierra – Library OPAC*](http://www.amnh.org/our-research/research-library/library-catalog) - Sierra REST API documentation. Models, schema, and parameters: https://sandbox.iii.com/docs/Content/zReference/operations.htm. REST resource objects: https://sandbox.iii.com/docs/Content/zReference/resources.htm. Sierra developer portal: https://developer.iii.com.
+* [Sierra – Library OPAC*](http://www.amnh.org/our-research/research-library/library-catalog) - Sierra REST API documentation. Models, schema, and parameters: https://sandbox.iii.com/docs/Content/zReference/operations.htm. REST resource objects: https://sandbox.iii.com/docs/Content/zReference/resources.htm. Sierra developer portal: https://developer.iii.com. *Need to generate API keys*
 
 * [xEAC](http://data.library.amnh.org:8082/orbeon/xeac/)
-Documentation for API?
+*Documentation for API?*
 Dependency: email Ethan Gruber regarding API - does EXIST have an API
 
 * [ArchivesSpace](http://lbry-web-006.amnh.org:8080/][http://lbry-web-006.amnh.org:8080/)
