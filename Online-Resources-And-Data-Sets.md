@@ -8,9 +8,9 @@ These systems are the central focus of the [AMNH API Portal challenge](https://g
 
 Sierra is the online catalog for all analog library media. It contains descriptions of books, serials, archives, art, videos, and special collections. Some records have links to DSpace and Biodiversity Heritage Library ("Click here for online version/availability"). Example: [American Museum novitates](http://libcat1.amnh.org/search?/Xnovitates&SORT=DZ/Xnovitates&SORT=DZ&extended=1&SUBKEY=novitates/1%2C3957%2C3957%2CE/frameset&FF=Xnovitates&SORT=DZ&10%2C10%2C). It's the best place to begin a search as it crosses formats and location. Downside: for collections-based material, the descriptions may be too general and relevant content may not come up in a search.
 
-**Digital Special Collections (Omeka):** [http://images.library.amnh.org/digital/] (http://images.library.amnh.org/digital/)
+###[Digital Special Collections (Omeka)](http://images.library.amnh.org/digital/)
 
-Digitized images from the library's vast photo negative and slide collection. Also includes Rare Books and some archives materials. Pull for image-based results and metadata (location, content and identities may be included).
+Omeka contains digitized images and catalog numbers from the library's vast photo negative and slide collection, primarily used in web publishing. It also includes Rare Books and some archives materials. Pull for image-based results and metadata (location, content, and identities may be included).
 
 **Digital Library (DSpace):** [http://digitallibrary.amnh.org/handle/2246/6049] (http://digitallibrary.amnh.org/handle/2246/6049)
 
