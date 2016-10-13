@@ -1,11 +1,16 @@
-A tool to track/manage the lifecycle of a field book no matter where it’s held or how it’s shared over time. Also a way to communicate access restrictions. To be used museum-wide regardless of who owns them, or the format that the field notes are in (hard copy, electronic, bound v.s. loose sheets, photographs, video etc…)
+> ### A tool to track/manage the lifecycle of a field book no matter where it's held or how it's shared over time. Also a way to communicate access restrictions.
 
-### Problem
-Need a way to track field notes in the museum as they are identified, cataloged, scanned and made available online. There is no easy way to track these assets, there are many of them in the museum and they will always be important. Tool for historical and current field notes?
+## Background
 
-### Challenge
-To create a tool that would allow the museum to track field books no matter the format/ volume or location. Answering questions such as: Has it been digitized? Is it in our collection in the library? In our catalog? In an archive collection? Is it in the department? A staff person’s office? 
-Audience: internal museum and scientific staff
+Any archival materials used to record the collection of specimens (such as field books) are often "dumped" into collections without doing much to capture the information within them before they're simply set aside. We need a way to track field notes in the museum as they are identified, cataloged, scanned, and made available online. There is no easy way to track these assets, they span every type of media, and there are many of them in the museum and they will always be important.
+
+The goal is to create a tool that would allow the museum to track these field notes items no matter the format/volume or location. We want to answer questions such as: 
+* Has it been digitized?
+* Is it in our collection in the library?
+* In our catalog? In an archive collection?
+* Is it in the department? A staff person’s office? Who last took the item and is responsible for it?
+
+Audience: internal museum and scientific staff. To be used museum-wide regardless of who owns them, or the format that the field notes are in (hard copy, electronic, bound v.s. loose sheets, photographs, video etc...)
 
 ### Data Available
 Library catalog
