@@ -40,8 +40,8 @@ DSpace is a digital repository for *AMNH publications such as scientific publica
 
 Descriptions of archives on collection and container levels which are specific to series or folders within a collection. An abbreviated collection description is also available in the Library catalog. ArchivesSpace goes deeper in describing the materials found _in a collection_. Can be used to pull relevant data from folder-level descriptions, offering better potential for discovery.
 
-* [ArchivesSpace](http://lbry-web-006.amnh.org:8080/][http://lbry-web-006.amnh.org:8080/)
-Documentation on [ArchivesSpace API](http://archivesspace.github.io/archivesspace/api/)
+* [ArchivesSpace](http://lbry-web-006.amnh.org:8080/)
+* [ArchivesSpace REST API Documentation](http://archivesspace.github.io/archivesspace/api/)
 
 ---
 
