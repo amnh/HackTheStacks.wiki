@@ -47,11 +47,16 @@ Descriptions of archives on collection and container levels which are specific t
 
 ###[AMNH Library Authorities (xEAC)](http://data.library.amnh.org:8082/orbeon/xeac/)
 
-A database of museum related entities: people, departments (some), permanent halls, expeditions. Provides general information about the entities, some more detailed than others. Includes links to related entities and related materials providing a very rich resource for entity networks, or identity constellations. See the [Whitney South Sea Expedition] (http://data.library.amnh.org:8082/orbeon/xeac/id/amnhc_2000164#relations). The names and resources have all been hard-coded into the record, but we anticipate a future where the relationships may be pulled together dynamically. Very useful to note: controlled and local versions of the names are identified, geographic locations are listed separately and linked to external databases, includes structured data such as timelines, associated dates and roles. There is huge potential for visualization using this metadata. Unlike the above resources, xEAC provides information the who, what, when, where and why of content creators. All identities in the database have unique IDs.
+ 	
+EAC-CPF - Encoded Archival Context for Corporate Bodies, Persons, and Families - is an XML-Schema. It provides a grammar for encoding names of creators of archival materials and related information. xEAC is an open-source XForms-based application for creating and managing EAC-CPF collections. The AMNH implmentation is a database of museum related entities: people, departments (some), permanent halls, expeditions. it provides general information about the entities, some entries more detailed than others. It includes links to related entities and related materials providing a very rich resource for entity networks, or identity constellations.
 
-* [xEAC](http://data.library.amnh.org:8082/orbeon/xeac/)
-*Documentation for API?*
-Dependency: email Ethan Gruber regarding API - does EXIST have an API
+See the [Whitney South Sea Expedition](http://data.library.amnh.org:8082/orbeon/xeac/id/amnhc_2000164#relations). The names and resources have all been hard-coded into the record, but we anticipate a future where the relationships may be pulled together dynamically. Very useful to note: controlled and local versions of the names are identified, geographic locations are listed separately and linked to external databases, includes structured data such as timelines, associated dates and roles. There is huge potential for visualization using this metadata. Unlike the above resources, xEAC provides information the who, what, when, where and why of content creators. All identities in the database have unique IDs.
+
+* [**eXist REST API Documentation**](http://exist-db.org/exist/apps/doc/devguide_rest.xml)
+* [xEAC on GitHub](https://github.com/ewg118/xEAC)
+* [EAC-CPF XML schema home page](http://eac.staatsbibliothek-berlin.de/)
+* [AMNH xEAC](http://data.library.amnh.org:8082/orbeon/xeac/)
+*Dependency: email Ethan Gruber regarding API - using eXist's API?*
 
 ---
 
