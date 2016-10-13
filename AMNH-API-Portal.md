@@ -1,6 +1,6 @@
 > ####A Unified Online Gateway for AMNH APIs
 
-###Background
+##Background
 
 Since its inception, the AMNH Research library has been generating significant amounts of data pertaining to the Museum's historic halls, exhibitions, expeditions, scientific departments, publications, rare materials and ephemera. In recent years, the Research Library has focused on digitizing its collections and making much of the digital content available online using open source applications and open data standards.
 
@@ -22,7 +22,7 @@ The library systems below are extensively explained and documented on the [Onlin
 * [xEAC](http://data.library.amnh.org:8082/orbeon/xeac/)
 * [ArchivesSpace](http://lbry-web-006.amnh.org:8080/)
 
-###Solutions
+##Solutions
 
 We are relying upon your experience in developing APIs to help us determine the best way to organize access to this collection of systems. 
 
@@ -52,4 +52,4 @@ Below are a number of example sites from other institutions who have created API
 * [NASA API](https://api.nasa.gov/#getting-started)
 * [Biodiversity Heritage Library API](https://biodivlib.wikispaces.com/Developer+Tools+and+API)
 
-###Resources
+##Resources
