@@ -77,7 +77,7 @@ An outreach tool used to highlight archival material housed in our collections a
 
 ---
 
-##Computer Vision / Text Reading Implementations
+#Computer Vision / Text Reading Implementations
 
 * https://bitbucket.org/petermr/imageanalysis: Basic routines for processing scientific and similar diagrams. Primarily works on clear primitives shapes (lines, symbols, curves, polygons, clear text).
 
