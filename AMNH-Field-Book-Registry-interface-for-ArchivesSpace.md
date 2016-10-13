@@ -1,4 +1,4 @@
-> ### A tool to track/manage the lifecycle of a field book no matter where it's held or how it's shared over time. Also a way to communicate access restrictions.
+> #### A tool to track/manage the lifecycle of a field book no matter where it's held or how it's shared over time. Also a way to communicate access restrictions.
 
 ## Background
 
