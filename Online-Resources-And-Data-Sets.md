@@ -76,7 +76,7 @@ AMNH is a participating member of the BHL consortium of natural history and bota
 
 An outreach tool used to highlight archival material housed in our collections and describe our grant project goals. Posts feature unique artifacts and general backgrounds written by student interns. We published *lists of entities in spreadsheets and other useful resources* as a way of documenting our process of building out our descriptive metadata. This site can be mined for *images relating to search queries*. Not all images are captioned, but the content is described in the blog posts.
 
-* [WP REST API - plugin](https://wordpress.org/plugins/json-rest-api/)
+* [**WP REST API - plugin**](https://wordpress.org/plugins/json-rest-api/)
 
 ---
 
