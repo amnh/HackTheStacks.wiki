@@ -19,9 +19,9 @@ Public, interested museum staff (these collections have historically been hidden
 **We need some help thinking about different ways to interact with physical space. **
 To create an app or interface that will pull from various internal and public sources to allow the users to learn more and interact with Special Collections objects on display. 
 
+---
 
-
-## Wish List
+###Solutions
  
 ### Possible User experience:
 View and learn about the objects in the AMNH Special Collections: virtually leaf through a rare book or take a look at a scale model for an exhibition hall (<-- insert other memorabilia object here). Simultaneously read about the object through our resources in AMNH publications, related AMNH archives material and outside resources such as BHL or EOL, IUCN, or explore other related items in the collection.
@@ -74,7 +74,9 @@ solution in the new building.
 * Create a diagram of use case
 * In order to organize by Type/ Format don't we need to make sure our records have this value for this sort of filtering? 
 
-## Databases and Resources
+---
+
+###Resources
 * Library Catalog: http://www.amnh.org/our-research/research-library/library-catalog
 * Omeka: http://images.library.amnh.org/digital/
 
