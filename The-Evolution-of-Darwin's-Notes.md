@@ -7,7 +7,7 @@ Darwin would collect torn strips and file them into portfolios (like manila fold
 Took 4-5 years to piece together another notebook; editing 4 notebooks, along the way they would examine "excised" pages that ended up in different places in the archive
 
 Excised fragments
-![Charles Darwin's study with notebooks in foreground](https://github.com/amnh/HackTheStacks/blob/master/challenges/The_Evolution_Of_Darwins_Notes/darwin_study.png)
+![Charles Darwin's study with notebooks in foreground](https://github.com/amnh/HackTheStacks/blob/master/challenges/The_Evolution_Of_Darwins_Notes/images/darwin_study_sm.png)
 
 ### Data
 
