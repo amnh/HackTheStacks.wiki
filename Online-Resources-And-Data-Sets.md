@@ -6,7 +6,7 @@ These systems are the central focus of the [AMNH API Portal challenge](https://g
 
 ###[Library catalog (Sierra)](http://www.amnh.org/our-research/research-library/library-catalog/)
 
-Sierra is the online catalog for all analog library media. It contains *descriptions of books, serials, archives, art, videos, and special collections*. Some records have links to [[DSpace|https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#digital-library-dspace]] and [[Biodiversity Heritage Library|https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#biodiversity-heritage-library-bhl]] ("Click here for online version/availability"). It's the best place to begin a search as it crosses formats and location. Downside: for collections-based material, the descriptions may be too general and relevant content may not come up in a search.
+Sierra is the online catalog for all analog library media. It contains *descriptions of books, serials, archives, art, videos, and special collections*. Some records have links to [[DSpace|https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#digital-library-dspace]] and [[Biodiversity Heritage Library|https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#biodiversity-heritage-library-bhl]]. It's the best place to begin a search as it crosses formats and location. Downside: for collections-based material, the descriptions may be too general and relevant content may not come up in a search.
 
 **Sierra example:** [American Museum novitates](http://libcat1.amnh.org/search?/Xnovitates&SORT=DZ/Xnovitates&SORT=DZ&extended=1&SUBKEY=novitates/1%2C3957%2C3957%2CE/frameset&FF=Xnovitates&SORT=DZ&10%2C10%2C).
 
@@ -22,7 +22,7 @@ Sierra is the online catalog for all analog library media. It contains *descript
 Omeka contains *digitized images* and *catalog numbers* from the library's vast photo negative and slide collection, primarily used in web publishing. It also includes *Rare Books and some archives materials*. Pull for image-based results and metadata (location, content, and identities may be included).
 
 * [**Omeka REST API Documentation**](http://omeka.readthedocs.io/en/latest/Reference/api/)
-* [**Enabling the Omeka API**](https://omeka.org/codex/Managing_API_Settings) *Need to enable API*
+* [Enabling the Omeka API](https://omeka.org/codex/Managing_API_Settings) *Need to enable API*
 
 --- 
 
