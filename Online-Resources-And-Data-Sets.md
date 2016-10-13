@@ -21,7 +21,7 @@ Sierra is the online catalog for all analog library media. It contains descripti
 
 Omeka contains digitized images and catalog numbers from the library's vast photo negative and slide collection, primarily used in web publishing. It also includes Rare Books and some archives materials. Pull for image-based results and metadata (location, content, and identities may be included).
 
-* [**Documentation on the Omeka API**](http://omeka.readthedocs.io/en/latest/Reference/api/)
+* [**Omeka REST API Documentation**](http://omeka.readthedocs.io/en/latest/Reference/api/)
 * [**Enabling the Omeka API**](https://omeka.org/codex/Managing_API_Settings)
 
 --- 
