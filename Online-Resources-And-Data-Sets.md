@@ -63,15 +63,15 @@ SNAC is also a database for entities. It has been called the "Facebook for dead 
 
 ---
 
-###[Biodiversity Heritage Library (external partner)](http://www.biodiversitylibrary.org)
+###[Biodiversity Heritage Library (BHL)](http://www.biodiversitylibrary.org)
 
-AMNH is a participating member of this consortium of natural history and botanical libraries. We contribute digitized publications and field work to be accessed openly in a global “biodiversity commons.” There is some overlap between DSpace and BHL. Like DSpace, this is useful for searching content within a resource and pulling graphic elements or images for the results page.
+AMNH is a participating member of the BHL consortium of natural history and botanical libraries. We contribute digitized publications and field work to be accessed openly in a global "biodiversity commons." There is some overlap between DSpace and BHL. Like DSpace, this is useful for searching content within a resource and pulling graphic elements or images for the results page.
 
 ---
 
 ###[Wordpress, blog platform for special projects (Hidden Collections)](http://images.library.amnh.org/hiddencollections/)
 
-An outreach tool used to highlight archival material housed in our collections and describe our grant project goals. Posts feature unique artifacts and general backgrounds written by student interns. We published lists of entities in spreadsheets and other useful resources as a way of documenting our process of building out our descriptive metadata. This site can be mined for images relating to search queries. Not all images are captioned, but the content is described in the blog posts.
+An outreach tool used to highlight archival material housed in our collections and describe our grant project goals. Posts feature unique artifacts and general backgrounds written by student interns. We published *lists of entities in spreadsheets and other useful resources* as a way of documenting our process of building out our descriptive metadata. This site can be mined for *images relating to search queries*. Not all images are captioned, but the content is described in the blog posts.
 
 * [WP REST API - plugin](https://wordpress.org/plugins/json-rest-api/)
 
