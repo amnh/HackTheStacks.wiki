@@ -62,7 +62,7 @@ See the [Whitney South Sea Expedition](http://data.library.amnh.org:8082/orbeon/
 
 ###[SNAC, International cooperative for entities](http://socialarchive.iath.virginia.edu/snac/search)
 
-SNAC is also a database for entities. It has been called the "Facebook for dead people" because of the relational networks. The current beta prototype includes hundreds of thousands of records, mostly derived from catalog and finding aid (archives) descriptions. This may not be helpful in this challenge, but we are planning to contribute many of our records to the database. Below is a [rough visualization] (http://socialarchive.iath.virginia.edu/ark:/99166/w6wx3qrw?mode=RGraph) of their [Whitney South Sea Expedition] (http://socialarchive.iath.virginia.edu/ark:/99166/w6wx3qrw) identity constellation.
+SNAC is also a database for entities using EAC-CPF. It has been called the "Facebook for dead people" because of the relational networks. The current beta prototype includes hundreds of thousands of records, mostly derived from catalog and finding aid (archives) descriptions. Because there is no automated way to pull records, this site may not be helpful in particular challenges, but we are planning to contribute many of our records to their database. Below is a [rough visualization](http://socialarchive.iath.virginia.edu/ark:/99166/w6wx3qrw?mode=RGraph) of their [Whitney South Sea Expedition](http://socialarchive.iath.virginia.edu/ark:/99166/w6wx3qrw) identity constellation.
 
 ![Whitney South Sea Expedition identity constellation by SNAC](https://github.com/amnh/HackTheStacks/blob/master/images/snac_whitneyVisual.png)
 
