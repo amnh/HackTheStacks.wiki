@@ -1,4 +1,4 @@
-> #### Implement an ArchivesSpace Tool to Track/Manage the Lifecycle of Field Books and Ancillary Materials
+> #### Build an ArchivesSpace Integrated Tool to Track/Manage Expedition Data and Related Field Books and Ancillary Materials
 
 ## Background
 
