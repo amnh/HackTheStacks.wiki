@@ -6,7 +6,7 @@ These systems are the central focus of the [AMNH API Portal challenge](https://g
 
 ###[Library catalog (Sierra)](http://www.amnh.org/our-research/research-library/library-catalog/)
 
-Sierra is the online catalog for all analog library media. It contains descriptions of books, serials, archives, art, videos, and special collections. Some records have links to DSpace and Biodiversity Heritage Library ("Click here for online version/availability"). It's the best place to begin a search as it crosses formats and location. Downside: for collections-based material, the descriptions may be too general and relevant content may not come up in a search.
+Sierra is the online catalog for all analog library media. It contains *descriptions of books, serials, archives, art, videos, and special collections*. Some records have links to DSpace and Biodiversity Heritage Library ("Click here for online version/availability"). It's the best place to begin a search as it crosses formats and location. Downside: for collections-based material, the descriptions may be too general and relevant content may not come up in a search.
 
 **Sierra example:** [American Museum novitates](http://libcat1.amnh.org/search?/Xnovitates&SORT=DZ/Xnovitates&SORT=DZ&extended=1&SUBKEY=novitates/1%2C3957%2C3957%2CE/frameset&FF=Xnovitates&SORT=DZ&10%2C10%2C).
 
@@ -19,56 +19,65 @@ Sierra is the online catalog for all analog library media. It contains descripti
 
 ###[Digital Special Collections (Omeka)](http://images.library.amnh.org/digital/)
 
-Omeka contains digitized images and catalog numbers from the library's vast photo negative and slide collection, primarily used in web publishing. It also includes Rare Books and some archives materials. Pull for image-based results and metadata (location, content, and identities may be included).
+Omeka contains *digitized images* and *catalog numbers* from the library's vast photo negative and slide collection, primarily used in web publishing. It also includes *Rare Books and some archives materials*. Pull for image-based results and metadata (location, content, and identities may be included).
 
 * [**Omeka REST API Documentation**](http://omeka.readthedocs.io/en/latest/Reference/api/)
 * [**Enabling the Omeka API**](https://omeka.org/codex/Managing_API_Settings) *Need to enable API*
 
 --- 
 
-**Digital Library (DSpace):** [http://digitallibrary.amnh.org/handle/2246/6049] (http://digitallibrary.amnh.org/handle/2246/6049)
+###[Digital Library (DSpace)](http://digitallibrary.amnh.org/handle/2246/6049)
 
-The Library's digital repository for AMNH publications such as scientific publications, Annual Reports, and others. Also includes some research data sets, manuscripts and dissertations from the Richard Gilder Graduate School. There is duplication of metadata from the Library's catalog. Possible use of keyword search of OCR text for relevant hits. This could borrow from Snippet Search to highlight the best matches. Publication covers may be used as graphic representations. Images may be searched based on their captions.
+DSpace is a digital repository for *AMNH publications such as scientific publications, Annual Reports, and other documents*. It also includes some *research data sets, manuscripts and dissertations* from the Richard Gilder Graduate School. There is duplication of metadata from Sierra, the Library's catalog. It can possibly be used for keyword search of OCR text for relevant hits. This could borrow from [Snippet Search]() to highlight the best matches. Publication covers may be used as graphic representations. Images may be searched based on their captions.
 
 * [AMNH DSpace Digital Repository](http://digitallibrary.amnh.org/)
 * [DSpace Open Archives Initiative Harvesting](http://digitallibrary.amnh.org/oai/request?verb=Identify)
 * [SWORD](https://www.digitallibrary.amnh.org/sword/)
 
+---
 
-**Special Collections Archives (ArchivesSpace):** [http://data.library.amnh.org:8081/] (http://data.library.amnh.org:8081/)
+###[Special Collections Archives (ArchivesSpace)](http://data.library.amnh.org:8081/)
 
 Descriptions of archives on collection and container levels which are specific to series or folders within a collection. An abbreviated collection description is also available in the Library catalog. ArchivesSpace goes deeper in describing the materials found _in a collection_. Can be used to pull relevant data from folder-level descriptions, offering better potential for discovery.
 
-**AMNH Library Authorities (xEAC):** [http://data.library.amnh.org:8082/orbeon/xeac/] (http://data.library.amnh.org:8082/orbeon/xeac/)
+* [ArchivesSpace](http://lbry-web-006.amnh.org:8080/][http://lbry-web-006.amnh.org:8080/)
+Documentation on [ArchivesSpace API](http://archivesspace.github.io/archivesspace/api/)
+
+---
+
+###[AMNH Library Authorities (xEAC)](http://data.library.amnh.org:8082/orbeon/xeac/)
 
 A database of museum related entities: people, departments (some), permanent halls, expeditions. Provides general information about the entities, some more detailed than others. Includes links to related entities and related materials providing a very rich resource for entity networks, or identity constellations. See the [Whitney South Sea Expedition] (http://data.library.amnh.org:8082/orbeon/xeac/id/amnhc_2000164#relations). The names and resources have all been hard-coded into the record, but we anticipate a future where the relationships may be pulled together dynamically. Very useful to note: controlled and local versions of the names are identified, geographic locations are listed separately and linked to external databases, includes structured data such as timelines, associated dates and roles. There is huge potential for visualization using this metadata. Unlike the above resources, xEAC provides information the who, what, when, where and why of content creators. All identities in the database have unique IDs.
-
-**SNAC, International cooperative for entities:** [http://socialarchive.iath.virginia.edu/snac/search] (http://socialarchive.iath.virginia.edu/snac/search)
-
-SNAC is also a database for entities. It has been called the "Facebook for dead people" because of the relational networks. The current beta prototype includes hundreds of thousands of records, mostly derived from catalog and finding aid (archives) descriptions. This may not be helpful in this challenge, but we are planning to contribute many of our records to the database. Below is a [rough visualization] (http://socialarchive.iath.virginia.edu/ark:/99166/w6wx3qrw?mode=RGraph) of their [Whitney South Sea Expedition] (http://socialarchive.iath.virginia.edu/ark:/99166/w6wx3qrw) identity constellation.
-
-![Whitney South Sea Expedition identity constellation by SNAC](https://github.com/amnh/HackTheStacks/blob/master/images/snac_whitneyVisual.png)
-
-**Biodiversity Heritage Library (external partner):** [http://www.biodiversitylibrary.org] (http://www.biodiversitylibrary.org)
-
-AMNH is a participating member of this consortium of natural history and botanical libraries. We contribute digitized publications and field work to be accessed openly in a global “biodiversity commons.” There is some overlap between DSpace and BHL. Like DSpace, this is useful for searching content within a resource and pulling graphic elements or images for the results page.
-
-**Wordpress, blog platform for special projects:** [http://images.library.amnh.org/hiddencollections/] (http://images.library.amnh.org/hiddencollections/)
-
-An outreach tool used to highlight archival material housed in our collections and describe our grant project goals. Posts feature unique artifacts and general backgrounds written by student interns. We published lists of entities in spreadsheets and other useful resources as a way of documenting our process of building out our descriptive metadata. This site can be mined for images relating to search queries. Not all images are captioned, but the content is described in the blog posts.
-
 
 * [xEAC](http://data.library.amnh.org:8082/orbeon/xeac/)
 *Documentation for API?*
 Dependency: email Ethan Gruber regarding API - does EXIST have an API
 
-* [ArchivesSpace](http://lbry-web-006.amnh.org:8080/][http://lbry-web-006.amnh.org:8080/)
-Documentation on [ArchivesSpace API](http://archivesspace.github.io/archivesspace/api/)
+---
 
-* [Hidden Collections – WordPress site Version 4.6.1](https://images.library.amnh.org/hiddencollections/)
-[WP REST API - plugin](https://wordpress.org/plugins/json-rest-api/)
+###[SNAC, International cooperative for entities](http://socialarchive.iath.virginia.edu/snac/search)
 
-###Computer Vision / Text Reading Implementations
+SNAC is also a database for entities. It has been called the "Facebook for dead people" because of the relational networks. The current beta prototype includes hundreds of thousands of records, mostly derived from catalog and finding aid (archives) descriptions. This may not be helpful in this challenge, but we are planning to contribute many of our records to the database. Below is a [rough visualization] (http://socialarchive.iath.virginia.edu/ark:/99166/w6wx3qrw?mode=RGraph) of their [Whitney South Sea Expedition] (http://socialarchive.iath.virginia.edu/ark:/99166/w6wx3qrw) identity constellation.
+
+![Whitney South Sea Expedition identity constellation by SNAC](https://github.com/amnh/HackTheStacks/blob/master/images/snac_whitneyVisual.png)
+
+---
+
+###[Biodiversity Heritage Library (external partner)](http://www.biodiversitylibrary.org)
+
+AMNH is a participating member of this consortium of natural history and botanical libraries. We contribute digitized publications and field work to be accessed openly in a global “biodiversity commons.” There is some overlap between DSpace and BHL. Like DSpace, this is useful for searching content within a resource and pulling graphic elements or images for the results page.
+
+---
+
+###[Wordpress, blog platform for special projects (Hidden Collections)](http://images.library.amnh.org/hiddencollections/)
+
+An outreach tool used to highlight archival material housed in our collections and describe our grant project goals. Posts feature unique artifacts and general backgrounds written by student interns. We published lists of entities in spreadsheets and other useful resources as a way of documenting our process of building out our descriptive metadata. This site can be mined for images relating to search queries. Not all images are captioned, but the content is described in the blog posts.
+
+* [WP REST API - plugin](https://wordpress.org/plugins/json-rest-api/)
+
+---
+
+##Computer Vision / Text Reading Implementations
 
 * https://bitbucket.org/petermr/imageanalysis: Basic routines for processing scientific and similar diagrams. Primarily works on clear primitives shapes (lines, symbols, curves, polygons, clear text).
 
