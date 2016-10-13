@@ -9,10 +9,9 @@ These systems are the central focus of the [AMNH API Portal challenge](https://g
 Sierra is the online catalog for all analog library media. It contains *descriptions of books, serials, archives, art, videos, and special collections*. Some records have links to [[DSpace|https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#digital-library-dspace]] and [[Biodiversity Heritage Library|https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#biodiversity-heritage-library-bhl]]. It's the best place to begin a search as it crosses formats and location. Downside: for collections-based material, the descriptions may be too general and relevant content may not come up in a search.
 
 **Sierra example:** [American Museum novitates](http://libcat1.amnh.org/search?/Xnovitates&SORT=DZ/Xnovitates&SORT=DZ&extended=1&SUBKEY=novitates/1%2C3957%2C3957%2CE/frameset&FF=Xnovitates&SORT=DZ&10%2C10%2C).
-
-**Sierra REST API documentation:** 
-  * [Models, schema, and parameters](https://sandbox.iii.com/docs/Content/zReference/operations.htm)
-  * [REST resource objects](https://sandbox.iii.com/docs/Content/zReference/resources.htm)
+ 
+  * [**Sierra REST API documentation: Models, schema, and parameters**](https://sandbox.iii.com/docs/Content/zReference/operations.htm)
+  * [**Sierra REST API documentation: REST resource objects**](https://sandbox.iii.com/docs/Content/zReference/resources.htm)
   * [Sierra developer portal](https://developer.iii.com) *Need to generate API keys*
 
 --- 
