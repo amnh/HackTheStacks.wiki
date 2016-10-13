@@ -21,9 +21,18 @@ Sierra is the online catalog for all analog library media. It contains descripti
 
 Omeka contains digitized images and catalog numbers from the library's vast photo negative and slide collection, primarily used in web publishing. It also includes Rare Books and some archives materials. Pull for image-based results and metadata (location, content, and identities may be included).
 
+* [**Documentation on the Omeka API**](https://omeka.org/codex/Managing_API_Settings)
+
+--- 
+
 **Digital Library (DSpace):** [http://digitallibrary.amnh.org/handle/2246/6049] (http://digitallibrary.amnh.org/handle/2246/6049)
 
 The Library's digital repository for AMNH publications such as scientific publications, Annual Reports, and others. Also includes some research data sets, manuscripts and dissertations from the Richard Gilder Graduate School. There is duplication of metadata from the Library's catalog. Possible use of keyword search of OCR text for relevant hits. This could borrow from Snippet Search to highlight the best matches. Publication covers may be used as graphic representations. Images may be searched based on their captions.
+
+* [AMNH DSpace Digital Repository](http://digitallibrary.amnh.org/)
+* [DSpace Open Archives Initiative Harvesting](http://digitallibrary.amnh.org/oai/request?verb=Identify)
+* [SWORD](https://www.digitallibrary.amnh.org/sword/)
+
 
 **Special Collections Archives (ArchivesSpace):** [http://data.library.amnh.org:8081/] (http://data.library.amnh.org:8081/)
 
@@ -48,19 +57,12 @@ AMNH is a participating member of this consortium of natural history and botanic
 An outreach tool used to highlight archival material housed in our collections and describe our grant project goals. Posts feature unique artifacts and general backgrounds written by student interns. We published lists of entities in spreadsheets and other useful resources as a way of documenting our process of building out our descriptive metadata. This site can be mined for images relating to search queries. Not all images are captioned, but the content is described in the blog posts.
 
 
-* [AMNH DSpace Digital Repository](http://digitallibrary.amnh.org/)
-* [DSpace Open Archives Initiative Harvesting](http://digitallibrary.amnh.org/oai/request?verb=Identify)
-* [SWORD](https://www.digitallibrary.amnh.org/sword/)
-
 * [xEAC](http://data.library.amnh.org:8082/orbeon/xeac/)
 *Documentation for API?*
 Dependency: email Ethan Gruber regarding API - does EXIST have an API
 
 * [ArchivesSpace](http://lbry-web-006.amnh.org:8080/][http://lbry-web-006.amnh.org:8080/)
 Documentation on [ArchivesSpace API](http://archivesspace.github.io/archivesspace/api/)
-
-* [AMNH Digital Special Collections – Omeka site](http://images.library.amnh.org/digital/)
-Administrator may issue API key and manage permissions for keys issued. [Documentation on the Omeka API](https://omeka.org/codex/Managing_API_Settings)
 
 * [Hidden Collections – WordPress site Version 4.6.1](https://images.library.amnh.org/hiddencollections/)
 [WP REST API - plugin](https://wordpress.org/plugins/json-rest-api/)
