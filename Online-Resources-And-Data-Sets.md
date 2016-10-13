@@ -67,6 +67,8 @@ SNAC is also a database for entities. It has been called the "Facebook for dead 
 
 AMNH is a participating member of the BHL consortium of natural history and botanical libraries. We contribute digitized publications and field work to be accessed openly in a global "biodiversity commons." There is some overlap between [[DSpace|https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#digital-library-dspace]] and BHL. Like DSpace, this is useful for searching content within a resource and pulling graphic elements or images for the results page.
 
+* [**Biodiversity Heritage Library API**](https://biodivlib.wikispaces.com/Developer+Tools+and+API)
+
 ---
 
 ###[Wordpress, blog platform for special projects (Hidden Collections)](http://images.library.amnh.org/hiddencollections/)
