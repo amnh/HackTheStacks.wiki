@@ -2,7 +2,7 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**AMNH API Portal**](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal): A Unified Online Gateway for AMNH APIs (**x-y solutions**) {_Jen Cwiok_} **_{Expanding Public Access}_**
 
-* [**AMNH Field Book Registry Interface for ArchivesSpace**](https://github.com/amnh/HackTheStacks/wiki/AMNH-Field-Book-Registry-interface-for-ArchivesSpace): Implement an ArchiveSpace Tool to Track/Manage the Lifecycle of Field Books and Ancillary Materials (**4 solutions**) {_Greg Raml_} **_{Improving AMNH Research}_**
+* [**AMNH Field Book Registry Interface for ArchivesSpace**](https://github.com/amnh/HackTheStacks/wiki/AMNH-Field-Book-Registry-interface-for-ArchivesSpace): Implement an ArchivesSpace Tool to Track/Manage the Lifecycle of Field Books and Ancillary Materials (**4 solutions**) {_Greg Raml_} **_{Improving AMNH Research}_**
 
 * [**Cabinet of Curiosities**](https://github.com/amnh/HackTheStacks/wiki/Cabinet-of-Curiosities): Use the Museum's Library and Special Collections to Tell the Story/History of the Museum (**3-4 solutions**) {_Rebecca Morgan_} **_{Expanding Public Access}_**
 
