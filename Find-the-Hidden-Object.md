@@ -1,4 +1,6 @@
-## **Background**
+> ####Use Shape and Object Recognition to Tag Images with Richer Metadata
+
+##Background
 
 [Digital Special Collections](http://images.library.amnh.org/digital/) (DSC) is an ongoing effort to provide Museum staff, researchers, and the general public with access to the rich Photographic Collection in the Museum's Library of over a million images. More than 18,000 images are currently cataloged and public, with more added each week and assigned to 15 named collections, thus far, and a larger general collection. There are images from all of the topics in the natural sciences including ethnology.  The Photographic Collection chronicles the history of scientific study and exploration by Museum staff around the globe since the Museum's founding in 1869. Images document field work, expeditions, science education, specimens, and exhibition preparation. Cataloging this volume and range of data with standards and controlled vocabularies is a unique and specialized effort within the digitization program.  
 
