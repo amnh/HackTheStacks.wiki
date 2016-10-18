@@ -52,4 +52,38 @@ Below are a number of example sites from other institutions who have created API
 * [NASA API](https://api.nasa.gov/#getting-started)
 * [Biodiversity Heritage Library API](https://biodivlib.wikispaces.com/Developer+Tools+and+API)
 
+
+# Sharing Vocabs
+
+Consistency is the key to creating useful metadata. Applying controlled terms to resources will allow for better discovery potential. 
+
+We need a centralized tool for controlled vocabularies used in the museum: to share locally controlled names and pull controlled names from trusted sources such as the Library of Congress. This app will allow the Library to share and update terms with other departments in the museum. Synonyms of variant or alternative terms should also be searchable but directed to the controlled term.
+
+### **Types of Ontologies**
+* Persons
+* Corporations
+* Subject headings
+* Format
+* Titles (variant titles)
+* Geographical location
+* Roles
+* Location of material (local)
+
+### **Sources**
+[Library of Congress] (http://id.loc.gov/)
+* persons, corporations, subject headings, format, titles, geographic locations, roles
+
+[Getty, Thesaurus of Geographic Names] (http://www.getty.edu/research/tools/vocabularies/tgn/)
+* geographic locations
+
+Local lists
+* persons, corporations, location of material, and anything else that does not have an authority
+
+### **We need this tool to**
+* Add/Delete terms
+* Update lists automatically
+* Identify dupes in order to establish one controlled term for each name
+* Assign synonyms
+* Plugin to existing databases for auto-suggestions from our pool of terms
+
 ##Resources
