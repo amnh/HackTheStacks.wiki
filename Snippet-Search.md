@@ -11,7 +11,7 @@ Unfortunately, the server that this site is running on will be taken down by end
 #### Challenge
 We need an interface that would allow us to search across library resources based on keywords and provide browsable “snippets” of information.  The user can then choose to look at the full document(s) based on these “snippet views” This is a more granular search than the “Dynamic Reference Search” challenge.
 
-In terms of the existing interface, the "relevance" pie chart is not that relevant. The context of the keyword in the sentences of the search results is the most relevant aspect - but can you find more useful contexts, especially after examining the DSpace API? We're open to your ideas!
+In terms of the existing interface, the "relevance" pie chart is not that relevant. The context of the keyword in the sentences of the search results is the most relevant aspect - but can you find more useful contexts, especially after examining the DSpace API? We're open to your ideas! One obvious filter would be to select or deselect which of the sub-collections in the research library are searched.
 
 ## Solutions
 
