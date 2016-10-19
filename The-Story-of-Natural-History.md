@@ -25,7 +25,14 @@ This Challenge can cover any topic but some particularly useful ones would be:
     Why Humans Should Explore the moon
     Why Humans Should Explore Mars
 
+
 ####Datasets
 
     Why We Explore Space
     http://www.nasa.gov/exploration/whyweexplore/why_we_explore_main.html
+
+* http://www.amnh.org/our-research
+* http://www.amnh.org/about-the-museum/press-center/(category)/science/(year)/any
+* https://www.flickr.com/photos/biodivlibrary/
+* http://eol.org/
+
