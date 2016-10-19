@@ -8,20 +8,18 @@ Unfortunately, the server that this site is running on will be taken down by end
 **Current annual reports search results interface**
 ![Current annual reports search results interface](https://github.com/amnh/HackTheStacks/blob/master/challenges/Snippet_Search/images/snippet.png)
 
-
-
-### Challenge
+#### Challenge
 We need an interface that would allow us to search across library resources based on keywords and provide browsable “snippets” of information.  The user can then choose to look at the full document(s) based on these “snippet views” This is a more granular search than the “Dynamic Reference Search” challenge.
 
 ## Solutions
 
 Consider creating solutions in the languages / platforms that ArchivesSpace is built in to be able to cleanly contribute back to their open source project. (get languages / platforms)
 
-### Dynamic
+#### Dynamic
 * We want this tool to access the live versions of existing databases (Omeka DSPACE, Central Archive) For Central * * * * * Archive where would cards live?
 * We want this to be created in a way that is extensible so we can add resources (ie DAM archival resources such as press releases, correspondence)
 
-### Visual
+#### Visual
 * Display snippets of information with a link to expand
 * User-friendly display (mobile-friendly?)
 * Designed to be visually appealing, organizing a lot of information that is easy to read and navigate. Ideally a results page would display a list of relevant publications with a snippet of the search term in context for a user to browse without having to open a separate document.
