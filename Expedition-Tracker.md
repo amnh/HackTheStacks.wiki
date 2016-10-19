@@ -12,6 +12,11 @@ The goal is to create a tool that would allow the museum to track these field no
 
 Audience: internal museum and scientific staff. To be used museum-wide regardless of who owns them, or the format that the field notes are in (hard copy, electronic, bound v.s. loose sheets, photographs, video etc...)
 
+## Solutions
+
+Consider creating solutions in the languages / platforms that ArchivesSpace is built in to be able to cleanly contribute back to their open source project. (get languages / platforms)
+
+
 ### Data Available
 Library catalog
 Department inventories
