@@ -1,19 +1,27 @@
 > ####Discover and Dynamically Create Reference Links Between Publications and Catalogued Specimens
 
 ##Background
+
 #### Problem: 
 1. Currently there is no easy way to link AMNH science publications to specimens in our research collections. We would like a solution to dynamically create bibliography that would match references to publications to specimen numbers in our collection database (KE EMu - http://kesoftware.com/). 
 2. We have scanned specimen catalog cards but the jpegs are not named but specimen or catalog number so there is no way to find a card that pertains to a specific specimen.  We would like to be able to search the cards for a specimen name or number and ultimately, we would like to attach the jpeg of the card to the corresponding specimen record in the collection database (KE EMu - http://kesoftware.com/).
 
-## Challenge: 
-1. Extract specimen numbers/names from digitized Scientific Publications(http://digitallibrary.amnh.org/handle/2246/5) and match them to corresponding numbers/names in collections databases and output a bibliography in XML format that could be imported into KE Emu.
-2. Extract jpegs labeled with specimen numbers/names from digitized Scientific Publications(http://digitallibrary.amnh.org/handle/2246/5)
-3. Extract the scientific name and the catalog number (if available) from jpegs of specimen catalog cards and insert this data for each card / catalog page into a spreadsheet with the name of the file in which it appears (ie: p0005_74101.jpg)
-
-## Audience: 
+#### Audience: 
 Scientific staff, researchers, interested public
 
 ---
+
+## Solutions
+ 
+1. Extract specimen numbers/names from digitized Scientific Publications (http://digitallibrary.amnh.org/handle/2246/5) and match them to corresponding numbers/names in collections databases and output a bibliography in XML format that could be imported into KE Emu.
+
+2. Extract jpegs labeled with specimen numbers/names from digitized Scientific Publications (http://digitallibrary.amnh.org/handle/2246/5)
+
+3. Extract the scientific name and the catalog number (if available) from jpegs of specimen catalog cards and insert this data for each card / catalog page into a spreadsheet with the name of the file in which it appears (ie: p0005_74101.jpg)
+
+---
+
+## Resources: 
 
 ###[**AMNH Vertebrate Zoology EMu site**](http://sci-web-001.amnh.org/db/emuwebamnh/index.php)
 
@@ -21,7 +29,6 @@ EMu is a comprehensive and flexible collections management system, and is used f
  
   * [**EMu's Database Engine documentation**](http://kesoftware.com/support/documentation/the-database-engine)
 
-## Resources: 
 - [SciPubs in DSpace, Science databases online](http://digitallibrary.amnh.org/handle/2246/5)
 - http://sci-web-001.amnh.org/db/emuwebamnh/index.php 
 - http://research.amnh.org/iz/types_db/
@@ -29,6 +36,5 @@ EMu is a comprehensive and flexible collections management system, and is used f
 - http://kesoftware.com
 
 - Deep Dive, Stanford
-- Biodiversity Heritage Library API: “The first version of the API was limited to data related to scientific names found in the BHL collection; version 2 adds access to title, author, volume, and page information.” http://biodivlib.wikispaces.com/Developer+Tools+and+API
 
 - Text Mining Museum Specimen IDs - http://rossmounce.co.uk/2015/05/19/text-mining-for-museum-specimen-identifiers/
