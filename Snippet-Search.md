@@ -15,6 +15,8 @@ We need an interface that would allow us to search across library resources base
 
 ## Solutions
 
+Consider creating solutions in the languages / platforms that ArchivesSpace is built in to be able to cleanly contribute back to their open source project. (get languages / platforms)
+
 ### Dynamic
 * We want this tool to access the live versions of existing databases (Omeka DSPACE, Central Archive) For Central * * * * * Archive where would cards live?
 * We want this to be created in a way that is extensible so we can add resources (ie DAM archival resources such as press releases, correspondence)
