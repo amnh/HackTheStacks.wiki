@@ -16,7 +16,7 @@ All challenge pages are listed below; every challenge has sections titled "Backg
 
 * [**Museum Time Machine**](https://github.com/amnh/HackTheStacks/wiki/Museum-Time-Machine): Create a User Experience that Virtually "Recreates" the Museum at Various Points in History (**3 solutions**) {_Tom Baione_} **_{Enhancing Education}_**
 
-* [**Snippet Search**](https://github.com/amnh/HackTheStacks/wiki/Snippet-Search): Build an Interface to Add Context to Keyword Searches Across Library Resources and Provide "Snippets" with Search Results (**2 solutions**) {_Mai Reitmeyer_} **_{Improving AMNH Research}_**
+* [**Snippet Search**](https://github.com/amnh/HackTheStacks/wiki/Snippet-Search): Build an Improved Interface on DSpace to Add Context to Keyword Searches and Provide "Snippet" Search Results (**2 solutions**) {_Mai Reitmeyer_} **_{Improving AMNH Research}_**
 
 * [**The Evolution of Darwin's Notes**](https://github.com/amnh/HackTheStacks/wiki/The-Evolution-of-Darwin's-Notes): Explore Darwin's Own "Excised" Notes on Evolution and Piece Them Together (**As many solutions as needed**) {_David Kohn_} **_{Enhancing Education}_**
 
