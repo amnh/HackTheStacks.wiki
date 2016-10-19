@@ -15,16 +15,14 @@ Scientific staff, researchers, interested public
 
 ---
 
-###EMu
+###[**AMNH Vertebrate Zoology EMu site**](http://sci-web-001.amnh.org/db/emuwebamnh/index.php)
 
-EMu is a comprehensive and flexible collections management system, and is used for multiple divisions of vertebrate zoology at AMNH. It contains . It's the best place to begin a search as it crosses formats and location. Downside: for collections-based material, the descriptions may be too general and relevant content may not come up in a search.
+EMu is a comprehensive and flexible collections management system, and is used for multiple divisions of vertebrate zoology at AMNH including Herpetology, Ichthyology, Mammalogy, and Ornithology. It contains . It's the best place to begin a search as it crosses formats and location. Downside: for collections-based material, the descriptions may be too general and relevant content may not come up in a search.
  
   * [**EMu's Database Engine documentation**](http://kesoftware.com/support/documentation/the-database-engine)
-  * [**AMNH Vertebrate Zoology EMu site**](http://sci-web-001.amnh.org/db/emuwebamnh/index.php): Contains EMu databases for Herpetology, Ichthyology, Mammalogy, Ornithology, Vertebrate Zoology
 
 ## Resources: 
-- SciPubs in DSpace, Science databases online
-- http://digitallibrary.amnh.org/handle/2246/5 
+- [SciPubs in DSpace, Science databases online](http://digitallibrary.amnh.org/handle/2246/5)
 - http://sci-web-001.amnh.org/db/emuwebamnh/index.php 
 - http://research.amnh.org/iz/types_db/
 - http://research.amnh.org/paleontology/search.php
