@@ -1,4 +1,7 @@
-## Problem: 
+> ####Discover and Dynamically Create Reference Links Between Publications and Catalogued Specimens
+
+##Background
+#### Problem: 
 1. Currently there is no easy way to link AMNH science publications to specimens in our research collections. We would like a solution to dynamically create bibliography that would match references to publications to specimen numbers in our collection database (KE EMu - http://kesoftware.com/). 
 2. We have scanned specimen catalog cards but the jpegs are not named but specimen or catalog number so there is no way to find a card that pertains to a specific specimen.  We would like to be able to search the cards for a specimen name or number and ultimately, we would like to attach the jpeg of the card to the corresponding specimen record in the collection database (KE EMu - http://kesoftware.com/).
 
