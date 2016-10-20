@@ -1,4 +1,6 @@
-## Use Computer Vision to Explore Darwin's Own "Excised" Notes on Evolution and Piece Them Together
+> ####Use Computer Vision to Explore Darwin's Own "Excised" Notes on Evolution and Piece Them Together
+
+##Background
 
 Discovering Darwin's process of writing and note taking. When he developed the theory of natural selection - show how he moved from LaMarck to natural selection.
 
