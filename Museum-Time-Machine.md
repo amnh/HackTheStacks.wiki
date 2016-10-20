@@ -29,7 +29,7 @@ Prep step: Gather Resources:
 * [Natural History Magazine (DSpace)](http://digitallibrary.amnh.org/handle/2246/6049)
 * [American Museum Journal (DSpace)](http://digitallibrary.amnh.org/handle/2246/6049)
 * [Museum General Hall Guides (BHL)](http://www.biodiversitylibrary.org/bibliography/68174#/summary)
-* [Digital Special Collections (Omeka)](http://images.library.amnh.org/digital/): Marry hall Name/Date to floor plan {NEED TO ADD A LINK TO A DEFINED SUBSET - Dynamic buckets to scrap OMEKA by date}
+* [Digital Special Collections (Omeka)](http://images.library.amnh.org/digital/): Marry hall Name/Date to floor plan {NEED TO ADD A LINK TO A DEFINED SUBSET - Dynamic buckets to scrape OMEKA by date}
 * [Previous Floorplans (Internet Archive Wayback Machine)](
 https://web.archive.org/web/20110429074932/http://www.amnh.org/exhibitions/permanent/flash.php?framenum=1) {FILES TO BE ATTACHED}
 * [Interactive floor plan of current space](http://www.amnh.org/plan-your-visit/interactive-floor-plan)
