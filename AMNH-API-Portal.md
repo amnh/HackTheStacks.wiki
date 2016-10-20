@@ -48,4 +48,5 @@ A few possible solutions:
 * [Online Resources And Data Sets](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets): All links and documentation for Library information system APIs
 * [Library of Congress](http://id.loc.gov/): persons, corporations, subject headings, format, titles, geographic locations, roles
 * [Getty, Thesaurus of Geographic Names](http://www.getty.edu/research/tools/vocabularies/tgn/): geographic locations
+* [Museum Personal Names](http://images.library.amnh.org/hiddencollections/wp-content/uploads/2011/12/MASTER_amnhPersons_20140618.pdf)
 * [Our local lists: persons, corporations, location of material, and anything else that does not have an authority](https://docs.google.com/spreadsheets/d/1uk8RjsOo1F9ErQEn_F-4ymHhCVFPgRWEg_65jHbMry8/edit?usp=sharing)
