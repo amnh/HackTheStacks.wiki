@@ -4,7 +4,7 @@
 * [Online Resources And Data Sets](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets)
 * [Code of Conduct](https://github.com/amnh/HacktheStacks/blob/master/README.md)
 
-_**Make sure you have accepted your Github invitation and are on a team in the [HackTheStacks organization](http://github.com/HacktheStacks)! Your repositories MUST all be created in the Hack the Stacks org.**_
+_**Make sure you have accepted your GitHub invitation and are on a GitHub team in the [HackTheStacks organization](http://github.com/HacktheStacks)! Your repositories MUST all be created in the Hack the Stacks org.**_
 
 [**Sign up for the Slack**](http://hackthestacks.herokuapp.com) and join channels related to your challenge / interests. 
 
