@@ -2,7 +2,7 @@
 
 ##Background
 
-Wouldn't it be cool if we could virtually "recreate" the museum at various points in history? Museum Time Machine would create a user experience that virtually shows people what the museum has looked like and what was exhibited in the past, using images, floor plans, and information from museum publications. To create a user experience that shows people what the museum looked like and what was exhibited in the past. 
+Wouldn't it be cool if we could virtually "recreate" the museum at various points in history? Museum Time Machine would create a user experience that virtually shows people what the museum has looked like and what was exhibited in the past, using images, floor plans, and information from museum publications. The goal is to _**create a user experience that shows people what the museum looked like and what was exhibited in the past.**_ 
 
 ![AMNH 1880](https://github.com/amnh/HackTheStacks/blob/master/challenges/Museum_Time_Machine/images/324747_FloorPlan_1880.jpg)
 
