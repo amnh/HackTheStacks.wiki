@@ -1,4 +1,4 @@
-> ####Use Shape and Object Recognition to Tag Images with Richer Metadata
+> ####Use Computer Vision, Shape and Object Recognition to Tag Images with Richer Metadata
 
 ##Background
 
