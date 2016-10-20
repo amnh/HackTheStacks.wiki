@@ -26,7 +26,7 @@ Prep step: Gather Resources:
 ##Resources
 * [Entity records for Halls](https://github.com/amnh/HackTheStacks/blob/master/challenges/Museum_Time_Machine/data/PermHalls_allFloors_hackathon.xlsx)
 * [Annual Reports](http://lbry-web-003.amnh.org/museum/annual_reports)
-* [Natural History Magazine (DSpace)](http://digitallibrary.amnh.org/handle/2246/6049)
+* [Natural History Magazine (DSpace)](http://digitallibrary.amnh.org/handle/2246/6144)
 * [American Museum Journal (DSpace)](http://digitallibrary.amnh.org/handle/2246/6049)
 * [Museum General Hall Guides (BHL)](http://www.biodiversitylibrary.org/bibliography/68174#/summary)
 * [Digital Special Collections (Omeka)](http://images.library.amnh.org/digital/): Marry hall Name/Date to floor plan {NEED TO ADD A LINK TO A DEFINED SUBSET - Dynamic buckets to scrape OMEKA by date}
