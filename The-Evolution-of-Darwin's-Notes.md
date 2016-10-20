@@ -1,4 +1,4 @@
-## Determine the Order of Darwin's thoughts
+## Use Computer Vision to Explore Darwin's Own "Excised" Notes on Evolution and Piece Them Together
 
 Discovering Darwin's process of writing and note taking. When he developed the theory of natural selection - show how he moved from LaMarck to natural selection.
 
