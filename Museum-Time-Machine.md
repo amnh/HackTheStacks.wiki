@@ -2,9 +2,11 @@
 
 ##Background
 
-Wouldn't it be cool if we could virtually "recreate" the museum at various points in history? Museum Time Machine would create a user experience that virtually shows people what the museum has looked like and what was exhibited in the past, using images, floor plans, and information from museum publications.
+Wouldn't it be cool if we could virtually "recreate" the museum at various points in history? Museum Time Machine would create a user experience that virtually shows people what the museum has looked like and what was exhibited in the past, using images, floor plans, and information from museum publications. To create a user experience that shows people what the museum looked like and what was exhibited in the past. 
 
-**Challenge**: To create a user experience that shows people what the museum looked like and what was exhibited in the past. 
+![AMNH 1880](https://github.com/amnh/HackTheStacks/blob/master/challenges/Museum_Time_Machine/images/324747_FloorPlan_1880.jpg)
+
+---
 
 ##Solutions
 
@@ -15,26 +17,21 @@ Include all images of halls that no longer exist (for example, Eskimo Hall, Eart
 If there are images of current permanent halls from the time they opened and some element is different, they should be included: if they look identical to today's hall, they should not be included.
 
 **Audience**: Public, Researchers, Museum Staff
-
-![AMNH 1880](https://github.com/amnh/HackTheStacks/blob/master/challenges/Museum_Time_Machine/images/324747_FloorPlan_1880.jpg)
-
-##Resources
-* Entity records for Halls
-* [Annual Reports] (http://lbry-web-003.amnh.org/museum/annual_reports)
-* [Natural History Magazine](http://digitallibrary.amnh.org/handle/2246/6049)
-* [Museum General Guides] (http://www.biodiversitylibrary.org/bibliography/68174#/summary)
-* [American Museum Journal] (http://digitallibrary.amnh.org/handle/2246/6049)
-* any other publicly available resource (digitized newspapers with images?)
-* [Digital Special Collections] (http://images.library.amnh.org/digital/) [NEED TO ADD A LINK TO A DEFINED SUBSET]
-* [Floor plans of current space] (http://www.amnh.org/plan-your-visit/interactive-floor-plan)
-* [Previous Floorplans on Internet Archive] (
-https://web.archive.org/web/20110429074932/http://www.amnh.org/exhibitions/permanent/flash.php?framenum=1) [FILES TO BE ATTACHED]
-* [Museum website] (http://www.amnh.org)
-
 Prep step: Gather Resources:
-* Library floor plan – (Wayback Machine)
-* General hall guides (BHL)
-* Hall Name/Date (OMEKA) and marry to floor plan
-* Dynamic buckets to scrap OMEKA by date
 * External/entrance images: Architectural details building
 * Date and section at least
+
+---
+
+##Resources
+* [Entity records for Halls](https://github.com/amnh/HackTheStacks/blob/master/challenges/Museum_Time_Machine/data/PermHalls_allFloors_hackathon.xlsx)
+* [Annual Reports](http://lbry-web-003.amnh.org/museum/annual_reports)
+* [Natural History Magazine (DSpace)](http://digitallibrary.amnh.org/handle/2246/6049)
+* [American Museum Journal (DSpace)](http://digitallibrary.amnh.org/handle/2246/6049)
+* [Museum General Hall Guides (BHL)](http://www.biodiversitylibrary.org/bibliography/68174#/summary)
+* [Digital Special Collections (Omeka)](http://images.library.amnh.org/digital/): Marry hall Name/Date to floor plan {NEED TO ADD A LINK TO A DEFINED SUBSET - Dynamic buckets to scrap OMEKA by date}
+* [Floor plans of current space](http://www.amnh.org/plan-your-visit/interactive-floor-plan)
+* [Previous Floorplans (Internet Archive Wayback Machine)](
+https://web.archive.org/web/20110429074932/http://www.amnh.org/exhibitions/permanent/flash.php?framenum=1) [FILES TO BE ATTACHED]
+* [AMNH website] (http://www.amnh.org)
+* any other publicly available and license free resource you can find (digitized newspapers with images?)
