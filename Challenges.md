@@ -8,7 +8,7 @@ All challenge pages are listed below; every challenge has sections titled "Backg
 
 * [**Cabinet of Curiosities**](https://github.com/amnh/HackTheStacks/wiki/Cabinet-of-Curiosities): Use the Museum's Library and Special Collections to Tell the Story/History of the Museum (**x-y solutions**) {_Rebecca Morgan_} **_{Expanding Public Access}_**
 
-* [**Find the Hidden Object**](https://github.com/amnh/HackTheStacks/wiki/Find-the-Hidden-Object): Use Shape and Object Recognition to Tag Images with Richer Metadata (**x-y solutions**) {_Stacy Schiff_} **_{Improving AMNH Research}_**
+* [**Find the Hidden Object**](https://github.com/amnh/HackTheStacks/wiki/Find-the-Hidden-Object): Use Computer Vision, Shape and Object Recognition to Tag Images with Richer Metadata (**x-y solutions**) {_Stacy Schiff_} **_{Improving AMNH Research}_**
 
 * [**Library Metasearch**](https://github.com/amnh/HackTheStacks/wiki/Library-Metasearch): Create a Unified Interface to Browse All Internal and External Reference Descriptions ("Instant Answers") (**x-y solutions**) {_Iris Lee_} **_{Expanding Public Access}_**
 
