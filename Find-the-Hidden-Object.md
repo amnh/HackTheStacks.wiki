@@ -33,10 +33,10 @@ Image Catalogers would use the software to then make images more accessible to L
 
 ##Resources
 
-* [Digital Special Collections](http://images.library.amnh.org/digital/)
+* [Digital Special Collections (Omeka)](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#digital-special-collections-omeka)
 * [Anthropology Collections Database](https://anthro.amnh.org/collections)
 * [Expedition Names](http://images.library.amnh.org/hiddencollections/wp-content/uploads/2011/12/MASTER_amnhExpeditions_20140618.pdf)
 * Spreadsheets of Museum department staff over time? 
 * (EAC records in xEAC forthcoming, via Iris)
- * Google Vision API - https://cloud.google.com/vision/
+* Google Vision API - https://cloud.google.com/vision/
 * Facebook DeepMask and SharpMask - https://github.com/facebookresearch/deepmask
