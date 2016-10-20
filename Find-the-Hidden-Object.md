@@ -6,28 +6,18 @@
 
 Some images are part of collections that have a large amount of historical data to organize, and some images have no data at all. In many cases research must be done by image catalogers using a variety of Museum and Library sources. Using clues, such as location or date from the image source, the cataloger goes to the [AMNH Anthropology Collections Database](https://anthro.amnh.org/collections) and searches on available data, such as object name, material, culture name, or geographic location, to locate an item. And for items with a specimen number, cross-referencing is done in the aforementioned Anthropology database. In both cases, data are verified and/or entered into an image record in Omeka. Correctly identifying and naming images of specimens, artifacts, exhibits, and field work is an essential task for making images searchable and creating context throughout the Museum's science topics and its history.
 
-## **Challenge**
-
-The Anthropology Collections Database has images of many of the same items for which the Library has images, but that database has more comprehensive and reliable data. Images in Omeka that include a specimen number are most helpful, and are then manually verified by catalogers against the Anthropology Database. Conversely, many Library images do not include specimen numbers, such as images of expeditions and exhibits. Catalogers would benefit from a more automated method to identify artifacts in images and to verify library data through the Anthropology Collections database. It would be helpful if our software could recognize objects and specimen numbers to connect data between Digital Special Collections (Omeka) and Anthropology Collections Database. _Ultimately, we want to discover the gaps between our database and the Anthropology database and enhance our data in Omeka wherever possible._
+The Anthropology Collections Database has images of many of the same items for which the Library has images, but the Anthropology database has more comprehensive and reliable data. Images in the Library's Omeka that include a specimen number are most helpful, and are then manually verified by catalogers against the Anthropology Database. Conversely, many Library images do not include specimen numbers, such as images of expeditions and exhibits. Catalogers would benefit from a more automated method to identify artifacts in images and to verify library data through the Anthropology Collections database. It would be helpful if our software could recognize objects and specimen numbers to connect data between Digital Special Collections (Omeka) and Anthropology Collections Database. _Ultimately, we want to discover the gaps between our database and the Anthropology database and enhance our data in Omeka wherever possible._
 
 ---
 
 ##Solutions
 
-* Connect with and utilize data from the Anthropology Collections Database into DSC.  
-* Connect Anthropology image records with Library images.
-* Link to additional resources and possibly provide a Museum location if an item is on exhibit.
-* Recognize objects for which there is no data and suggest possible matches in regard to object name, material, design, or technique and utilize the data available.
-* Interface for cataloger to utilize data from Anthropology
-* An interface for a researcher to link out to other resources as well as get “similar items?”
- 
-**Audience** 
-
-Image Catalogers would use the software to then make images more accessible to Librarians, Museum staff, Researchers, and the Public.
-**Long Term Maintenance and Documentation Needs**
-* Periodic reindexing would be necessary to update our image collection with catalog numbers added by Anthropology.
-* A new data field would be ideal for enhancing data from other sources at different times.
-   New Field: Last Verified
+* Connect with and utilize data from the Anthropology Collections Database into DSC (Omeka).
+* Recognize objects for which there is no data in Omeka and suggest possible matches for object name, material, design, or technique and utilize the data available.
+* An interface for a cataloger to utilize data from Anthropology
+* An interface for a researcher to link out to other resources as well as discover "similar items"
+* Create a system which links to additional resources and possibly provide a Museum location if an item is on exhibit.
+* Connect Anthropology image records with Library images. (pending collaboration and access to Anthropology systems)
 
 ---
 
