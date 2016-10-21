@@ -10,10 +10,10 @@ An overarching goal is to use images that document how the museum's halls change
 
 You may want to review and collaborate with AMNH API Portal hackathon teams to discuss working with API wrappers around DSpace, Omeka, and BHL as documented on the [Online Resources And Data Sets](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets) page.
 
-Prep step: Gather Resources:
-* External/entrance images: Architectural details building
-* Date and section at least
-* Are the halls that no longer exist listed / denoted in Excel or somewhere else?
+    Prep step: Gather Resources:
+    * External/entrance images: Architectural details building
+    * Date and section at least
+    * Are the halls that no longer exist listed / denoted in Excel or somewhere else?
 
 ---
 
