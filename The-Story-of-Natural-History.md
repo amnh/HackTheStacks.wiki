@@ -19,17 +19,20 @@ One particularly great recent example of narratives that highlight the study of 
 
 We'd like to go broader in scope for this challenge, and explore the "why" and the "what" more than the "how" (as Shelf Life is more about "how").
 
-* An interactive, infographic, or series of infographics that depicts relationships between the various aspects of natural history
-* Develop a microsite which highlights one or more areas of impact on society that arise from the study of natural history
+This Challenge can cover any topic related to natural history but some particularly useful questions to answer would be:
 
-This Challenge can cover any topic related to natural history but some particularly useful ones would be:
-
-    Why study natural history?
+    What do we gain from studying natural history?
     What disciplines and studies relate to natural history?
     AMNH Expeditions - A historical overview
-    AMNH Expeditions – What do we learn?
+    AMNH Expeditions – What do we learn from exploring and collecting?
     The importance of conservation
-    Current research at AMNH
+    The breadth of recent research at AMNH
+
+Some possible solutions might be:
+
+* An interactive, infographic, or series of infographics that depicts relationships between the various aspects of natural history
+* Develop a microsite which highlights one or more areas of impact on society that arise from the study of natural history
+* Anything else you can think of!
 
 ---
 
