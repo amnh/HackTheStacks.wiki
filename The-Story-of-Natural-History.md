@@ -1,6 +1,6 @@
-### Create A Narrative that Answers the Question: "What is Natural History?"
+> ####Create A Narrative that Answers the Question: "What is Natural History?"
 
-####Background
+##Background
 
 People often wonder at all the things they can learn about at natural history museums, but don't necessarily have an understanding of what the study of natural history is all about. What can you make that will communicate to others what natural history is, and include all of the scientific, research, and educational disciplines that relate to it? Tell the world about natural history through the creation of compelling narratives and visualizations of stories, imagery, and data from AMNH.
 
@@ -13,7 +13,7 @@ Here is an example of a similar storytelling challenge posed by NASA - "Why We E
 
 ---
 
-####Solutions
+##Solutions
 
 One particularly great recent example of narratives that highlight the study of the natural sciences at the museum is the Shelf Life series of videos: http://www.amnh.org/shelf-life
 
