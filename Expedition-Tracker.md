@@ -10,23 +10,22 @@ The goal is to create a tool that would allow the museum to track these field no
 * In our catalog? In an archive collection?
 * Is it in the department? A staff person’s office? Who last took the item and is responsible for it?
 
+Field books primary source items or sometimes collections of items that straddle research disciplines, are always needed and never obsolete. For this reason the scientists often keep them close at hand. Over time they find their way into department field book collections, are transferred to the library as individual objects or as part of an archival collection. They are still being created today in current expeditions as born digital objects on hard drives. Can include a wide variety of formats. Cataloging the items or describing them in finding aids is helpful but is not an easy fit nor address tracking the work done on the item. They could easily exist in both the catalog and archive collections database but these are not ideal for tracking.
+
+This would allow for tracking actions or maybe work that’s been done with them in the library without forcing our databases/tools to do things they were not meant to do. We can not create item level records in our catalog and when you digitize you ideally need an item level record to connect the digital object to.
+
 Audience: internal museum and scientific staff. To be used museum-wide regardless of who owns them, or the format that the field notes are in (hard copy, electronic, bound v.s. loose sheets, photographs, video etc...)
+
+---
 
 ## Solutions
 
 Consider creating solutions in the languages / platforms that ArchivesSpace is built in to be able to cleanly contribute back to their open source project. (get languages / platforms)
 
+---
 
-### Data Available
-Library catalog
-Department inventories
-Department Reports -- can we get these?
+## Resources
 
-### Background
-Field books primary source items or sometimes collections of items that straddle research disciplines, are always needed and never obsolete. For this reason the scientists often keep them close at hand. Over time they find their way into department field book collections, are transferred to the library as individual objects or as part of an archival collection. They are still being created today in current expeditions as born digital objects on hard drives. Can include a wide variety of formats. Cataloging the items or describing them in finding aids is helpful but is not an easy fit nor address tracking the work done on the item. They could easily exist in both the catalog and archive collections database but these are not ideal for tracking.
-
-This would allow for tracking actions or maybe work that’s been done with them in the library without forcing our databases/tools to do things they were not meant to do. We can not create item level records in our catalog and when you digitize you ideally need an item level record to connect the digital object to.
-
-### Technical Requirements
-
-### Long Term Maintenance and Documentation Needs
+* Library catalog
+* Department inventories
+* Department Reports -- can we get these?
