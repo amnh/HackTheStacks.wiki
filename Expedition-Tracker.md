@@ -2,6 +2,11 @@
 
 ## Background
 
+Field expeditions are a major part of the Museum’s scientific mission, with researchers and curators participating in dozens of expeditions annually. From studying primates in Vietnam to surveying crocodiles in Cuba, fieldwork adds to the Museum's preeminent collections and informs its exhibitions and educational efforts.
+
+![All the AMNH expeditions that took place in 2015](https://github.com/amnh/HackTheStacks/blob/master/images/expeditions.png)
+_**All the AMNH expeditions that took place in 2015**_
+
 Any archival materials used to record the collection of specimens (such as field books) are often "dumped" into collections without doing much to capture the information within them before they're simply set aside. We need a way to track field notes in the museum as they are identified, cataloged, scanned, and made available online. There is no easy way to track these assets, they span every type of media, and there are many of them in the museum and they will always be important. This tool would track/manage the lifecycle of a field book no matter where it's held or how it's shared over time and also be a way to communicate access restrictions.
 
 The goal is to create a tool that would allow the museum to track these field notes items no matter the format/volume or location. We want to answer questions such as: 
