@@ -17,9 +17,7 @@ Here is an example of a similar storytelling challenge posed by NASA - "Why We E
 
 One particularly great recent example of a narrative that highlights the study of the natural sciences at the museum is the Shelf Life series of videos: http://www.amnh.org/shelf-life
 
-We'd like to go broader in scope for this challenge, and explore the "why" and the "what" more than the "how" (as Shelf Life is more about "how").
-
-This Challenge can cover any topic related to natural history but some particularly useful questions to answer would be:
+We'd like to go broader in scope for this challenge, and explore the "why" and the "what" more than the "how" (as Shelf Life is more about "how"). This challenge can cover any topic related to natural history but some particularly useful questions to answer would be:
 
     What do we gain from studying natural history?
     What disciplines and studies relate to natural history?
