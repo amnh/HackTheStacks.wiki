@@ -8,10 +8,11 @@ Unfortunately, the server that this site is running on will be taken down by end
 **Current annual reports search results interface**
 ![Current annual reports search results interface](https://github.com/amnh/HackTheStacks/blob/master/challenges/Snippet_Search/images/snippet.png)
 
-#### Challenge
 We need an interface that would allow us to search across library resources based on keywords and provide browsable “snippets” of information.  The user can then choose to look at the full document(s) based on these “snippet views” This is a more granular search than the “Dynamic Reference Search” challenge.
 
 In terms of the existing interface, the "relevance" pie chart is not that relevant. The context of the keyword in the sentences of the search results is the most relevant aspect - but can you find more useful contexts, especially after examining the DSpace API? We're open to your ideas! One obvious filter would be to select or deselect which of the sub-collections in the research library are searched.
+
+---
 
 ## Solutions
 
@@ -30,10 +31,8 @@ Consider creating solutions in the languages / platforms that ArchivesSpace is b
 * Provide facets to allow user to narrow search to one collection (ie Annual Reports) or multiple collections (ie Annual Reports and Natural History).
 * Autocomplete search queries based on authorities as in current Central archive search.
 
-### Privacy
-* Have levels of access for public, internal museum, library staff use -- needed for certain databases (Central Archives)
+---
 
-### Tracking? Analytics?
+##Resources
 
-### Might we feed this info to Biki Wiki?
 * [http://lbry-web-003.amnh.org/museum/annual_reports/sorted?m=r&srch=boas](http://lbry-web-003.amnh.org/museum/annual_reports/sorted?m=r&srch=boas)
