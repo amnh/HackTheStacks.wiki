@@ -12,7 +12,7 @@ Links to external databases can be entered manually in any one of these systems 
 
 All of these separate systems have their own public interfaces for searching and retrieving information and their own REST APIs. While some data may be duplicated in systems (e.g., finding aid data in ArchivesSpace also has a corresponding bibliographic record in Sierra), a user has to choose one of the systems to navigate to find what they are looking for. Many times, a user will repeat the same search on another system's portal page. It is important to describe the material using the most appropriate standards for the format; however, a user has to understand our particular library landscape in order to search the right tool.
 
-This challenge will _**absolutely require**_ review and collaboration with [AMNH API Portal](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal) hackathon teams to discuss working with API wrappers around DSpace, Omeka, and BHL as documented on the [Online Resources And Data Sets](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets) page.
+>     This challenge will _**absolutely require**_ review and collaboration with [AMNH API Portal](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal) hackathon teams to discuss working with API wrappers around DSpace, Omeka, and BHL as documented on the [Online Resources And Data Sets](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets) page.
 
 ---
 
