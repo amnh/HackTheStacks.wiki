@@ -23,7 +23,7 @@ Some possible solutions:
 
 * _**A mobile app that show people in the museum "What Was There".**_ A museum visitor could move throughout the halls and select images throughout time appropriate to their current location. Possibly also an augmented reality function?
 
-* _**A "Google Maps" style "street view" which has a time dimensional aspect**_ An experience that lets a user navigate around museum floor plans in space as well as in time! Potentially in virtual reality...?
+* _**A "Google Maps" style "street view" which has a time dimensional aspect.**_ An experience that lets a user navigate around museum floor plans in space as well as in time! Potentially in virtual reality...?
 
 * Whatever else you can think of!
 
