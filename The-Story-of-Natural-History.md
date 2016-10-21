@@ -6,12 +6,18 @@ People often wonder at all the things they can learn at natural history museums,
 
 This is an open-ended design challenge. The only requirement is that your project must come in the form of an app, a visualization, a video, an infographic, or some other interactive media, and is not to exceed 3 minutes.
 
-Here is an example of a storytelling challenge posed by NASA: "Why We Explore Space":
-    http://www.nasa.gov/exploration/whyweexplore/why_we_explore_main.html
+Here is an example of a similar storytelling challenge posed by NASA - "Why We Explore": 
+* [Space Apps Challenge - "Why We Explore"](https://2013.spaceappschallenge.org/challenge/why-we-explore/)
+* [Challenge Solutions](https://2013.spaceappschallenge.org/challenge/why-we-explore/#projects)
+* [NASA's Statements on Areas of Exploration](http://www.nasa.gov/exploration/whyweexplore/why_we_explore_main.html)
 
 ---
 
 ####Solutions
+
+One particularly great recent example of narratives that highlight the study of the natural sciences at the museum is the Shelf Life series of videos: http://www.amnh.org/shelf-life
+
+We'd like to go broader in scope for this challenge, and explore the "why" and the "what" more than the "how" (as Shelf Life is more about "how").
 
 * An interactive, infographic, or series of infographics that depicts relationships between the various aspects of natural history
 * Develop a microsite which highlights one or more areas of impact on society that arise from the study of natural history
@@ -31,6 +37,7 @@ This Challenge can cover any topic related to natural history but some particula
 
 * http://www.amnh.org/our-research
 * http://www.amnh.org/about-the-museum/press-center/(category)/science/(year)/any
+* http://www.amnh.org/explore/amnh.tv
 * https://www.flickr.com/photos/biodivlibrary/
 * http://eol.org/
 
