@@ -2,7 +2,7 @@ All challenge pages are listed below; every challenge has sections titled "Backg
 
 ---
 
-* [**AMNH API Portal**](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal): A Unified Online Gateway for AMNH APIs (**x-y solutions**) {_Jen Cwiok_} **_{Expanding Public Access}_**
+* [**AMNH API Portal**](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal): A Unified Online Gateway for AMNH APIs (**4 solutions**) {_Jen Cwiok_} **_{Expanding Public Access}_**
 
 * [**Cabinet of Curiosities**](https://github.com/amnh/HackTheStacks/wiki/Cabinet-of-Curiosities): Use the Museum's Library and Special Collections to Tell the Story/History of the Museum (**x-y solutions**) {_Rebecca Morgan_} **_{Expanding Public Access}_**
 
