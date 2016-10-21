@@ -1,6 +1,6 @@
 All challenge pages are listed below; every challenge has sections titled "Background", "Solutions", and "Resources". Each of these challenges has a museum librarian listed as the owner, and lists a primary goal of either: expanding public access, improving AMNH research, or enhancing education.
 
-The **Background** describes the problem(s) that the challenge is attempting to solve.
+The **Background** describes the problem(s) that the challenge is attempting to solve and overall goals.
 
 Each challenge proposes several **Solutions** which a team of 5 or more people can successfully build a working prototype of during the hackathon - but if you have more ideas for solutions that use the data in a novel way or achieve the goals of the challenge, please suggest them to Hack The Stacks organizers!
 
