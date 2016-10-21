@@ -2,19 +2,20 @@
 
 ##Background
 
-The AMNH library holds an extensive collection of publications and archives. Most of the resources can be found in catalogs available online. Additionally, the Museum’s publications are available in full text in the library’s digital repository. The Digital Special Collections holds thousands of images from digitized photographic negatives, archives and rare books. To support archive materials and primary resources, the library has been creating entity records of museum expeditions and expedition personnel, departments, permanent halls, and temporary exhibitions. These entity records provide general descriptions offering context and sometimes links to related resources in the museum.
+The AMNH library holds an extensive collection of publications and archives, most of which can be found in catalogs available online (Sierra). Additionally, the Museum's publications are available in full text in the library's digital repository (DSpace). The Digital Special Collections (Omeka) holds thousands of images from digitized photographic negatives, archives and rare books. To support archive materials and primary resources, the library has been creating entity records of museum expeditions and expedition personnel, departments, permanent halls, and temporary exhibitions (xEAC). These entity records provide general descriptions offering context and sometimes links to related resources in the museum.
  
-All of these resources combined provide a rich history of the museum itself through its staff, scientific research and expeditions or exhibitions and special events. To find this material efficiently, a user has to know where to search for a particular asset. For instance, a search for digitized images should be done using the [Omeka public interface](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#digital-special-collections-omeka). Primary materials are found in our [ArchivesSpace catalog](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#special-collections-archives-archivesspace) of archives and special collections. The [library's online catalog in Sierra](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#library-catalog-sierra) contains the majority of the library’s holdings, but descriptions are limited.
-### **Challenge**
-Links to external databases can be entered manually in any one system but it would be great to VIRTUALLY BROWSE ALL OF OUR DESCRIPTIONS USING A SINGLE INTERFACE.
+All of these resources combined provide a rich history of the museum itself through its staff, scientific research and expeditions or exhibitions and special events. To find this material efficiently, a user has to know where to search for a particular asset. For instance, a search for digitized images should be done using the [Omeka public interface](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#digital-special-collections-omeka). Primary materials (like field books and other expedition related items) are found in our [ArchivesSpace catalog](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#special-collections-archives-archivesspace) of archives and special collections. The [library's online catalog in Sierra](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#library-catalog-sierra) contains the majority of the library’s holdings, but descriptions are limited.
 
-Similar to the example from a Google search pictured below, the library wants to dynamically pull data into a visually appealing info sheet displaying relevant images and basic data with links to fuller descriptions. In other words, we want something that can generate a page “on the fly”.
+Links to external databases can be entered manually in any one of these systems but it would be great to _**virtually browse all of our descriptions using a single interface.**_ Similar to the example from a Google search pictured below, the library wants to dynamically pull data and generate a visually appealing "instant answer" or info sheet / card that displays relevant images and basic data with links to fuller descriptions.
 
 ![Henry Fairfield Osborn google search]( https://github.com/amnh/HackTheStacks/blob/master/images/henry%20fairfield%20osborn%20%20%20Google%20Search.png)
 
-All of these separate systems have their own public interface for searching and retrieving information. While some data may be duplicated in systems (e.g., finding aid data in ArchivesSpace also has a corresponding bibliographic record in Sierra), a user has to choose a system to navigate to find what they are looking for. Many times, a user will repeat the same search in another portal. It is important to describe the material using the most appropriate standards for the format; however, a user has to understand our particular library landscape in order to search the right tool.
+All of these separate systems have their own public interfaces for searching and retrieving information and their own REST APIs. While some data may be duplicated in systems (e.g., finding aid data in ArchivesSpace also has a corresponding bibliographic record in Sierra), a user has to choose one of the systems to navigate to find what they are looking for. Many times, a user will repeat the same search on another system's portal page. It is important to describe the material using the most appropriate standards for the format; however, a user has to understand our particular library landscape in order to search the right tool.
 
-### **Wish List**
+---
+
+## Solutions
+
 DYNAMIC
 * We don’t want yet another system to manage, but we do want this tool to access the live versions of existing databases
 * Generate related search queries, can be built upon search histories or inferred relationship based on content of materials being sourced; like a “You may also like” category?
@@ -45,5 +46,7 @@ Public, librarians and archivists, researchers, staff
 
 Note: This tool will help users find a broad range of library holdings when doing a search. A user can drill down to specific databases in order to see further descriptions (descriptive metadata, basically) on a particular asset, but this is not a tool for finding detailed information. For that, see “Keyword in Context (Mai)”.
 
-### **Databases & Resources**
+---
+
+## Resources
 
