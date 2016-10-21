@@ -36,9 +36,9 @@ Some possible solutions might be:
 
 ##Resources
 
-* http://www.amnh.org/our-research
-* http://www.amnh.org/about-the-museum/press-center/(category)/science/(year)/any
-* http://www.amnh.org/explore/amnh.tv
-* https://www.flickr.com/photos/biodivlibrary/
-* http://eol.org/
-
+* [AMNH Research](http://www.amnh.org/our-research)
+* [AMNH Press Center](http://www.amnh.org/about-the-museum/press-center/(category)/science/(year)/any)
+* [AMNH.tv](http://www.amnh.org/explore/amnh.tv)
+* [Biodiversity Heritage Library Flickr](https://www.flickr.com/photos/biodivlibrary/): Tens of thousands of images from BHL, all linked back to their site (possibly accessible via [BHL's API](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#biodiversity-heritage-library-bhl)?)
+* [The Encyclopedia of Life](http://eol.org/): An incredible online resource all about life on Earth
+* Any other publicly available, unrestricted by license content!
