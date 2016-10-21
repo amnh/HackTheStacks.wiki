@@ -19,12 +19,12 @@ We are relying upon your experience in developing APIs and API portals to help u
 Below are a few example sites from other institutions who have created API portals:
 
 * [NYPL's Digital Collections API](http://api.repo.nypl.org/)
-* [Serials Solutions API: [[http://api.summon.serialssolutions.com/][http://api.summon.serialssolutions.com/]]
-* [DPLA API: [[https://dp.la/info/developers/codex/][https://dp.la/info/developers/codex/]]
+* [Serials Solutions API](http://api.summon.serialssolutions.com/)
+* [DPLA API](https://dp.la/info/developers/codex/)
 * [NASA API](https://api.nasa.gov/#getting-started)
 * [Biodiversity Heritage Library API](https://biodivlib.wikispaces.com/Developer+Tools+and+API)
 
-And here are a few possible solutions: 
+And here are a few possible solutions:
 
 * _**Create the code/web site for the repository for any API's created during the Hackathon and for the existing information system APIs.**_ This repository will also be a prototype for a Museum-wide API portal for any Museum department to park APIs, along with relevant documentation.
 
