@@ -10,10 +10,10 @@ An overarching goal is to use images that document how the museum's halls change
 
 You may want to review and collaborate with [AMNH API Portal](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal) hackathon teams to discuss working with API wrappers around DSpace, Omeka, and BHL as documented on the [Online Resources And Data Sets](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets) page.
 
-    Prep step: Gather Resources:
-    * External/entrance images: Architectural details building
-    * Date and section at least
-    * Are the halls that no longer exist listed / denoted in Excel or somewhere else?
+>     Prep step: Gather Resources:
+>     * External/entrance images: Architectural details building
+>     * Date and section at least
+>     * Are the halls that no longer exist listed / denoted in Excel or somewhere else?
 
 ---
 
@@ -38,12 +38,12 @@ Some possible solutions:
 * [Museum General Hall Guides (BHL)](http://www.biodiversitylibrary.org/bibliography/68174#/summary)
 * [Digital Special Collections (Omeka)](http://images.library.amnh.org/digital/): 
 
-    Marry hall Name/Date to floor plan {NEED TO ADD A LINK TO A DEFINED SUBSET - Dynamic buckets to scrape Omeka by date}
+>     Marry hall Name/Date to floor plan {NEED TO ADD A LINK TO A DEFINED SUBSET - Dynamic buckets to scrape Omeka by date}
 
 * [Previous Floorplans (Internet Archive Wayback Machine)](
 https://web.archive.org/web/20110429074932/http://www.amnh.org/exhibitions/permanent/flash.php?framenum=1)
 
-    {FILES TO BE ATTACHED}
+>     {FILES TO BE ATTACHED}
 
 * [Interactive floor plan of current space](http://www.amnh.org/plan-your-visit/interactive-floor-plan)
 * [AMNH website] (http://www.amnh.org)
