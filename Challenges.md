@@ -1,4 +1,4 @@
-All challenge pages are listed below; every challenge has sections titled "Background", "Solutions", and "Resources". Each of these challenges has a primary goal of either: expanding public access, improving AMNH research, or enhancing education.
+All challenge pages are listed below; every challenge has sections titled "Background", "Solutions", and "Resources". Each of these challenges has a museum librarian listed as the owner, and lists a primary goal of either: expanding public access, improving AMNH research, or enhancing education.
 
 The **Background** describes the problem(s) that the challenge is attempting to solve.
 
