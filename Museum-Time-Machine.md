@@ -21,7 +21,7 @@ You may want to review and collaborate with [AMNH API Portal](https://github.com
 
 Some possible solutions: 
 
-* _**An app that show people in the museum "What Was There".**_ A museum visitor could move throughout the halls and select images throughout time appropriate to their current location. Possibly also an augmented reality function?
+* _**A mobile app that show people in the museum "What Was There".**_ A museum visitor could move throughout the halls and select images throughout time appropriate to their current location. Possibly also an augmented reality function?
 
 * _**A "Google Maps" style "street view" which has a time dimensional aspect**_ An experience that lets a user navigate around museum floor plans in space as well as in time! Potentially in virtual reality...?
 
