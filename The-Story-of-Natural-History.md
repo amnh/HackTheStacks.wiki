@@ -29,7 +29,9 @@ We'd like to go broader in scope for this challenge, and explore the "why" and t
 Some possible solutions might be:
 
 * _**An interactive, visualization, or series of infographics that depicts relationships between the various aspects of natural history.**_ What's the best way to explain natural science to the broadest audience?
+
 * _**Develop a microsite which highlights one or more areas of impact on society that arise from the study of natural history.**_ What does the study of natural science contribute back to your life?
+
 * _**Anything else you can think of!**_
 
 ---
