@@ -8,6 +8,12 @@ Some images are part of collections that have a large amount of historical data 
 
 The Anthropology Collections Database has images of many of the same items for which the Library has images, but the Anthropology database has more comprehensive and reliable data. Images in the Library's Omeka that include a specimen number are most helpful, and are then manually verified by catalogers against the Anthropology Database. Conversely, many Library images do not include specimen numbers, such as images of expeditions and exhibits. Catalogers would benefit from a more automated method to identify artifacts in images and to verify library data through the Anthropology Collections database. It would be helpful if our software could recognize objects and specimen numbers to connect data between Digital Special Collections (Omeka) and Anthropology Collections Database. _Ultimately, we want to discover the gaps between our database and the Anthropology database and enhance our data in Omeka wherever possible._
 
+DSC http://images.library.amnh.org/digital/item/3549
+
+Anthropology https://anthro.amnh.org/collections
+Enter number [50.1/1408]50.1/1408 into the search if the link doesn't take you directly to it. 
+When you arrive at the Anthro page you can choose manuscript entry or textile tag/card. The drawing is there. 
+
 ---
 
 ##Solutions
