@@ -2,26 +2,19 @@
 
 ##Background
 
-Since its inception, the AMNH Research library has been collecting and generating significant amounts of data pertaining to the Museum's historic halls, exhibitions, expeditions, scientific departments, publications, rare materials and ephemera. In recent years, the Research Library has focused on digitizing its collections and making much of the digital content available online using open source applications and open data standards. Making the Research Library’s digital content available as machine-readable data and accessible via an API not only enables data sharing within AMNH, but allows for other institutions to leverage our digital assets to enrich their own collections and make valuable connections to related content. The challenge here is _**to make an easy to use and accessible API portal or series of APIs that enables better and faster access to specific types of resources across all library systems**_.
+Since its inception, the AMNH Research library has been collecting and generating significant amounts of data pertaining to the Museum's historic halls, exhibitions, expeditions, scientific departments, publications, rare materials and ephemera. In recent years, the Research Library has focused on digitizing its collections and making much of the digital content available online using open source applications and open data standards. Making the Research Library’s digital content available as machine-readable data and accessible via an API not only enables data sharing within AMNH, but allows for other institutions to leverage our digital assets to enrich their own collections and make valuable connections to related content. The challenge here is _**to make an easy to use and accessible API portal and/or series of APIs that enables better and faster access to specific types of resources across all library systems**_.
 
-As an example: it may make sense to have a "Person" API that unifies and pulls all person related data from every information system. What are the practical considerations for creating such an API call? It may make sense to create an API response which both collects common data into one dictionary, and also maintains dictionary records for all the data from each individual information system. What will fit the use cases of the other challenges? You may need to prioritize the creation of some APIs over others depending on the needs of other participants and their challenges.
+For an API example: it may make sense to have a "Person" API that unifies and pulls all person related data from every information system. What are the practical considerations for creating such an API call? It may make sense to create an API response which both collects common data into one dictionary, and also maintains dictionary records for all the data from each individual information system. What will fit the use cases of the other challenges? You may need to prioritize the creation of some APIs over others depending on the needs of other participants and their challenges.
 
 The resulting code for an AMNH API Portal can be shared with the wider world in hopes that similar institutions can may adopt a similar solution for opening up their data. We see this API portal being used by the public, librarians, archivists, researchers, developers, educational institutions, and AMNH staff. Additionally, similar institutions may adopt our code base for the API portal or for combining resources into a single API, especially as many of the underlying information systems are open source projects themselves, and your work can potentially become a contribution back to that core open source project.
 
-The library systems below are extensively explained and documented on the [Online Resources And Data Sets](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets) page and must be used for this challenge:
+The library systems below are extensively explained and documented on the [Online Resources And Data Sets](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets) page and must be used for this challenge:[Omeka](http://images.library.amnh.org/digital/), [DSpace](http://digitallibrary.amnh.org/), [WordPress](https://images.library.amnh.org/hiddencollections/), [Sierra](http://libcat1.amnh.org/), [xEAC](http://data.library.amnh.org:8082/orbeon/xeac/), [ArchivesSpace](http://lbry-web-006.amnh.org:8080/)
 
-* [Omeka](http://images.library.amnh.org/digital/)
-* [DSpace](http://digitallibrary.amnh.org/)
-* [WordPress](https://images.library.amnh.org/hiddencollections/)
-* [Sierra](http://libcat1.amnh.org/)
-* [xEAC](http://data.library.amnh.org:8082/orbeon/xeac/)
-* [ArchivesSpace](http://lbry-web-006.amnh.org:8080/)
+We are relying upon your experience in developing APIs and API portals to help us determine the best way to organize access to this collection of systems. Multiple challenges in this hackathon are using the same library server resources - in many ways, the teams working on this AMNH API challenge will be the "heart" of the entire hackathon, as they will need to collaborate and coordinate with other participants working on other challenges that will use the API wrappers they create. It will be crucial to discuss overall API strategy with other challenge teams to determine what types of API calls will be needed.
 
 ---
 
 ##Solutions
-
-We are relying upon your experience in developing APIs and API portals to help us determine the best way to organize access to this collection of systems. Multiple challenges in this hackathon are using the same library server resources - in many ways, the teams working on this AMNH API challenge will be the "heart" of the entire hackathon, as they will need to collaborate and coordinate with other participants working on other challenges that will use the API wrappers they create. It will be crucial to discuss overall API strategy with other challenge teams to determine what types of API calls will be needed.
 
 Below are a few example sites from other institutions who have created API portals:
 
@@ -31,7 +24,7 @@ Below are a few example sites from other institutions who have created API porta
 * [NASA API](https://api.nasa.gov/#getting-started)
 * [Biodiversity Heritage Library API](https://biodivlib.wikispaces.com/Developer+Tools+and+API)
 
-A few possible solutions: 
+And here are a few possible solutions: 
 
 * _**Create the code/web site for the repository for any API's created during the Hackathon and for the existing information system APIs.**_ This repository will also be a prototype for a Museum-wide API portal for any Museum department to park APIs, along with relevant documentation.
 
