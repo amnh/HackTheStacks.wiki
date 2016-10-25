@@ -45,7 +45,7 @@ Descriptions of archives on collection and container levels which are specific t
 
 ---
 
-###[AMNH Library Authorities (xEAC)](http://data.library.amnh.org:8082/orbeon/xeac/)
+###[AMNH Library Authorities (xEAC)](http://data.library.amnh.org:8082/orbeon/xeac/results/)
 
  	
 EAC-CPF - Encoded Archival Context for Corporate Bodies, Persons, and Families - is an XML-Schema. It provides a grammar for encoding names of creators of archival materials and related information. xEAC is an open-source XForms-based application for creating and managing EAC-CPF collections. The AMNH implmentation is a database of museum related entities: people, departments (some), permanent halls, expeditions. it provides general information about the entities, some entries more detailed than others. It includes links to related entities and related materials providing a very rich resource for entity networks, or identity constellations.
