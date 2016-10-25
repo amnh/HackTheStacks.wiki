@@ -4,6 +4,8 @@
 * [Online Resources And Data Sets](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets)
 * [Code of Conduct](https://github.com/amnh/HacktheStacks/blob/master/README.md)
 
+---
+
 _**Make sure you have accepted your GitHub invitation and are on a GitHub team in the [HackTheStacks organization](http://github.com/HacktheStacks)! Your repositories MUST all be created in the Hack the Stacks org.**_
 
 The **Hack The Stacks** challenge is a 24 hour solution-building event produced by [AMNH's BridgeUp: STEM](http://www.amnh.org/learn-teach/adults/bridgeup-stem), an educational initiative focused on the intersection of computer science and science with an after-school program for high school girls and underrepresented youth.
