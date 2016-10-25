@@ -14,6 +14,6 @@ The weekend will kick off with an info session on _**Friday, November 18th from 
 
 We hope you’ll choose to spend Saturday night with us at the museum -- we’ll have cots and a dedicated sleeping area (just bring your sleeping bag and pillow) if you need your rest -- but if not, _you will be able to exit the museum Saturday night and return at 9:00 a.m. on Sunday_. (Note that sleeping over on _Friday night_ will not be possible.)
 
-There will also be public programing on _**Sunday from Noon to 3:00 p.m**_ featuring overviews of previous events (Hack the Universe and Hack the Dinos) as well as an overview of the challenges for Hack the Stacks. Demos will be presented _**Sunday from 3:00 - 6:00 p.m.**_ and are open to the public! We hope you'll want to invite friends, family, and coworkers to see what you've built. All Sunday activities are free with museum admission.
+There will also be public programing on _**Sunday from 2:00 p.m. to 3:00 p.m.**_ featuring winning projects from previous events (Hack the Universe and Hack the Dinos) as well as an overview of the challenges for Hack the Stacks. Demos will be presented _**Sunday from 3:00 - 6:00 p.m.**_ and are open to the public! We hope you'll want to invite friends, family, and coworkers to see what you've built. All Sunday activities are free with museum admission.
 
 Good luck!
