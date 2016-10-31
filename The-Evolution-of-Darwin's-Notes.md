@@ -21,48 +21,25 @@ The ultimate goal is to digitally reassemble Darwin's notes to understand the ch
 
 The potential solutions we are looking for:
 
-* _**Identify Matching Pieces (Create Possible Match Data).**_ Using machine learning / computer vision, try to classify the particular types of edges. Search across the entire collection of 25,540 images (available on site at the hackathon via an external hard drive) and group the images into five folders according to the five edge types, which are illustrated as the selected image types in the challenge repository:
+* _**Identify Matching Pieces (Create Possible Match Data).**_ Using machine learning / computer vision, try to classify the particular types of edges. Search across the entire collection of 25,540 images (available on site at the hackathon via an external hard drive) and group the images into five folders according to the five edge types, which are illustrated as the selected image types in the challenge repository: Saw tooth, Curved cut, Fuzzy, Very fuzzy, Torn / Other
 
-* Saw tooth 
-* Curved cut 
-* Fuzzy 
-* Very fuzzy 
-* Torn
+Find any matches between images in each of these folders. Report your results in a spread sheet, where the file names for any two matched images appear in the same row: e.g.
 
-Find any matches between images in each of these folders.
+* _**Digital Reassembly - Visualize Strips Together.**_ Create a tool that will allow an archivist or researcher to drag and drop the "puzzle pieces" around and see if they match; this would save the time and effort of manually leafing through pages. This tool would likely include some kind of "zoom" feature to carefully check how edges match.
 
-
-* _**Create unified library system API calls.**_ This will require several teams, perhaps working on different collections of unified APIs. You will need to determine what kinds of API calls make sense based on what is available in the REST API documentation for each of the systems, and what the other hackathon challenges may require in terms of API calls.
-
-
-
-Visualize strips together - **extra credit
-
-Piecing Together Darwin Manuscript Fragments – An Edge-Matching Tool
-
-* The data are divided into folders that correspond to physical volumes filled with Darwin manuscripts & mounted on acid free paper.
-* Each folder corresponds to one DAR volume. Our database is organized on the same basis: 
-http://www.amnh.org/our-research/darwin-manuscripts-project/catalogues/union-catalogue/cambridge-university-library
-* The image file names give you the DAR volume number as well as the image numbers in the sequence in which the manuscripts were photographed. For example: MS-DAR-00205-00001-000-00047, corresponds to image 47 in the volume DAR 205.1
-* Darwin Project staff will translate the image file names into database page numbers.
-
-Search across the entire collection of 25540 images (available on site at the hackathon via an external hard drive) and group the images into five folders according to the five edge types, which are illustrated as the selected images in the challenge repository:
-
-* Saw tooth 
-* Curved cut 
-* Fuzzy 
-* Very fuzzy 
-* Torn
-
-Find any matches between images in each of these folders.
-
-Report your results in a spread sheet, where the file names for any two matched images appear in the same row: e.g.
+* _**Any other useful tool or utility you can imagine!**_
 
 ---
 
 ##Resources
 
 The DMP website is located at http://www.amnh.org/our-research/darwin-manuscripts-project (darwin.amnh.org). Each image has a unique file name, which is coordinated with a database record in Darbase, the project’s MySQL database. The images and database are located on a server administered by AMNH IT. The original manuscripts are mainly located at Cambridge University Library, with which DMP has been collaborating over the past decade. The Darbase records, which are accessible via a password protected administrative interface, include xml transcriptions of the manuscripts. The image files are c. 2 MB jpegs; each has a 2" ruler.
+
+* The data are divided into folders that correspond to physical volumes filled with Darwin manuscripts & mounted on acid free paper.
+* Each folder corresponds to one DAR volume. Our database is organized on the same basis: 
+http://www.amnh.org/our-research/darwin-manuscripts-project/catalogues/union-catalogue/cambridge-university-library
+* The image file names give you the DAR volume number as well as the image numbers in the sequence in which the manuscripts were photographed. For example: MS-DAR-00205-00001-000-00047, corresponds to image 47 in the volume DAR 205.1
+* Darwin Project staff will translate the image file names into database page numbers.
 
 
 Example: A page excised from a Darwin notebook. Saw-toothed edge (left) is weakly defined.
