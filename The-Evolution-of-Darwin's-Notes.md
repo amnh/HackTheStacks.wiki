@@ -15,7 +15,7 @@ The challenge is to focus on the cut edges and to devise a computerized tool to 
 
 The ultimate goal is to digitally reassemble Darwin's notes to understand the chronology and order of his thought process, perhaps to discover how he moved from LaMarck to natural selection. Matching two such long separated pieces of paper can help scholars understand the fine structure and development of Darwin's thinking. In the past, the small number of such matches that have been made relied on the visual memory of the scholar working with the originals and then patiently leafing through page upon page of manuscripts. Nevertheless, the matches that have been made in this tedious manner have, over the years, frequently thrown new light on the patterns and pathways of Darwin’s research.
 
-
+---
 
 ##Solutions
 
@@ -42,6 +42,8 @@ Search across the entire collection of 25540 images (available on site at the ha
 Find any matches between images in each of these folders.
 
 Report your results in a spread sheet, where the file names for any two matched images appear in the same row: e.g.
+
+---
 
 ##Resources
 
