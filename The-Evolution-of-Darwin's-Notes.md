@@ -11,32 +11,19 @@ Darwin was in the habit of frequently reorganizing his notes according to the to
 
 Darwin had several characteristic ways of breaking up a note into separate pieces. His most common procedure was to tear the paper with the aid of a straight edge. Frequently, however, he would use a pair of scissors. The tearing method yielded edges which, at least to the naked eye, are usually indistinguishable from one another—unless he slipped and left an irregular tear. Cutting with scissors would sometimes produce two saw-toothed—hence matchable—edges. Scissors could also yield smooth rounded edges with matching concave and convex pieces. Of all these possibilities, the saw toothed scissor cut may be the most most visually distinctive one.
 
-The challenge is to focus on the cut edges and to devise a computerized tool to (1) detect all the types of cut pages in the Darwin digital repository and (2) to match up pieces of Darwin manuscript that have long been separated. The number of torn or cut fragments is unknown, but one estimate is that out of the total number of images, anywhere from 250-2500 could exist in the digital repository. The ultimate goal is to digitally reassemble Darwin's notes to understand the chronology and order of his thought process, perhaps to discover how he moved from LaMarck to natural selection.
+The challenge is to focus on the cut edges and to devise a computerized tool to (1) detect all the types of cut pages in the Darwin digital repository and (2) to match up pieces of Darwin manuscript that have long been separated. The number of torn or cut fragments is unknown, but one estimate is that out of the total number of images, anywhere from 250-2500 could exist in the digital repository.
+
+The ultimate goal is to digitally reassemble Darwin's notes to understand the chronology and order of his thought process, perhaps to discover how he moved from LaMarck to natural selection. Matching two such long separated pieces of paper can help scholars understand the fine structure and development of Darwin's thinking. In the past, the small number of such matches that have been made relied on the visual memory of the scholar working with the originals and then patiently leafing through page upon page of manuscripts. Nevertheless, the matches that have been made in this tedious manner have, over the years, frequently thrown new light on the patterns and pathways of Darwin’s research.
+
+
 
 ##Solutions
-
-Names / Number of notebooks?
-* He would number topics in his books
-* Marginalia
-* Lines on page
-* Dates of pages
-* Color of pages / fragments
-* Database / image catalog with additional metadata
-* How many types of paper?
-* What is the resolution of images?
-* Handwriting analysis?
-
-### Solutions
 
 Identify matching pieces (create possible match data)
 
 Visualize strips together - **extra credit
 
 Piecing Together Darwin Manuscript Fragments – An Edge-Matching Tool
-
-
-
-
 
 * The data are divided into folders that correspond to physical volumes filled with Darwin manuscripts & mounted on acid free paper.
 * Each folder corresponds to one DAR volume. Our database is organized on the same basis: 
@@ -56,12 +43,10 @@ Find any matches between images in each of these folders.
 
 Report your results in a spread sheet, where the file names for any two matched images appear in the same row: e.g.
 
+##Resources
 
-Significance
+The DMP website is located at http://www.amnh.org/our-research/darwin-manuscripts-project (darwin.amnh.org). Each image has a unique file name, which is coordinated with a database record in Darbase, the project’s MySQL database. The images and database are located on a server administered by AMNH IT. The original manuscripts are mainly located at Cambridge University Library, with which DMP has been collaborating over the past decade. The Darbase records, which are accessible via a password protected administrative interface, include xml transcriptions of the manuscripts. The image files are c. 2 MB jpegs; each has a 2" ruler.
 
-Matching two such long separated pieces of paper can help scholars understand the fine structure and development of Darwin’s thinking. In the past, the small number of such matches that have been made relied on the visual memory of the scholar working with the originals and patiently leafing through page upon page of manuscripts. Nevertheless, the matches that have been made in this tedious manner have, over the years, frequently thrown new light on the patterns and pathways of Darwin’s research.
-
-Details The DMP website is located at http://www.amnh.org/our-research/darwin-manuscripts-project (darwin.amnh.org). Each image has a unique file name, which is coordinated with a database record in Darbase, the project’s MySQL database. The images and database are located on a server administered by AMNH IT. The original manuscripts are mainly located at Cambridge University Library, with which DMP has been collaborating over the past decade. The Darbase records, which are accessible via a password protected administrative interface, include xml transcriptions of the manuscripts. Access to the images will be organized through Paul DeLong (pdelong@amnh.org). The image files are c. 2 MB jpegs; each has a 2” ruler.
 
 Example: A page excised from a Darwin notebook. Saw-toothed edge (left) is weakly defined.
 
@@ -76,5 +61,3 @@ a. All scissor-cut edged fragments (saw-toothed, concave, convex, other)
 b. All straight-edge torn fragments
 
 c. All irregularly ripped edged fragments.
-
-Submitted by David Kohn, 27 Sept 2016. dkohn@amnh.org, ext 5414
