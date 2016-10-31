@@ -11,18 +11,16 @@ Materials with intrinsic archival value used to record the collection of specime
 
 **We need a way to track field books in the museum as they are identified, cataloged, scanned, and made available online. This tool would track/manage the lifecycle of a field book, no matter where it's held or how it's shared over time, providing both access and a means to communicate necessary restrictions.**
 
-Field books primary source items, or collections of items, that straddle research disciplines. They span every type of media and there are many of them in the museum. Field books are still being created today on current expeditions in a wide variety of formats, increasingly as born digital objects.
-
-Unfortunately, there is no easy way to track these assets. Cataloging the items or describing them in finding aids is helpful but is not an easy fit nor address tracking the work done on the item. They could easily exist in both the catalog and archive collections database but these are not ideal for tracking.
+Field books primary source items, or collections of items, that straddle research disciplines. They span every type of media and there are many of them in the museum. Field books are still being created today on current expeditions in a wide variety of formats, increasingly as born digital objects. Unfortunately, there is no easy way to track these assets. Cataloging the items or describing them in finding aids is helpful, but is not an easy fit nor does it track the work done on the item. They could easily exist in both the catalog and archive collections database but these are not ideal for tracking.
 
 The goal is to create a tool that would allow the museum to track these field notes items no matter the format/volume or location. We want to answer questions such as: 
-* What expedition did this come from? Who created this? What is it? 
-* Who "owns" this? Who last took the item and is responsible for it now?
-* Where is it located now? Is it in a department? A staff person’s office? Did it move to the library? 
-* Is this in the Library catalog?
+* What expedition did this come from? What is it? 
+* Who created this? Who last took the item and is responsible for it now?
+* Where is it located? Is it in a department? A staff person’s office? Did it move to the library? 
+* Is this in the Library catalog? Any catalog?
 * Has it been digitized?
 
-This would allow for tracking actions on objects that have not been officially, or physically, transferred to or accessioned by the Library without forcing our traditional databases/tools to do things they were not meant to do. We can not create item level records in our catalog and when you digitize you ideally need an item level record to connect the digital object to. This tool would be for internal museum and scientific staff, to be used museum-wide regardless of who owns the materials, or the format that the field notes are in (hard copy, electronic, bound v.s. loose sheets, photographs, video, et cetera).
+This tool would allow for tracking actions on objects that have not been officially, or physically, transferred to or accessioned by the Library without forcing our traditional databases/tools to do things they were not meant to do. We can not create item level records in our catalog and when you digitize you ideally need an item level record to connect the digital object to. This tool would be for internal museum and scientific staff, to be used museum-wide regardless of who owns the materials, or the format that the field notes are in (hard copy, electronic, bound v.s. loose sheets, photographs, video, et cetera).
 
 ---
 
