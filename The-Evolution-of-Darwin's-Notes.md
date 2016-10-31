@@ -31,9 +31,7 @@ At a minimum, we think the simplest deliverable would be producing two lists of 
 
 ##Resources
 
-The Darwin Manuscript Project (DMP) website is located at http://www.amnh.org/our-research/darwin-manuscripts-project. Each image has a unique file name, which is coordinated with a database record in Darbase, the project's MySQL database. The Darbase records, which are accessible via a password protected administrative interface, include xml transcriptions of the manuscripts. The image files are c. 2 MB jpegs; each has a 2" ruler.
-
-The images and data will be available on site via an external hard drive. 
+The Darwin Manuscript Project (DMP) website is located at http://www.amnh.org/our-research/darwin-manuscripts-project. Each image has a unique file name, which is coordinated with a database record in Darbase, the project's MySQL database. The Darbase records include XML transcriptions of the manuscripts. The image files are jpegs about 2MB in size; each has a 2" ruler in the image for scale. The images and data will be available on site at the hackathon via an external hard drive. 
 
 * The data are divided into folders that correspond to physical volumes filled with Darwin manuscripts & mounted on acid free paper.
 
