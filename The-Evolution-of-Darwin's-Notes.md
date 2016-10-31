@@ -2,16 +2,20 @@
 
 ##Background
 
-Discovering Darwin's process of writing and note taking. When he developed the theory of natural selection - show how he moved from LaMarck to natural selection.
+The digital-images repository of the Darwin Manuscripts Project at AMNH currently holds 25,540 high-resolution digitized images of Charles Darwin's hand-written scientific papers. These include the loose notes that constitute the raw material out of which Darwin wrote _On the Origin of Species_ as well as his 15 other books devoted to solving the riddle of evolution. Many of these digitized images are fragments of no more than one or two pages.
 
-Darwin would collect torn strips and file them into portfolios (like manila folders) that were organized by topic
+####*Charles Darwin's study with notebooks in foreground*
+![Charles Darwin's study with notebooks in foreground](https://github.com/amnh/HackTheStacks/blob/master/challenges/The_Evolution_Of_Darwins_Notes/images/darwin_study_sm.png)
+
+Darwin was in the habit of frequently reorganizing his notes according to the topics that particularly interested him at a given time. This meant, for example, that a page of observations made in 1840 on bees visiting flowers might, in 1850, have been torn apart or cut up into two pieces and each piece put into a separate topical portfolio. One portfolio could be devoted to the behavior of bees and the other to the anatomy of flowers. In an age of only literal cutting and pasting, this was an important way for Darwin to shuffle and organize his thoughts and his observations.
+
+Darwin had several characteristic ways of breaking up a note into separate pieces. His most common procedure was to tear the paper with the aid of a straight edge. Frequently, however, he would use a pair of scissors. The tearing method yielded edges which, at least to the naked eye, are usually indistinguishable from one another—unless he slipped and left an irregular tear. Cutting with scissors would sometimes produce two saw-toothed—hence matchable—edges. Scissors could also yield smooth rounded edges with matching concave and convex pieces. Of all these possibilities, the saw toothed scissor cut may be the most most visually distinctive one.
+
+The challenge is to focus on the cut edges and to devise a computerized tool to (1) detect all the types of cut pages in the Darwin digital repository and (2) to match up pieces of Darwin manuscript that have long been separated. The number of torn or cut fragments is unknown, but one estimate is that out of the total number of images, anywhere from 250-2500 could exist in the digital repository. The ultimate goal is to digitally reassemble Darwin's notes to understand the chronology and order of his thought process, perhaps to discover how he moved from LaMarck to natural selection.
 
 Took 4-5 years to piece together another notebook; editing 4 notebooks, along the way they would examine "excised" pages that ended up in different places in the archive
 
 Excised fragments
-
-####*Charles Darwin's study with notebooks in foreground*
-![Charles Darwin's study with notebooks in foreground](https://github.com/amnh/HackTheStacks/blob/master/challenges/The_Evolution_Of_Darwins_Notes/images/darwin_study_sm.png)
 
 ### Data
 
@@ -26,12 +30,8 @@ Names / Number of notebooks?
 * What is the resolution of images?
 * Handwriting analysis?
 
-What is known?
 
-What is the format / cataloging scheme for digitized images, data
-
-
-### Goals
+### Solutions
 
 Identify matching pieces (create possible match data)
 
@@ -39,19 +39,28 @@ Visualize strips together - **extra credit
 
 Piecing Together Darwin Manuscript Fragments – An Edge-Matching Tool
 
-Hackathon Challenge: Darwin Manuscripts Project, AMNH Research Library
 
-Background
 
-The digital-images repository of the Darwin Manuscripts Project at AMNH currently holds 25,540 high-resolution digitized images of Charles Darwin’s hand-written scientific papers. These include the loose notes that constitute the raw material out of which Darwin wrote On the Origin of Species as well as his 15 other books devoted to solving the riddle of evolution. Many of these items are fragments of no more than one or two pages.
 
-Darwin was in the habit of frequently reorganizing his notes according to the topics that particularly interested him at a given time. This meant, for example, that a page of observations made in 1840 on bees visiting flowers might, in 1850, have been torn apart or cut up into two pieces and each piece put into a separate topical portfolio. One portfolio could be devoted to the behavior of bees and the other to the anatomy of flowers. In an age of only literal cutting and pasting, this was an important way for Darwin to shuffle and organize his thoughts and his observations.
 
-Challenge
+* The data are divided into folders that correspond to physical volumes filled with Darwin manuscripts & mounted on acid free paper.
+* Each folder corresponds to one DAR volume. Our database is organized on the same basis: 
+http://www.amnh.org/our-research/darwin-manuscripts-project/catalogues/union-catalogue/cambridge-university-library
+* The image file names give you the DAR volume number as well as the image numbers in the sequence in which the manuscripts were photographed. For example: MS-DAR-00205-00001-000-00047, corresponds to image 47 in the volume DAR 205.1
+* Darwin Project staff will translate the image file names into database page numbers.
 
-Darwin had two characteristic ways of breaking up a note into separate pieces. His most common procedure was to tear the paper with the aid of a straight edge. Frequently, however, he would use a pair of scissors. The tearing method yielded edges which, at least to the naked eye, are usually indistinguishable from one another—unless he slipped and left an irregular tear. Cutting with scissors would sometimes produce two saw-toothed—hence matchable—edges. Scissors could also yield smooth rounded edges with matching concave and convex pieces. Of all these possibilities, the saw toothed scissor cut may be the most most visually distinctive one.
+Search across the entire collection of 25540 images (available on site at the hackathon via an external hard drive) and group the images into five folders according to the five edge types, which are illustrated as the selected images in the challenge repository:
 
-The challenge, is to focus on the saw-toothed edges and to devise a computerized tool to (1) detect all the saw-toothed pages in the Darwin digital repository and (2) to match up pieces of Darwin manuscript that have long been separated. The number of torn or cut fragments is unknown, but my estimate is that out of the total 25K Darwin Mss, anywhere from 250-2500 saw-tooths could exist in our digital repository. Hence the challenge is highly focussed.
+* Saw tooth 
+* Curved cut 
+* Fuzzy 
+* Very fuzzy 
+* Torn
+
+Find any matches between images in each of these folders.
+
+Report your results in a spread sheet, where the file names for any two matched images appear in the same row: e.g.
+
 
 Significance
 
