@@ -19,6 +19,12 @@ Scientific staff, researchers, interested public
 
 3. Extract the scientific name and the catalog number (if available) from jpegs of specimen catalog cards and insert this data for each card / catalog page into a spreadsheet with the name of the file in which it appears (ie: p0005_74101.jpg)
 
+Challenge 2 - typewritten cards, use OCR to get number off card, create a spreadsheet that has the image name and the relevant number
+
+Challenge 3 - OCR machine readable line numbers in handwritten cards to create 
+
+Comprehensive association and linking of different data to become the ultimate record of life on Earth
+
 Identify Latin words in publications
 
 OCR the cards without rescanning them
@@ -41,8 +47,12 @@ EMu is a comprehensive and flexible collections management system, and is used f
 
 - Deep Dive, Stanford
 
-Get dump of all names that exist in catalogs now (dictionary)
+    Get dump of all specimen names that exist in catalogs now (dictionary)
+    Extract the specimen numbers
+    Formatting is different across departments
+    - Do we have the formats? Spreadsheet?
+    - Getting lists of all specimen numbers?
 
-Possibly use the Sapling Detector codebase
+    Possibly use the Sapling Detector codebase
 
 - Text Mining Museum Specimen IDs - http://rossmounce.co.uk/2015/05/19/text-mining-for-museum-specimen-identifiers/
