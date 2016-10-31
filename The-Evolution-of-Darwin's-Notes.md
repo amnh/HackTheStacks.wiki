@@ -31,7 +31,7 @@ The potential solutions we are looking for:
 
 ##Resources
 
-The DMP website is located at http://www.amnh.org/our-research/darwin-manuscripts-project (darwin.amnh.org). Each image has a unique file name, which is coordinated with a database record in Darbase, the project’s MySQL database. The images and database are located on a server administered by AMNH IT. The original manuscripts are mainly located at Cambridge University Library, with which DMP has been collaborating over the past decade. The Darbase records, which are accessible via a password protected administrative interface, include xml transcriptions of the manuscripts. The image files are c. 2 MB jpegs; each has a 2" ruler.
+The Darwin Manuscript Project (DMP) website is located at http://www.amnh.org/our-research/darwin-manuscripts-project. Each image has a unique file name, which is coordinated with a database record in Darbase, the project's MySQL database. The images and database are located on a server administered by AMNH IT. The Darbase records, which are accessible via a password protected administrative interface, include xml transcriptions of the manuscripts. The image files are c. 2 MB jpegs; each has a 2" ruler.
 
 * The data are divided into folders that correspond to physical volumes filled with Darwin manuscripts & mounted on acid free paper.
 * Each folder corresponds to one DAR volume. Our database is organized on the same basis: 
