@@ -19,7 +19,7 @@ The ultimate goal is to digitally reassemble Darwin's notes to understand the ch
 
 ##Solutions
 
-The potential solutions we are looking for:
+At a minimum, we think the simplest deliverable would be producing two lists of image file names: (1) all saw-toothed images found in the repository and (2) all matches of saw-toothed fragments. Overall the potential solutions we are looking for:
 
 * _**Identify Matching Pieces (Create Possible Match Data).**_ Using machine learning / computer vision, try to classify the particular types of edges. Search across the entire collection of 25,540 images (available on site at the hackathon via an external hard drive) and group the images into five folders according to the five edge types, which are illustrated as the selected image types in the challenge repository: _Saw tooth, Curved cut, Fuzzy, Very fuzzy, Torn / Other_. Find any matches between images in each of these folders. Report your results in a spread sheet, where the file names for any two matched images appear in the same row: e.g.
 
@@ -31,25 +31,15 @@ The potential solutions we are looking for:
 
 ##Resources
 
-The Darwin Manuscript Project (DMP) website is located at http://www.amnh.org/our-research/darwin-manuscripts-project. Each image has a unique file name, which is coordinated with a database record in Darbase, the project's MySQL database. The images and database are located on a server administered by AMNH IT. The Darbase records, which are accessible via a password protected administrative interface, include xml transcriptions of the manuscripts. The image files are c. 2 MB jpegs; each has a 2" ruler.
+The Darwin Manuscript Project (DMP) website is located at http://www.amnh.org/our-research/darwin-manuscripts-project. Each image has a unique file name, which is coordinated with a database record in Darbase, the project's MySQL database. The Darbase records, which are accessible via a password protected administrative interface, include xml transcriptions of the manuscripts. The image files are c. 2 MB jpegs; each has a 2" ruler.
+
+The images and data will be available on site via an external hard drive. 
 
 * The data are divided into folders that correspond to physical volumes filled with Darwin manuscripts & mounted on acid free paper.
+
 * Each folder corresponds to one DAR volume. Our database is organized on the same basis: 
 http://www.amnh.org/our-research/darwin-manuscripts-project/catalogues/union-catalogue/cambridge-university-library
+
 * The image file names give you the DAR volume number as well as the image numbers in the sequence in which the manuscripts were photographed. For example: MS-DAR-00205-00001-000-00047, corresponds to image 47 in the volume DAR 205.1
-* Darwin Project staff will translate the image file names into database page numbers.
 
-
-Example: A page excised from a Darwin notebook. Saw-toothed edge (left) is weakly defined.
-
-Wish List
-
-1. The simplest deliverable would be two lists of image file names: (1) all saw-toothed images found in the repository and (2) all matches of saw-toothed fragments.
-
-2. Expansion of the tool to identification and matching of
-
-a. All scissor-cut edged fragments (saw-toothed, concave, convex, other)
-
-b. All straight-edge torn fragments
-
-c. All irregularly ripped edged fragments.
+* Darwin Project staff will help translate the image file names into database page numbers.
