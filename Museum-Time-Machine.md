@@ -26,7 +26,7 @@ Some possible solutions:
 
 * _**A "Google Maps" style "street view" which has a time dimensional aspect.**_ An experience that lets a user navigate around museum floor plans in space as well as in time! Potentially in virtual reality...?
 
-* Whatever else you can think of!
+* _**Whatever else you can think of!**_
 
 ---
 
