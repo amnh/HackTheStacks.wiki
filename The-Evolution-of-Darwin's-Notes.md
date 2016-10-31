@@ -21,9 +21,7 @@ The ultimate goal is to digitally reassemble Darwin's notes to understand the ch
 
 The potential solutions we are looking for:
 
-* _**Identify Matching Pieces (Create Possible Match Data).**_ Using machine learning / computer vision, try to classify the particular types of edges. Search across the entire collection of 25,540 images (available on site at the hackathon via an external hard drive) and group the images into five folders according to the five edge types, which are illustrated as the selected image types in the challenge repository: Saw tooth, Curved cut, Fuzzy, Very fuzzy, Torn / Other
-
-Find any matches between images in each of these folders. Report your results in a spread sheet, where the file names for any two matched images appear in the same row: e.g.
+* _**Identify Matching Pieces (Create Possible Match Data).**_ Using machine learning / computer vision, try to classify the particular types of edges. Search across the entire collection of 25,540 images (available on site at the hackathon via an external hard drive) and group the images into five folders according to the five edge types, which are illustrated as the selected image types in the challenge repository: _Saw tooth, Curved cut, Fuzzy, Very fuzzy, Torn / Other_. Find any matches between images in each of these folders. Report your results in a spread sheet, where the file names for any two matched images appear in the same row: e.g.
 
 * _**Digital Reassembly - Visualize Strips Together.**_ Create a tool that will allow an archivist or researcher to drag and drop the "puzzle pieces" around and see if they match; this would save the time and effort of manually leafing through pages. This tool would likely include some kind of "zoom" feature to carefully check how edges match.
 
