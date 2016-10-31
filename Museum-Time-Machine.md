@@ -14,6 +14,7 @@ You may want to review and collaborate with [AMNH API Portal](https://github.com
 >     * External/entrance images: Architectural details building
 >     * Date and section at least
 >     * Are the halls that no longer exist listed / denoted in Excel or somewhere else?
+>     Permanent hall field in Omeka to denote which are perm
 
 ---
 
