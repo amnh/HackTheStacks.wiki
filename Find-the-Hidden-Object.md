@@ -17,9 +17,9 @@ The Anthropology Collections Database has images of many of the same items for w
 
 * Connect with and utilize data from the Anthropology Collections Database into DSC (Omeka).
 * Recognize objects for which there is no data in Omeka and suggest possible matches for object name, material, design, or technique and utilize the data available.
-* An interface for a cataloger to utilize data from Anthropology
-* An interface for a researcher to link out to other resources as well as discover "similar items"
-* Create a system which links to additional resources and possibly provide a Museum location if an item is on exhibit.
+* _**An interface for a cataloger to utilize data from Anthropology.**_
+* _**An interface for a researcher to link out to other resources as well as discover "similar items".**_
+* _**Create a system which links to additional resources and possibly provide a Museum location if an item is on exhibit.**_
 * Connect Anthropology image records with Library images. (pending collaboration and access to Anthropology systems)
 
 ---
