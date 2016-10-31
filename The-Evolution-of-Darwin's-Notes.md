@@ -13,11 +13,7 @@ Darwin had several characteristic ways of breaking up a note into separate piece
 
 The challenge is to focus on the cut edges and to devise a computerized tool to (1) detect all the types of cut pages in the Darwin digital repository and (2) to match up pieces of Darwin manuscript that have long been separated. The number of torn or cut fragments is unknown, but one estimate is that out of the total number of images, anywhere from 250-2500 could exist in the digital repository. The ultimate goal is to digitally reassemble Darwin's notes to understand the chronology and order of his thought process, perhaps to discover how he moved from LaMarck to natural selection.
 
-Took 4-5 years to piece together another notebook; editing 4 notebooks, along the way they would examine "excised" pages that ended up in different places in the archive
-
-Excised fragments
-
-### Data
+##Solutions
 
 Names / Number of notebooks?
 * He would number topics in his books
@@ -29,7 +25,6 @@ Names / Number of notebooks?
 * How many types of paper?
 * What is the resolution of images?
 * Handwriting analysis?
-
 
 ### Solutions
 
