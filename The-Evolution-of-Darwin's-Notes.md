@@ -19,7 +19,22 @@ The ultimate goal is to digitally reassemble Darwin's notes to understand the ch
 
 ##Solutions
 
-Identify matching pieces (create possible match data)
+The potential solutions we are looking for:
+
+* _**Identify Matching Pieces (Create Possible Match Data).**_ Using machine learning / computer vision, try to classify the particular types of edges. Search across the entire collection of 25,540 images (available on site at the hackathon via an external hard drive) and group the images into five folders according to the five edge types, which are illustrated as the selected image types in the challenge repository:
+
+* Saw tooth 
+* Curved cut 
+* Fuzzy 
+* Very fuzzy 
+* Torn
+
+Find any matches between images in each of these folders.
+
+
+* _**Create unified library system API calls.**_ This will require several teams, perhaps working on different collections of unified APIs. You will need to determine what kinds of API calls make sense based on what is available in the REST API documentation for each of the systems, and what the other hackathon challenges may require in terms of API calls.
+
+
 
 Visualize strips together - **extra credit
 
