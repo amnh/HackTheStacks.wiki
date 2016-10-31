@@ -19,6 +19,10 @@ Scientific staff, researchers, interested public
 
 3. Extract the scientific name and the catalog number (if available) from jpegs of specimen catalog cards and insert this data for each card / catalog page into a spreadsheet with the name of the file in which it appears (ie: p0005_74101.jpg)
 
+Identify Latin words in publications
+
+OCR the cards without rescanning them
+
 ---
 
 ## Resources: 
@@ -36,5 +40,9 @@ EMu is a comprehensive and flexible collections management system, and is used f
 - http://kesoftware.com
 
 - Deep Dive, Stanford
+
+Get dump of all names that exist in catalogs now (dictionary)
+
+Possibly use the Sapling Detector codebase
 
 - Text Mining Museum Specimen IDs - http://rossmounce.co.uk/2015/05/19/text-mining-for-museum-specimen-identifiers/
