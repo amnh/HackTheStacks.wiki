@@ -54,3 +54,5 @@ Note: This tool will help users find a broad range of library holdings when doin
 
 ## Resources
 
+* [Online Resources And Data Sets](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets): Contains all relevant information
+* [AMNH API Portal Challenge](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal)
