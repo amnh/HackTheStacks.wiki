@@ -1,4 +1,4 @@
-> ####Use the Museum's Library and Special Collections to [curate your own exhibit]Tell the Story/History of the Museum
+> ####Use the Museum's Library and Special Collections to Tell a Museum Story
 
 ##Background
 
