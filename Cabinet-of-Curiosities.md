@@ -50,7 +50,7 @@ BHL:
 Here is the link to BHL: http://www.biodiversitylibrary.org/bibliography/68598#/summary
 
 
-Library in your Pocket - Central Asiatic Expedition Sweater
+#Library in your Pocket - Central Asiatic Expedition Sweater
 
 
 HackTheStacks/challenges/Cabinet_Of_Curiosities/CAE Sweater.jpg
