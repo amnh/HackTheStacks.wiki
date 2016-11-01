@@ -12,6 +12,8 @@ Image of the thing - CAE -
 
 Image of the book
 
+Our copy of Gessner's ___ is in it's original binding and is one of the earliest known published volumes. In order to protect it's original binding we do not open this book. We would like to be able to display it to the public closed but allow them the opportunity to easily connect with the online version in the Biodiversity Heritage Library.
+
 ---
 ##Solutions
 
@@ -35,6 +37,35 @@ Powered by Library Metasearch
 
 ##Resources
 
+Central Asiatic Expedition
+
+http://images.library.amnh.org/digital/item/410730 (3rd expedition staff)
+
+http://images.library.amnh.org/digital/item/6503 (field book image)
+
+http://images.library.amnh.org/digital/item/410760 (dino eggs pic)
+
+http://data.library.amnh.org:8082/orbeon/xeac/id/amnhc_2000167-1 (EAC record for Central Asiatic Expo)
+
+The new conquest of central Asia : a narrative of the explorations of the Central Asiatic expeditions in Mongolia and China, 1921-1930 
+http://biodiversitylibrary.org/page/12474243 (scanned book)
+http://www.biodiversitylibrary.org/bibliography/12200#/summary (catalog record for book)
+
+
+RARE BOOK
+
+Gessner
+
+Omeka:
+http://images.library.amnh.org/digital/item/b11863985_3
+http://images.library.amnh.org/digital/item/b11863985_4
+
+Catalog:
+
+
+BHL:
+
+Other Resources:
 * BHL: http://www.biodiversitylibrary.org/, https://biodivlib.wikispaces.com/Developer+Tools+and+API
 * Library Catalog: http://www.amnh.org/our-research/research-library/library-catalog
 * Omeka: http://images.library.amnh.org/digital/
