@@ -1,4 +1,4 @@
-> ####Use the Museum's Library and Special Collections to Tell the Story of the Museum
+> ####Use the Museum's Library and Special Collections to Explore Exhibits
 
 ##Background
 
