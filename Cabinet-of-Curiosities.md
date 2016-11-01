@@ -56,7 +56,7 @@ http://images.library.amnh.org/digital/item/b11863985_3
 http://images.library.amnh.org/digital/item/b11863985_4
 
 ##Library in your Pocket - Central Asiatic Expedition Sweater
-Dive deeper into something in our exhibit cases or throughout the museum by using library resources! Either onsight or at home. We have some records for items in the library and we connect to items displayed with objects/specimens in the public halls. 
+Dive deeper into something in our exhibit cases or throughout the museum by using library resources! We have records for items in the library and we would like to connect them to items displayed with objects/specimens in the public halls. Allow people to play onsite or at home!
 
 ![](https://github.com/amnh/HackTheStacks/blob/master/challenges/Cabinet_Of_Curiosities/CAE Sweater.jpg)
 
