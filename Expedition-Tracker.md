@@ -37,7 +37,7 @@ Consider creating solutions in the languages / platforms that ArchivesSpace is b
 ## Resources
 
 * [ArchivesSpace](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#special-collections-archives-archivesspace)
-* [xEAC](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#amnh-library-authorities-xeac)
-* [Library catalog](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#library-catalog-sierra)
+* [AMNH xEAC](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#amnh-library-authorities-xeac)
+* [Library catalog (Sierra)](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#library-catalog-sierra)
 * Department inventories
 * Department Annual Reports -- can we get these?
