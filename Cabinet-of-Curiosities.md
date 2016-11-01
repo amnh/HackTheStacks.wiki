@@ -33,7 +33,7 @@ Powered by Library Metasearch
 
 
 
-Gessner
+#Dive into a Rare Book - Gessner
 
 HackTheStacks/challenges/Cabinet_Of_Curiosities/b11863985_3 Gessner's Historiae animalium, AMNH Library.jpg
 We rarely open our copy of Gessner's 1551 Conradi Gesneri medici Tigurini Historiæ animalium Lib. I. de quadrupedibus uiuiparis as it has the earliest original binding we own. The library would like to be able to display the book to the public someday and would like connect visitors with a version of the book which as been scanned and is available in the  Biodiversity Heritage Library.
@@ -50,7 +50,7 @@ BHL:
 Here is the link to BHL: http://www.biodiversitylibrary.org/bibliography/68598#/summary
 
 
-Central Asiatic Expedition Sweater
+Library in your Pocket - Central Asiatic Expedition Sweater
 
 
 HackTheStacks/challenges/Cabinet_Of_Curiosities/CAE Sweater.jpg
