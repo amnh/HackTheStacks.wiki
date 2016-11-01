@@ -36,16 +36,12 @@ Use the labels in public exhibits as search terms to generate results from our l
 
 
 ##Dive into a Rare Book - Gessner: The Father of Modern Zoology
-
-![](https://github.com/amnh/HackTheStacks/blob/master/challenges/Cabinet_Of_Curiosities/b11863985_3 Gessner's Historiae animalium, AMNH Library.jpg)
-
 Approximately 200 years before Linnaeus Konrad Gessner (1516-1565) attempted to classify all known animals, this is his resulting work. 
 
 We rarely open our copy of Gessner's 1551 Conradi Gesneri medici Tigurini Historiæ animalium Lib. I. de quadrupedibus uiuiparis as it is the earliest original binding in our collection. The library would like to be able to display the closed book to the public someday and would like connect visitors with a version of the book which as been scanned and is available in the Biodiversity Heritage Library.
 
-Omeka:
-http://images.library.amnh.org/digital/item/b11863985_3
-http://images.library.amnh.org/digital/item/b11863985_4
+![](https://github.com/amnh/HackTheStacks/blob/master/challenges/Cabinet_Of_Curiosities/b11863985_3 Gessner's Historiae animalium, AMNH Library.jpg)
+
 
 Catalog:
 Here is the link to catalog: http://libcat1.amnh.org/record=b1186398
@@ -55,12 +51,15 @@ Here is the link to BHL: http://www.biodiversitylibrary.org/bibliography/68598#/
 IA:
 https://archive.org/details/ConradiGesnerimIGess
 
+Omeka:
+http://images.library.amnh.org/digital/item/b11863985_3
+http://images.library.amnh.org/digital/item/b11863985_4
 
 ##Library in your Pocket - Central Asiatic Expedition Sweater
+Dive deeper into something in our exhibit cases or throughout the museum by using library resources! Either onsight or at home. We have some records for items in the library and we connect to items displayed with objects/specimens in the public halls. 
 
 ![](https://github.com/amnh/HackTheStacks/blob/master/challenges/Cabinet_Of_Curiosities/CAE Sweater.jpg)
 
-Dive deeper into something in our exhibit cases or throughout the museum by using library resources. Either onsight or at home. We have some records for items in the library and we connect to items displayed with objects/specimens in the public halls. 
 
 http://images.library.amnh.org/digital/item/410730 (3rd expedition staff)
 
