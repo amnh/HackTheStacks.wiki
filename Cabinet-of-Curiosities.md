@@ -8,7 +8,7 @@ Many people don't know the museum has always had a library which is part of the 
 
 Promote the library in a fun and engaging way that enriches a visitors experience in the library and throughout the museum with library resources. Build an experience that will help us reach out to the public.
 
-![](HackTheStacks/challenges/Cabinet_Of_Curiosities/Staff of Third Asiatic Expedition, Mongolia, 1925, Shackelford, James B., id 410730.jpg)
+
 ---
 ##Solutions
 
