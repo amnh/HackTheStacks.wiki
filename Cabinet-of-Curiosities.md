@@ -38,7 +38,19 @@ Gessner
 HackTheStacks/challenges/Cabinet_Of_Curiosities/b11863985_3 Gessner's Historiae animalium, AMNH Library.jpg
 We rarely open our copy of Gessner's 1551 Conradi Gesneri medici Tigurini Historiæ animalium Lib. I. de quadrupedibus uiuiparis as it has the earliest original binding we own. The library would like to be able to display the book to the public someday and would like connect visitors with a version of the book which as been scanned and is available in the  Biodiversity Heritage Library.
 
+RARE BOOK
 
+Gessner
+
+Omeka:
+http://images.library.amnh.org/digital/item/b11863985_3
+http://images.library.amnh.org/digital/item/b11863985_4
+
+Catalog:
+Here is the link to catalog: http://libcat1.amnh.org/record=b1186398
+
+BHL:
+Here is the link to BHL: http://www.biodiversitylibrary.org/bibliography/68598#/summary
 
 
 ##Resources
@@ -60,19 +72,7 @@ http://biodiversitylibrary.org/page/12474243 (scanned book)
 http://www.biodiversitylibrary.org/bibliography/12200#/summary (catalog record for book)
 
 
-RARE BOOK
 
-Gessner
-
-Omeka:
-http://images.library.amnh.org/digital/item/b11863985_3
-http://images.library.amnh.org/digital/item/b11863985_4
-
-Catalog:
-Here is the link to catalog: http://libcat1.amnh.org/record=b1186398
-
-BHL:
-Here is the link to BHL: http://www.biodiversitylibrary.org/bibliography/68598#/summary
 
 Other Resources:
 * BHL: http://www.biodiversitylibrary.org/, https://biodivlib.wikispaces.com/Developer+Tools+and+API
