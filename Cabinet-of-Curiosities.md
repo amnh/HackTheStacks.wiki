@@ -1,4 +1,4 @@
-> ####Use the Museum's Library and Special Collections to Tell a Museum Story
+> ####Use the Museum's Library and Special Collections to Tell the Story of the Museum
 
 ##Background
 
@@ -8,7 +8,7 @@ Many people don't know the museum has always had a library which is part of the 
 
 Promote the library in a fun and engaging way that enriches a visitors experience in the library and throughout the museum with library resources. Build an experience that will help us reach out to the public.
 
-HackTheStacks/challenges/Cabinet_Of_Curiosities/Staff of Third Asiatic Expedition, Mongolia, 1925, Shackelford, James B., id 410730.jpg
+![](HackTheStacks/challenges/Cabinet_Of_Curiosities/Staff of Third Asiatic Expedition, Mongolia, 1925, Shackelford, James B., id 410730.jpg)
 ---
 ##Solutions
 
@@ -25,7 +25,6 @@ Send the player on an journey through the museum!
 Play the researcher, What can be discovered about your favorite object?
 Use the labels in public exhibits as search terms to generate results from our library resources
 
-Powered by Library Metasearch
 
 
 ---
@@ -35,7 +34,7 @@ Powered by Library Metasearch
 
 ##Dive into a Rare Book - Gessner
 
-HackTheStacks/challenges/Cabinet_Of_Curiosities/b11863985_3 Gessner's Historiae animalium, AMNH Library.jpg
+![](HackTheStacks/challenges/Cabinet_Of_Curiosities/b11863985_3 Gessner's Historiae animalium, AMNH Library.jpg)
 We rarely open our copy of Gessner's 1551 Conradi Gesneri medici Tigurini Historiæ animalium Lib. I. de quadrupedibus uiuiparis as it has the earliest original binding we own. The library would like to be able to display the book to the public someday and would like connect visitors with a version of the book which as been scanned and is available in the  Biodiversity Heritage Library.
 
 
@@ -53,7 +52,7 @@ Here is the link to BHL: http://www.biodiversitylibrary.org/bibliography/68598#/
 ##Library in your Pocket - Central Asiatic Expedition Sweater
 
 
-HackTheStacks/challenges/Cabinet_Of_Curiosities/CAE Sweater.jpg
+![](HackTheStacks/challenges/Cabinet_Of_Curiosities/CAE Sweater.jpg)
 
 http://images.library.amnh.org/digital/item/410730 (3rd expedition staff)
 
