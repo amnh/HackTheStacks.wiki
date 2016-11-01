@@ -36,6 +36,7 @@ Some possible solutions:
 * [Annual Reports](http://lbry-web-003.amnh.org/museum/annual_reports)
 * [Natural History Magazine (DSpace)](http://digitallibrary.amnh.org/handle/2246/6144)
 * [American Museum Journal (DSpace)](http://digitallibrary.amnh.org/handle/2246/6145)
+* [AMNH Permanent Halls Master List with Variant Names](https://github.com/amnh/HackTheStacks/blob/master/challenges/Museum_Time_Machine/data/README.md)
 * [Museum General Hall Guides (BHL)](http://www.biodiversitylibrary.org/bibliography/68174#/summary)
 * [Digital Special Collections (Omeka)](http://images.library.amnh.org/digital/): 
 
