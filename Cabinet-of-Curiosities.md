@@ -8,12 +8,7 @@ Many people don't know the museum has always had a library which is part of the 
 
 Promote the library in a fun and engaging way that enriches a visitors experience in the library and throughout the museum with library resources. Build an experience that will help us reach out to the public.
 
-Image of the thing - CAE - 
-
-Image of the book
-
-Our copy of Gessner's ___ is in it's original binding and is one of the earliest known published volumes. In order to protect it's original binding we do not open this book. We would like to be able to display it to the public closed but allow them the opportunity to easily connect with the online version in the Biodiversity Heritage Library.
-
+HackTheStacks/challenges/Cabinet_Of_Curiosities/Staff of Third Asiatic Expedition, Mongolia, 1925, Shackelford, James B., id 410730.jpg
 ---
 ##Solutions
 
@@ -34,10 +29,23 @@ Powered by Library Metasearch
 
 
 ---
+##Use Cases
+
+
+
+Gessner
+
+HackTheStacks/challenges/Cabinet_Of_Curiosities/b11863985_3 Gessner's Historiae animalium, AMNH Library.jpg
+We rarely open our copy of Gessner's 1551 Conradi Gesneri medici Tigurini Historiæ animalium Lib. I. de quadrupedibus uiuiparis as it has the earliest original binding we own. The library would like to be able to display the book to the public someday and would like connect visitors with a version of the book which as been scanned and is available in the  Biodiversity Heritage Library.
+
+
+
 
 ##Resources
 
 Central Asiatic Expedition
+
+HackTheStacks/challenges/Cabinet_Of_Curiosities/CAE Sweater.jpg
 
 http://images.library.amnh.org/digital/item/410730 (3rd expedition staff)
 
@@ -61,9 +69,10 @@ http://images.library.amnh.org/digital/item/b11863985_3
 http://images.library.amnh.org/digital/item/b11863985_4
 
 Catalog:
-
+Here is the link to catalog: http://libcat1.amnh.org/record=b1186398
 
 BHL:
+Here is the link to BHL: http://www.biodiversitylibrary.org/bibliography/68598#/summary
 
 Other Resources:
 * BHL: http://www.biodiversitylibrary.org/, https://biodivlib.wikispaces.com/Developer+Tools+and+API
