@@ -29,11 +29,11 @@ Powered by Library Metasearch
 
 
 ---
-##Resources and Use Cases
+#Resources and Use Cases
 
 
 
-#Dive into a Rare Book - Gessner
+##Dive into a Rare Book - Gessner
 
 HackTheStacks/challenges/Cabinet_Of_Curiosities/b11863985_3 Gessner's Historiae animalium, AMNH Library.jpg
 We rarely open our copy of Gessner's 1551 Conradi Gesneri medici Tigurini Historiæ animalium Lib. I. de quadrupedibus uiuiparis as it has the earliest original binding we own. The library would like to be able to display the book to the public someday and would like connect visitors with a version of the book which as been scanned and is available in the  Biodiversity Heritage Library.
@@ -50,7 +50,7 @@ BHL:
 Here is the link to BHL: http://www.biodiversitylibrary.org/bibliography/68598#/summary
 
 
-#Library in your Pocket - Central Asiatic Expedition Sweater
+##Library in your Pocket - Central Asiatic Expedition Sweater
 
 
 HackTheStacks/challenges/Cabinet_Of_Curiosities/CAE Sweater.jpg
@@ -69,7 +69,7 @@ http://www.biodiversitylibrary.org/bibliography/12200#/summary (catalog record f
 
 
 
-Other Resources:
+##Other Resources:
 * BHL: http://www.biodiversitylibrary.org/, https://biodivlib.wikispaces.com/Developer+Tools+and+API
 * Library Catalog: http://www.amnh.org/our-research/research-library/library-catalog
 * Omeka: http://images.library.amnh.org/digital/
