@@ -29,6 +29,6 @@ The Anthropology Collections Database has images of many of the same items for w
 * [Digital Special Collections (Omeka)](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#digital-special-collections-omeka)
 * [Anthropology Collections Database](https://anthro.amnh.org/collections)
 * [Expedition Names](http://images.library.amnh.org/hiddencollections/wp-content/uploads/2011/12/MASTER_amnhExpeditions_20140618.pdf)
-* (EAC records in xEAC forthcoming, via Iris)
+* [EAC records in xEAC](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#amnh-library-authorities-xeac)
 * [Google Vision API](https://cloud.google.com/vision/)
 * [Facebook DeepMask and SharpMask](https://github.com/facebookresearch/deepmask)
