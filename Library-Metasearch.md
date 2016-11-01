@@ -8,6 +8,12 @@ All of these resources combined provide a rich history of the museum itself thro
 
 Links to external databases can be entered manually in any one of these systems but it would be great to _**virtually browse all of our descriptions using a single interface.**_ Similar to the example from a Google search pictured below, the library wants to dynamically pull data and generate a visually appealing "instant answer" or info sheet / card that displays relevant images and basic data with links to fuller descriptions.
 
+Examples to use: 
+* Whitney South Sea Expedition of the American Museum of Natural History (1920-1941)
+* Akeley, Carl Ethan, 1864-1926
+* Hyman, Libbie Henrietta, 1888-1969
+* Hayden Planetarium
+
 ![Henry Fairfield Osborn google search](https://github.com/amnh/HackTheStacks/blob/master/images/henry_fairfield_osborn_Google_Search.png)
 
 All of these separate systems have their own public interfaces for searching and retrieving information and their own REST APIs. While some data may be duplicated in systems (e.g., finding aid data in ArchivesSpace also has a corresponding bibliographic record in Sierra), a user has to choose one of the systems to navigate to find what they are looking for. Many times, a user will repeat the same search on another system's portal page. It is important to describe the material using the most appropriate standards for the format; however, a user has to understand our particular library landscape in order to search the right tool.
