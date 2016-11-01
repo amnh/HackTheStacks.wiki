@@ -2,7 +2,7 @@
 
 ## Background
 
-Field expeditions are a major part of the Museum’s scientific mission, with researchers and curators participating in dozens of expeditions annually. From studying primates in Vietnam to surveying crocodiles in Cuba, fieldwork adds to the Museum's preeminent collections and informs its exhibitions and educational efforts.
+Field expeditions are a major part of the Museum’s scientific mission, with researchers, students, and curators participating in dozens of expeditions annually. From studying primates in Vietnam to surveying crocodiles in Cuba, fieldwork adds to the Museum's preeminent collections and informs its exhibitions and educational efforts.
 
 ![All the AMNH expeditions that took place in 2015](https://github.com/amnh/HackTheStacks/blob/master/images/expeditions.png)
 _**All the AMNH expeditions that took place in 2015**_
