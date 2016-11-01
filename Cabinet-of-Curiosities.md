@@ -29,7 +29,7 @@ Powered by Library Metasearch
 
 
 ---
-##Use Cases
+##Resources and Use Cases
 
 
 
@@ -38,9 +38,6 @@ Gessner
 HackTheStacks/challenges/Cabinet_Of_Curiosities/b11863985_3 Gessner's Historiae animalium, AMNH Library.jpg
 We rarely open our copy of Gessner's 1551 Conradi Gesneri medici Tigurini Historiæ animalium Lib. I. de quadrupedibus uiuiparis as it has the earliest original binding we own. The library would like to be able to display the book to the public someday and would like connect visitors with a version of the book which as been scanned and is available in the  Biodiversity Heritage Library.
 
-RARE BOOK
-
-Gessner
 
 Omeka:
 http://images.library.amnh.org/digital/item/b11863985_3
@@ -53,9 +50,8 @@ BHL:
 Here is the link to BHL: http://www.biodiversitylibrary.org/bibliography/68598#/summary
 
 
-##Resources
+Central Asiatic Expedition Sweater
 
-Central Asiatic Expedition
 
 HackTheStacks/challenges/Cabinet_Of_Curiosities/CAE Sweater.jpg
 
@@ -70,7 +66,6 @@ http://data.library.amnh.org:8082/orbeon/xeac/id/amnhc_2000167-1 (EAC record for
 The new conquest of central Asia : a narrative of the explorations of the Central Asiatic expeditions in Mongolia and China, 1921-1930 
 http://biodiversitylibrary.org/page/12474243 (scanned book)
 http://www.biodiversitylibrary.org/bibliography/12200#/summary (catalog record for book)
-
 
 
 
