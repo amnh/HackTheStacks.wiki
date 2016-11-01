@@ -6,8 +6,11 @@ The Museum's Library and Special Collections tells the story of the museum. We m
 
 Many people don't know the museum has always had a library which is part of the founding charter. From the start the library has been charged with mainly supporting the work of the museum scientists, we would like to reach a wider audience. 
 
-Promote the library in a fun and engaging way that enriches a visitors experience in the library and throughout the museum with library resources. Build an experience that will help us reach out to the public.
+The challenge is to promote the library in a fun and engaging way that enriches the general public experience in the library and throughout the museum with library resources. Build an virtual experience with items on display that will help us reach out to the public.
 
+![](https://github.com/amnh/HackTheStacks/blob/master/challenges/Cabinet_Of_Curiosities/Staff of Third Asiatic Expedition.png)
+
+_**Staff of Third Asiatic Expedition, Mongolia, 1925, by James B. Shackelford, ID 410730**_
 
 ---
 ##Solutions
@@ -23,7 +26,7 @@ Through research via the library in your pocket create a Virtual Exhibition and 
 **Game - Curate your own exhibit game
 Send the player on an journey through the museum!
 Play the researcher, What can be discovered about your favorite object?
-Use the labels in public exhibits as search terms to generate results from our library resources
+Use the labels in public exhibits as search terms to generate results from our library resources.
 
 
 
@@ -32,11 +35,13 @@ Use the labels in public exhibits as search terms to generate results from our l
 
 
 
-##Dive into a Rare Book - Gessner
+##Dive into a Rare Book - Gessner - The Father of Modern Zoology
 
-![](HackTheStacks/challenges/Cabinet_Of_Curiosities/b11863985_3 Gessner's Historiae animalium, AMNH Library.jpg)
-We rarely open our copy of Gessner's 1551 Conradi Gesneri medici Tigurini Historiæ animalium Lib. I. de quadrupedibus uiuiparis as it has the earliest original binding we own. The library would like to be able to display the book to the public someday and would like connect visitors with a version of the book which as been scanned and is available in the  Biodiversity Heritage Library.
+![](https://github.com/amnh/HackTheStacks/blob/master/challenges/Cabinet_Of_Curiosities/b11863985_3 Gessner's Historiae animalium, AMNH Library.jpg)
 
+Approximately 200 years before Linnaeus Gessner attempted to classify all known animals. The is his resulting work. 
+
+We rarely open our copy of Gessner's 1551 Conradi Gesneri medici Tigurini Historiæ animalium Lib. I. de quadrupedibus uiuiparis as it is the earliest original binding in our collection. The library would like to be able to display the closed book to the public someday and would like connect visitors with a version of the book which as been scanned and is available in the Biodiversity Heritage Library.
 
 Omeka:
 http://images.library.amnh.org/digital/item/b11863985_3
@@ -47,12 +52,15 @@ Here is the link to catalog: http://libcat1.amnh.org/record=b1186398
 
 BHL:
 Here is the link to BHL: http://www.biodiversitylibrary.org/bibliography/68598#/summary
+IA:
+https://archive.org/details/ConradiGesnerimIGess
 
 
 ##Library in your Pocket - Central Asiatic Expedition Sweater
 
+![](https://github.com/amnh/HackTheStacks/blob/master/challenges/Cabinet_Of_Curiosities/CAE Sweater.jpg)
 
-![](HackTheStacks/challenges/Cabinet_Of_Curiosities/CAE Sweater.jpg)
+Dive deeper into something in our exhibit cases or throughout the museum by using library resources. Either onsight or at home. We have some records for items in the library and we connect to items displayed with objects/specimens in the public halls. 
 
 http://images.library.amnh.org/digital/item/410730 (3rd expedition staff)
 
@@ -66,12 +74,16 @@ The new conquest of central Asia : a narrative of the explorations of the Centra
 http://biodiversitylibrary.org/page/12474243 (scanned book)
 http://www.biodiversitylibrary.org/bibliography/12200#/summary (catalog record for book)
 
+American flag used during the 1925 Central Asiatic Expedition.(Hall outside from Cafe on 4)
+http://tumblr.amnh.org/post/145920391829/happy-flag-day-this-flag-which-hangs-on-the
+
+Dinosaur Eggs. (http://www.amnh.org/exhibitions/permanent-exhibitions/fossil-halls/hall-of-ornithischian-dinosaurs)
 
 
 ##Other Resources:
 * BHL: http://www.biodiversitylibrary.org/, https://biodivlib.wikispaces.com/Developer+Tools+and+API
 * Library Catalog: http://www.amnh.org/our-research/research-library/library-catalog
 * Omeka: http://images.library.amnh.org/digital/
-* Natural History Magazine: https://archive.org/details/naturalhistorymagazine
-* Internet Archive: https://archive.org/index.php
+* Natural History Magazine: Inernet Archive: https://archive.org/details/naturalhistorymagazine, Dspace: http://digitallibrary.amnh.org/handle/2246/6144
 * MicroRangers Game: http://www.amnh.org/learn-teach/families/microrangers/
+* AMNH Explorer App: http://www.amnh.org/apps/explorer
