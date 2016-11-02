@@ -11,15 +11,15 @@ The qualitative, observational data recorded by scientists during field expediti
 
 Fieldnotes primary source specimens, or collections of specimens, that straddle research disciplines. They span the history of the museum in every science department and are still being created today. Fieldnotes are compiled in a wide variety of formats, sometimes as books or papers, but increasingly as born digital objects. They may exist individually or as collections. It is also possible to encounter a set of fieldnotes that has been disassociated materially and rehoused within several different collections.
 
-**We need a way to track fieldnotes in the museum as they are created/identified, including if they have been cataloged, scanned, or made available online. This tool would track/manage the life cycle of a field book, no matter where it's held or how it's shared over time, providing both access and a means to communicate possible access restrictions.**
+**We need a way to track fieldnotes in the museum as they are created/identified, including if they have been cataloged, scanned, or made available online. This tool would track/manage the life-cycle of a field book providing both access and a means to communicate possible access restrictions.**
 
-The goal is to create a tool that would allow museum and scientific staff to easily track these fieldnote items, no matter the format/volume, its location, ownership, or if it has been physically transferred to or accessioned by the Library. We want to answer questions, such as: 
+The goal is to create a tool that would allow museum and scientific staff to easily track these fieldnote items, no matter the format/volume or where it's held or how it's shared over time, including its location, its ownership, or if it has been physically transferred to or accessioned by the Library. We want to answer questions, such as: 
 * What is it? What expedition did this come from? 
-* Who created this? Is this person on AMNH staff?
+* Who created this? Is this person an AMNH staff person?
 * Where is it located? Is it in a department? A staff person’s office? Did it move to the library? 
 * Who last took the item and is responsible for it now?
 * Is this in the Library catalog? Any catalog?
-* Has it been digitized?
+* Is this born-digital? Has it been digitized? 
 
 This tool would allow for tracking actions on objects our traditional databases/tools were not meant to do.
 
