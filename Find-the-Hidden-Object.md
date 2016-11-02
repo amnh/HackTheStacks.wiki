@@ -15,19 +15,19 @@ The Anthropology Collections Database has images of many of the same items for w
 
 ##Solutions
 
-* Connect with and utilize data from the Anthropology Collections Database into DSC (Omeka).
-* Recognize objects for which there is no data in Omeka and suggest possible matches for object name, material, design, or technique and utilize the data available.
-* _**An interface for a cataloger to utilize data from Anthropology.**_
-* _**An interface for a researcher to link out to other resources as well as discover "similar items".**_
-* _**Create a system which links to additional resources and possibly provide a Museum location if an item is on exhibit.**_
-* Connect Anthropology image records with Library images. (pending collaboration and access to Anthropology systems)
+* _**Vision match human assisted training system.**_ Use computer vision to recognize objects for which there is no data in Omeka and suggest possible matches for object name, material, design, or technique and utilize the data available. Allow a human to indicate actual matches.
+
+* _**Interface prototype for data merging between Anthropology and Library.**_ Connect with and utilize data from the Anthropology Collections Database into Digital Special Collections (Omeka). This could include an interface for a cataloger to utilize data from Anthropology; something that pulls up the data from a match and allows a cataloger to enter it into DSC (Omeka).
+
+* _**Connect Anthropology image records with Library images.**_ Perhaps an interface for a researcher to add metadata links out to other resources as well as discover "similar items" (visually or characteristically). Could add links to additional resources and possibly provide a Museum location if an item is on exhibit.
 
 ---
 
 ##Resources
 
 * [Digital Special Collections (Omeka)](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#digital-special-collections-omeka)
-* [Anthropology Collections Database](https://anthro.amnh.org/collections)
+* [Anthropology Collections Database Search](https://anthro.amnh.org/collections)
+* Anthropology DB records (coming soon)
 * [Expedition Names](http://images.library.amnh.org/hiddencollections/wp-content/uploads/2011/12/MASTER_amnhExpeditions_20140618.pdf)
 * [EAC records in xEAC](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#amnh-library-authorities-xeac)
 * [Google Vision API](https://cloud.google.com/vision/)
