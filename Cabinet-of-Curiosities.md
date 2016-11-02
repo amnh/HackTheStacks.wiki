@@ -17,14 +17,14 @@ The challenge is to promote the museum library in a fun and engaging way that en
 
 ##Solutions
 
-_**Dive into a Rare Book.**_ Help us connect a visitor who is looking at a rare book on display with the complete digitized book on BHL, allowing them to take in more context and allowing them to view the rest of the book.
+* _**Dive into a Rare Book.**_ Help us connect a visitor who is looking at a rare book on display with the complete digitized book on BHL, allowing them to take in more context and allowing them to view the rest of the book.
 
-_**Resource Curation Interface for memorabilia.**_ Build an interface that allows us to show all the resources we have that inform the objects that we hold. We want to be able to tell an object's story with our resources. 
+* _**Resource Curation Interface for memorabilia.**_ Build an interface that allows us to show all the resources we have that inform the objects that we hold. We want to be able to tell an object's story with our resources. 
 
-_**.**_Build an interface that allows visitors to curate their own exhibits using the library's resources.
+* _**.**_Build an interface that allows visitors to curate their own exhibits using the library's resources.
 Through research via the library in your pocket create a Virtual Exhibition and share.
 
-_**Curate your own exhibit game.**_ Send the player on a journey through the museum! Play the researcher, What can be discovered about your favorite object? Use the labels in public exhibits as search terms to generate results from our library resources.
+* _**Curate your own exhibit game.**_ Send the player on a journey through the museum! Play the researcher, What can be discovered about your favorite object? Use the labels in public exhibits as search terms to generate results from our library resources.
 
 ---
 
