@@ -1,4 +1,4 @@
-> ####Use the Museum's Library and Special Collections to Explore Exhibits
+> ####Use the Museum's Library and Special Collections to Create Engaging Experiences
 
 ##Background
 
