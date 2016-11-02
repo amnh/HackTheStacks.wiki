@@ -10,7 +10,7 @@ All of these resources combined provide a rich history of the museum itself thro
 
 _**An example of a Google Instant Answer card with myriad related resources**_
 
-Links to external databases can be entered manually in any one of these systems but it would be great to _**virtually browse all of our descriptions using a single interface.**_ Similar to the example from a Google search pictured below, the library wants to dynamically pull data and generate a visually appealing "instant answer" or info sheet / card that displays relevant images and basic data with links to fuller descriptions.
+Links to external databases can be entered manually in any one of these systems but it would be great to _**virtually browse all of our descriptions using a single interface.**_ Similar to the example from a Google search pictured above, the library wants to dynamically pull data and generate a visually appealing "instant answer" or info sheet / card that displays relevant images and basic data with links to fuller descriptions.
 
 Examples to use: 
 * Whitney South Sea Expedition of the American Museum of Natural History (1920-1941)
