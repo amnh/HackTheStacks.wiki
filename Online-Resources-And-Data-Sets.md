@@ -1,6 +1,6 @@
 #AMNH Library Systems
 
-These systems are the central focus of the [AMNH API Portal challenge](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal) and are key resources for many of the challenges - see each [challenge](https://github.com/amnh/HackTheStacks/wiki/Challenges) for details. Teams working on challenges that use these systems should collaborate with teams working on the AMNH API Portal!
+These systems are the central focus of the [AMNH API Portal challenge](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal) and are key resources for many of the challenges - see each [challenge](https://github.com/amnh/HackTheStacks/wiki/Challenges) for details. Teams working on challenges that use these systems should collaborate with teams working on the AMNH API Portal and determine what calls / API wrappers they need!
 
 ---
 
