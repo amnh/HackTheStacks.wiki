@@ -21,10 +21,9 @@ The challenge is to promote the museum library in a fun and engaging way that en
 
 * _**Resource Curation Interface for memorabilia.**_ Build an interface that allows us to show all the resources we have that inform the objects that we hold. We want to be able to tell an object's story with our resources. 
 
-* _**.**_Build an interface that allows visitors to curate their own exhibits using the library's resources.
-Through research via the library in your pocket create a Virtual Exhibition and share.
+* _**Curate your own exhibit game or simulation.**_ Build an interface that allows visitors to curate their own exhibits using the library's resources. Send the player on a journey through the museum! Role play as a researcher. What can be discovered about your favorite object? Use the labels in public exhibits as search terms to generate results from our library resources. Through research via the library in your pocket create a Virtual Exhibition and share.
 
-* _**Curate your own exhibit game.**_ Send the player on a journey through the museum! Play the researcher, What can be discovered about your favorite object? Use the labels in public exhibits as search terms to generate results from our library resources.
+* _**Let your imagination run with this one!**_
 
 ---
 
