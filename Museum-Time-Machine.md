@@ -31,6 +31,7 @@ Some possible solutions:
 ---
 
 ##Resources
+
 * [Entity records for Halls](https://github.com/amnh/HackTheStacks/blob/master/challenges/Museum_Time_Machine/data/PermHalls_allFloors_hackathon.xlsx)
 * [Collected images of floor plans](https://github.com/amnh/HackTheStacks/tree/master/challenges/Museum_Time_Machine/images)
 * [Annual Reports](http://lbry-web-003.amnh.org/museum/annual_reports)
@@ -38,15 +39,9 @@ Some possible solutions:
 * [American Museum Journal (DSpace)](http://digitallibrary.amnh.org/handle/2246/6145)
 * [AMNH Permanent Halls Master List with Variant Names](https://github.com/amnh/HackTheStacks/blob/master/challenges/Museum_Time_Machine/data/README.md)
 * [Museum General Hall Guides (BHL)](http://www.biodiversitylibrary.org/bibliography/68174#/summary)
-* [Digital Special Collections (Omeka)](http://images.library.amnh.org/digital/): 
-
->     Marry hall Name/Date to floor plan {NEED TO ADD A LINK TO A DEFINED SUBSET - Dynamic buckets to scrape Omeka by date}
-
+* [Digital Special Collections (Omeka)](http://images.library.amnh.org/digital/): Use the "Permanent Hall" field to determine which halls are permanent.
 * [Previous Floorplans (Internet Archive Wayback Machine)](
 https://web.archive.org/web/20110429074932/http://www.amnh.org/exhibitions/permanent/flash.php?framenum=1)
-
->     {FILES TO BE ATTACHED}
-
 * [Interactive floor plan of current space](http://www.amnh.org/plan-your-visit/interactive-floor-plan)
 * [AMNH website] (http://www.amnh.org)
 * any other publicly available and license free resource you can find (digitized newspapers with images?)
