@@ -29,10 +29,10 @@ This tool would allow for tracking actions on objects our traditional databases/
 
 ## Solutions
 
-Consider creating solutions in the languages / platforms that ArchivesSpace is built in to be able to cleanly contribute back to their open source project. (get languages / platforms)
+Consider creating solutions in the languages / platforms that ArchivesSpace is built in to be able to cleanly contribute back to their open source project.
 
 * _**Integrate the AMNH xEAC into ArchivesSpace.**_ Look at the Entities and Locations modules in ArchivesSpace 
-*
+
 
 ---
 
