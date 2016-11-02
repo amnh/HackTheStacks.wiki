@@ -14,7 +14,7 @@ Sierra is the online catalog for all analog library media. It contains *descript
  
   * [**Sierra REST API documentation: Models, schema, and parameters**](https://sandbox.iii.com/docs/Content/zReference/operations.htm)
   * [**Sierra REST API documentation: REST resource objects**](https://sandbox.iii.com/docs/Content/zReference/resources.htm)
-  * [Sierra developer portal](https://developer.iii.com) *Need to generate API keys*
+  * [Sierra developer portal](https://developer.iii.com)
 
 --- 
 
@@ -23,7 +23,7 @@ Sierra is the online catalog for all analog library media. It contains *descript
 Omeka contains *digitized images* and *catalog numbers* from the library's vast photo negative and slide collection, primarily used in web publishing. It also includes *Rare Books and some archives materials*. Pull for image-based results and metadata (location, content, and identities may be included).
 
 * [**Omeka REST API Documentation**](http://omeka.readthedocs.io/en/latest/Reference/api/)
-* [Enabling the Omeka API](https://omeka.org/codex/Managing_API_Settings) *Need to enable API*
+* [Enabling the Omeka API](https://omeka.org/codex/Managing_API_Settings)
 
 --- 
 
