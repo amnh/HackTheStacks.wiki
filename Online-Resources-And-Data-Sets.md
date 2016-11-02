@@ -56,6 +56,7 @@ EAC-CPF - Encoded Archival Context for Corporate Bodies, Persons, and Families -
 See the [Whitney South Sea Expedition](http://data.library.amnh.org:8082/orbeon/xeac/id/amnhc_2000164#relations). The names and resources have all been hard-coded into the record, but we anticipate a future where the relationships may be pulled together dynamically. Very useful to note: controlled and local versions of the names are identified, geographic locations are listed separately and linked to external databases, includes structured data such as timelines, associated dates and roles. There is huge potential for visualization using this metadata. Unlike the above resources, xEAC provides information the who, what, when, where and why of content creators. All identities in the database have unique IDs.
 
 * [**eXist REST API Documentation**](http://exist-db.org/exist/apps/doc/devguide_rest.xml)
+* [AMNH eXist REST API] (http://data.library.amnh.org:8082/exist/rest/)
 * [xEAC on GitHub](https://github.com/ewg118/xEAC)
 * [EAC-CPF XML schema home page](http://eac.staatsbibliothek-berlin.de/)
 * [AMNH xEAC](http://data.library.amnh.org:8082/orbeon/xeac/)
