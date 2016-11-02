@@ -45,7 +45,7 @@ EMu is a comprehensive and flexible collections management system, and is used f
 - http://research.amnh.org/paleontology/search.php
 - http://kesoftware.com
 
-- Deep Dive, Stanford
+- [Deep Dive, Stanford](http://deepdive.stanford.edu/)
 
     Get dump of all specimen names that exist in catalogs now (dictionary)
     Extract the specimen numbers
