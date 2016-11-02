@@ -34,7 +34,7 @@ DSpace is a digital repository for *AMNH publications such as scientific publica
 * [AMNH DSpace Digital Repository](http://digitallibrary.amnh.org/)
 * [**DSpace REST API Documentation**](https://wiki.duraspace.org/display/DSDOC5x/REST+API)
 * [AMNH DSpace Digital Repository REST API] (https://digitallibrary.amnh.org/rest)
-* [**AMNH DSpace OAI Documentation] (https://wiki.duraspace.org/display/DSDOC5x/OAI)
+* [**AMNH DSpace OAI Documentation**] (https://wiki.duraspace.org/display/DSDOC5x/OAI)
 * [DSpace Open Archives Initiative Harvesting](http://digitallibrary.amnh.org/oai/request?verb=Identify)
 
 ---
