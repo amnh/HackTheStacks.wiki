@@ -2,11 +2,11 @@
 
 ##Background
 
-The Museum's Library and Special Collections tells the story of the museum. We manage rare books, personal paper and research collections, over a million photos, scientific artwork, and exhibition tools and objects which tell the story of the creation of the dioramas and museum displays. Our memorabilia collection is often considered "the museum of the museum", like our other special collections it usually connects with other spaces in the museum.
+The Museum's Library and Special Collections tells the story of the museum. We manage rare books, personal paper and research collections, over a million photos, scientific artwork, and exhibition tools and objects which tell the story of the creation of the dioramas and museum displays. Our memorabilia collection is often considered "the museum of the museum", and like our other special collections it usually connects with other spaces in the museum.
 
-Many people don't know the museum has always had a library and that it is a part of the founding charter. From the start the library has been charged with mainly supporting the work of the museum scientists, we would like to reach a wider audience. 
+Many people don't know the museum has always had a library and that it is a part of the founding charter. From the start the library has been charged with supporting the work of the museum scientists, but we would now like to reach a wider audience. 
 
-The challenge is to promote the library in a fun and engaging way that enriches the general public experience in the library and throughout the museum with library resources. Build an virtual experience with items on display that will help us reach out to the public.
+The challenge is to promote the museum library in a fun and engaging way that enriches the general public's experience in the library and throughout the museum using library resources. Build some kind of experience that is connected to physical items on display that will help us reach out to the public and teach them about the role of the library.
 
 ![](https://github.com/amnh/HackTheStacks/blob/master/challenges/Cabinet_Of_Curiosities/Staff of Third Asiatic Expedition.png)
 
