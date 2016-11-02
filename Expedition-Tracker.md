@@ -14,14 +14,14 @@ These records have intrinsic archival value, but they are often deposited by the
 **We need a way to track fieldnotes in the museum as they are created/identified, including if they have been cataloged, scanned, or made available online. This tool would track/manage the life-cycle of a field book providing both access and a means to communicate possible access restrictions.**
 
 The goal is to create a tool that would allow museum and scientific staff to easily track these fieldnote items, no matter the format/volume or where it's held or how it's shared over time, including its extent, its location, its ownership, or if it has been physically transferred to or accessioned by the Library. We want to answer questions, such as: 
-* What is it?
+* What is this?
 * What expedition did this come from? 
-* When and where was it created?
+* When and where was this created?
 * Who created this? Is this person an AMNH staff person?
-* Where is it located? Is it in a department? A staff person’s office? Did it move to the library? Is it off-site?
-* Who last took the item and is responsible for it now?
+* Where is this located? Is it in a department? The library? Is this off-site?
+* Who last took this and is responsible for this now?
 * Is this in the Library catalog? Any catalog?
-* Is this born-digital? Has it been digitized? 
+* Is this born-digital? Has this been digitized? 
 
 This tool would allow for tracking actions on objects our traditional databases/tools were not meant to do. Ideally, It will be be user-friendly and comfortable for non-archivists/librarians to use, yet integrate into more complex systems for data management by collection managers and library staff.
 
