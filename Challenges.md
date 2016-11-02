@@ -10,7 +10,7 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 * [**AMNH API Portal**](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal): A Unified Online Gateway for AMNH APIs (**4 solutions**) {_Jen Cwiok_} **_{Expanding Public Access}_**
 
-* [**Cabinet of Curiosities**](https://github.com/amnh/HackTheStacks/wiki/Cabinet-of-Curiosities): Use the Museum's Library and Special Collections to Tell the Story/History of the Museum (**x-y solutions**) {_Rebecca Morgan_} **_{Expanding Public Access}_**
+* [**Cabinet of Curiosities**](https://github.com/amnh/HackTheStacks/wiki/Cabinet-of-Curiosities): Use the Museum's Library and Special Collections to Create Engaging Experiences (**x-y solutions**) {_Rebecca Morgan_} **_{Expanding Public Access}_**
 
 * [**Expedition Tracker**](https://github.com/amnh/HackTheStacks/wiki/Expedition-Tracker): Build an ArchivesSpace Integrated Tool to Track/Manage Expedition Data and Related Field Books and Ancillary Materials (**x-y solutions**) {_Greg Raml_} **_{Improving AMNH Research}_**
 
