@@ -8,7 +8,7 @@ All of these resources combined provide a rich history of the museum itself thro
 
 ![Henry Fairfield Osborn google search](https://github.com/amnh/HackTheStacks/blob/master/images/henry_fairfield_osborn_Google_Search.png)
 
-_**An example of a Google Instant Answer card which shows links to myriad related resources**_
+_**An example of a Google Instant Answer card with myriad related resources**_
 
 Links to external databases can be entered manually in any one of these systems but it would be great to _**virtually browse all of our descriptions using a single interface.**_ Similar to the example from a Google search pictured below, the library wants to dynamically pull data and generate a visually appealing "instant answer" or info sheet / card that displays relevant images and basic data with links to fuller descriptions.
 
