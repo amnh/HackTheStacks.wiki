@@ -58,7 +58,6 @@ See the [Whitney South Sea Expedition](http://data.library.amnh.org:8082/orbeon/
 * [xEAC on GitHub](https://github.com/ewg118/xEAC)
 * [EAC-CPF XML schema home page](http://eac.staatsbibliothek-berlin.de/)
 * [AMNH xEAC](http://data.library.amnh.org:8082/orbeon/xeac/)
-*Dependency: email Ethan Gruber regarding API - using eXist's API?*
 
 ---
 
