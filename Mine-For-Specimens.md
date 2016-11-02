@@ -3,15 +3,14 @@
 ##Background
 
 #### Problem: 
-1. Currently there is no easy way to link AMNH science publications to specimens in our research collections. We would like a solution to dynamically create bibliography that would match references to publications to specimen numbers in our collection database (KE EMu - http://kesoftware.com/). 
-2. We have scanned specimen catalog cards but the jpegs are not named but specimen or catalog number so there is no way to find a card that pertains to a specific specimen.  We would like to be able to search the cards for a specimen name or number and ultimately, we would like to attach the jpeg of the card to the corresponding specimen record in the collection database (KE EMu - http://kesoftware.com/).
 
-#### Audience: 
-Scientific staff, researchers, interested public
+Currently there is no easy way to link AMNH science publications to specimens in our research collections. We would like a solution to dynamically create bibliography that would match references to publications to specimen numbers in our collection database (KE EMu).
+
+We have scanned specimen catalog cards but the jpegs are not named by specimen or catalog number so there is no way to find a card that pertains to a specific specimen. We would like to be able to search the cards for a specimen name or number and ultimately, we would like to attach the jpeg of the card to the corresponding specimen record in the collection database 
 
 ---
 
-## Solutions
+##Solutions
  
 1. Extract specimen numbers/names from digitized Scientific Publications (http://digitallibrary.amnh.org/handle/2246/5) and match them to corresponding numbers/names in collections databases and output a bibliography in XML format that could be imported into KE Emu.
 
