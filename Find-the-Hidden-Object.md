@@ -32,3 +32,4 @@ The Anthropology Collections Database has images of many of the same items for w
 * [EAC records in xEAC](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#amnh-library-authorities-xeac)
 * [Google Vision API](https://cloud.google.com/vision/)
 * [Facebook DeepMask and SharpMask](https://github.com/facebookresearch/deepmask)
+* [ClarifAI](https://www.clarifai.com/)
