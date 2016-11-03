@@ -29,7 +29,7 @@ Finally, we have images of specimen catalog cards that have meaningless filename
 
 --For the schema for Bibliography Module in the documents folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/documents
 
---For a list of  specimens (Latin name and catalog number) in our collections database, see the documents folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/documents
+--For a list of  specimens (Latin name and catalog number) in our collections database, see the data folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/data
 
 --The images of the catalog cards will be provided to the team working on this challenge via a flash drive.
 
