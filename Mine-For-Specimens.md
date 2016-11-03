@@ -4,54 +4,21 @@
 
 #### Problem: 
 
-Currently there is no easy way to link AMNH science publications to specimens in our research collections. We would like a solution to dynamically create bibliography that would match references to publications to specimen numbers in our collection database (KE EMu).
+Currently there is no easy way to link AMNH science publications in our DSpace Digital Library (http://digitallibrary.amnh.org/handle/2246/5) to specimens (Latin name and catalog number) in our research collections. We would like a solution to dynamically create bibliography that would match references to publications to specimens (Latin name and catalog number) in our collection database (platform = KE EMu (http://www.kesoftware.com/).
 
-We have scanned specimen catalog cards but the jpegs are not named by specimen or catalog number so there is no way to find a card that pertains to a specific specimen. We would like to be able to search the cards for a specimen name or number and ultimately, we would like to attach the jpeg of the card to the corresponding specimen record in the collection database 
+There are also images of our specimens in our Scientific Publications.  Could images that match specimen numbers be extracted as saved as jpegs?
+
+Finally, we have images of specimen catalog cards that have meaningless filenames --the filenames are not by specimen name or catalog number-- so there is no way to find a card that pertains to a specific specimen. Our goal for this part of the project would be to extract the scientific name and catalog number from the card and dump it into a spreadsheet with the filename, essentially creating an index for all the filenames. This would make it easier for Collections Managers to find specific cards and attach the jpeg of the card to the corresponding specimen record in the collection database.
 
 ---
 
 ##Solutions
  
-1. Extract specimen numbers/names from digitized Scientific Publications (http://digitallibrary.amnh.org/handle/2246/5) and match them to corresponding numbers/names in collections databases and output a bibliography in XML format that could be imported into KE Emu.
+1. Extract specimen numbers/names from digitized Scientific Publications (http://digitallibrary.amnh.org/handle/2246/5) and match them to corresponding specimens (Latin name and catalog number) in our collections database and output a bibliography in XML format that could be imported into the bibliography module in KE Emu.
+--For the schema for Bibliography Module in the documents folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/documents)
+--For a list of  specimens (Latin name and catalog number) in our collections database, see the documents folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/documents).  
 
-2. Extract jpegs labeled with specimen numbers/names from digitized Scientific Publications (http://digitallibrary.amnh.org/handle/2246/5)
+2. Extract images from the Scientific Publications (http://digitallibrary.amnh.org/handle/2246/5) that include our specimens (Latin name and catalog number) and save as jpegs. The filename should correspond the the specimen catalog number that is pictured in the image.
 
-3. Extract the scientific name and the catalog number (if available) from jpegs of specimen catalog cards and insert this data for each card / catalog page into a spreadsheet with the name of the file in which it appears (ie: p0005_74101.jpg)
+3. Extract the scientific name and the catalog number (if available) from the jpegs of specimen catalog cards and insert this data for each card / catalog page into a spreadsheet with the name of the file in which it appears (ie: p0005_74101.jpg).  The images of the catalog cards will be provided to the team working on this challenge via a flash drive.
 
-Challenge 2 - typewritten cards, use OCR to get number off card, create a spreadsheet that has the image name and the relevant number
-
-Challenge 3 - OCR machine readable line numbers in handwritten cards to create 
-
-Comprehensive association and linking of different data to become the ultimate record of life on Earth
-
-Identify Latin words in publications
-
-OCR the cards without rescanning them
-
----
-
-## Resources: 
-
-###[**AMNH Vertebrate Zoology EMu site**](http://sci-web-001.amnh.org/db/emuwebamnh/index.php)
-
-EMu is a comprehensive and flexible collections management system, and is used for multiple divisions of vertebrate zoology at AMNH including Herpetology, Ichthyology, Mammalogy, and Ornithology. It's the best place to begin a search as it crosses formats and location. Downside: for collections-based material, the descriptions may be too general and relevant content may not come up in a search.
- 
-  * [**EMu's Database Engine documentation**](http://kesoftware.com/support/documentation/the-database-engine)
-
-- [SciPubs in DSpace, Science databases online](http://digitallibrary.amnh.org/handle/2246/5)
-- http://sci-web-001.amnh.org/db/emuwebamnh/index.php 
-- http://research.amnh.org/iz/types_db/
-- http://research.amnh.org/paleontology/search.php
-- http://kesoftware.com
-
-- [Deep Dive, Stanford](http://deepdive.stanford.edu/)
-
-    Get dump of all specimen names that exist in catalogs now (dictionary)
-    Extract the specimen numbers
-    Formatting is different across departments
-    - Do we have the formats? Spreadsheet?
-    - Getting lists of all specimen numbers?
-
-    Possibly use the Sapling Detector codebase
-
-- Text Mining Museum Specimen IDs - http://rossmounce.co.uk/2015/05/19/text-mining-for-museum-specimen-identifiers/
