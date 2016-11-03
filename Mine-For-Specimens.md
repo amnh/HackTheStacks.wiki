@@ -22,3 +22,12 @@ Finally, we have images of specimen catalog cards that have meaningless filename
 
 3. Extract the scientific name and the catalog number (if available) from the jpegs of specimen catalog cards and insert this data for each card / catalog page into a spreadsheet with the name of the file in which it appears (ie: p0005_74101.jpg).  The images of the catalog cards will be provided to the team working on this challenge via a flash drive.
 
+---
+
+##Resources
+--All our Scientific Publications can be found in our DSpace Digital Library at this link: http://digitallibrary.amnh.org/handle/2246/5
+--For the schema for Bibliography Module in the documents folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/documents)
+--For a list of  specimens (Latin name and catalog number) in our collections database, see the documents folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/documents).
+--The images of the catalog cards will be provided to the team working on this challenge via a flash drive.
+
+
