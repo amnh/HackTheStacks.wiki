@@ -16,7 +16,7 @@ In terms of the existing interface, the "relevance" pie chart is not that releva
 
 ## Solutions
 
-Our current Digital Library utilizes DSPACE (http://www.dspace.org/), an open source repository application widely used by Academic, for its platform.  Consider creating solutions in the languages / platforms that DSpace is built in to be able to cleanly contribute back to their open source project which includes >1,000 Academic Institutions.
+Our current Digital Library utilizes DSPACE (http://www.dspace.org/), an open source repository application widely used by Academic, for its platform.  Consider creating solutions in the languages / platforms that DSpace is built in to be able to cleanly contribute back to their open source project which includes >1,000 Academic Institutions.  Information on contributing to the DSpace Community can be found here: https://wiki.duraspace.org/display/DSPACE/How+to+Contribute+to+DSpace
 
 #### Dynamic
 * We want this tool to access the live versions of our Digital Library
