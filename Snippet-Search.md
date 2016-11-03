@@ -2,7 +2,7 @@
 
 ##Background
 
-Currently there is no easy way to do a full text search across one or more collections of digitized documents in our Digital Library (http://digitallibrary.amnh.org/).  The full text search in this database provides some context but is incomplete and inconsistent. However,  we currently have a website that solves this problem for one collection (Annual Reports). See - [http://lbry-web-003.amnh.org/museum/annual_reports](http://lbry-web-003.amnh.org/museum/annual_reports)
+Currently there is no easy way to do a full text search across one or more collections of digitized documents in our Digital Library (http://digitallibrary.amnh.org/) which uses DSpace as its platform.  The full text search in this database provides some context but is incomplete and inconsistent. However,  we currently have a website that solves this problem for one collection (Annual Reports). See - [http://lbry-web-003.amnh.org/museum/annual_reports](http://lbry-web-003.amnh.org/museum/annual_reports)
 Unfortunately, the server that this site is running on will be taken down by end of year. We are not able to migrate it without additional expertise.  Additionally, we’d like to have this granular search capability across multiple collections --not just Annual Reports.
 
 **Current annual reports search results interface**
