@@ -2,13 +2,13 @@
 
 ##Background
 
-Currently there is no easy way to do a full text search across one or more collections of digitized documents. However,  currently have a website that solves this problem for one collection (Annual Reports). See - [http://lbry-web-003.amnh.org/museum/annual_reports](http://lbry-web-003.amnh.org/museum/annual_reports)
+Currently there is no easy way to do a full text search across one or more collections of digitized documents in our Digital Library (http://digitallibrary.amnh.org/).  The full text search in this database provides some context but is incomplete and inconsistent. However,  we currently have a website that solves this problem for one collection (Annual Reports). See - [http://lbry-web-003.amnh.org/museum/annual_reports](http://lbry-web-003.amnh.org/museum/annual_reports)
 Unfortunately, the server that this site is running on will be taken down by end of year. We are not able to migrate it without additional expertise.  Additionally, we’d like to have this granular search capability across multiple collections --not just Annual Reports.
 
 **Current annual reports search results interface**
 ![Current annual reports search results interface](https://github.com/amnh/HackTheStacks/blob/master/challenges/Snippet_Search/images/snippet.png)
 
-We need an interface that would allow us to search across library resources based on keywords and provide browsable “snippets” of information.  The user can then choose to look at the full document(s) based on these “snippet views”. This is a more granular search than the “Dynamic Reference Search” challenge.
+We need a new interface that would allow us to search across library resources in our Digital Library based on keywords and provide browsable “snippets” of information.  The user can then choose to look at the full document(s) based on these “snippet views”. This is a more granular search than the “Dynamic Reference Search” challenge.
 
 In terms of the existing interface, the "relevance" pie chart is not that relevant. The context of the keyword in the sentences of the search results is the most relevant aspect - but can you find more useful contexts, especially after examining the DSpace API? We're open to your ideas! One obvious filter would be to select or deselect which of the sub-collections in the research library are searched.
 
@@ -16,11 +16,11 @@ In terms of the existing interface, the "relevance" pie chart is not that releva
 
 ## Solutions
 
-Consider creating solutions in the languages / platforms that DSpace is built in to be able to cleanly contribute back to their open source project. (get languages / platforms)
+Our current Digital Library utilizes DSPACE (http://www.dspace.org/), an open source repository application widely used by Academic, for its platform.  Consider creating solutions in the languages / platforms that DSpace is built in to be able to cleanly contribute back to their open source project which includes >1,000 Academic Institutions.
 
 #### Dynamic
-* We want this tool to access the live versions of existing databases (Omeka DSPACE, Central Archive)
-* We want this to be created in a way that is extensible so we can add resources (ie DAM archival resources such as press releases, correspondence)
+* We want this tool to access the live versions of our Digital Library
+* We want this to be created in a way that is extensible so we can add collections to our Digital Library that then can be added to this search.  
 
 #### Visual
 * Display snippets of information with a link to expand
