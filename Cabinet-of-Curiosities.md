@@ -30,7 +30,7 @@ The challenge is to promote the museum library in a fun and engaging way that en
 
 ###Dive into a Rare Book - Gessner: The Father of Modern Zoology
 
-Approximately 200 years before Linnaeus, Konrad Gessner (1516-1565) attempted to classify all known animals and this is book is his resulting work. 
+Approximately 200 years before Linnaeus, Konrad Gessner (1516-1565) attempted to classify all known animals and this book is his resulting work. 
 
 We rarely open our copy of Gessner's 1551 _Conradi Gesneri medici Tigurini Historiæ animalium Lib. I. de quadrupedibus uiuiparis_ as it is the earliest original binding in our collection. The library would like to be able to display the closed book to the public someday and would like connect visitors with a version of the book which has been scanned and is available in the Biodiversity Heritage Library.
 
