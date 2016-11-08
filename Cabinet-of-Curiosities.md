@@ -46,7 +46,7 @@ http://images.library.amnh.org/digital/item/b11863985_4
 
 Dive deeper into something in our exhibit cases or throughout the museum by using library resources! We have records for items in the library and we would like to connect them to items displayed with objects/specimens in the public halls. Allow people to play onsite or at home!
 
-![](https://github.com/amnh/HackTheStacks/blob/master/challenges/Cabinet_Of_Curiosities/CAE Sweater.jpg)
+![](https://github.com/amnh/HackTheStacks/blob/master/challenges/Cabinet_Of_Curiosities/images/CAE_Sweater.jpg)
 
 http://images.library.amnh.org/digital/item/410730 (3rd expedition staff)
 
