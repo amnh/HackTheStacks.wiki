@@ -32,7 +32,7 @@ Of course any search tool you build and its results pages should have a user-fri
 
 * _**The basic search interface and results page.**_ We'd like to see what a unified search and results page interface would look like. Show us what you've got!
 
-* _**Faceted searching & search by concept.**_ Create an interface with dynamically generated results that allow users to search by concept / category such as: Person, Expedition, Exhibition, Halls, Temp Hall, Departments. This can use the [controlled list of names]((https://docs.google.com/spreadsheets/d/1uk8RjsOo1F9ErQEn_F-4ymHhCVFPgRWEg_65jHbMry8/edit?usp=sharing) and other resources listed in the [AMNH API Portal Challenge](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal).
+* _**Faceted searching & search by concept.**_ Create an interface with dynamically generated results that allow users to search by concept / category such as: Person, Expedition, Exhibition, Halls, Temp Hall, Departments. This can use the [controlled list of names](https://docs.google.com/spreadsheets/d/1uk8RjsOo1F9ErQEn_F-4ymHhCVFPgRWEg_65jHbMry8/edit?usp=sharing) and other resources listed in the [AMNH API Portal Challenge](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal).
 
 * _**"You May Also Be Interested In..."**_ See if you can come up with a way to generate related search queries - maybe this can be built through capturing search histories or maybe by inferring relationships based on content of materials being sourced? Maybe there's a way to refine within a search - can the search strings be saved to develop some learned behavior? People who searched "X" also searched "Y"? We'd love to see what you come up with for this.
 
