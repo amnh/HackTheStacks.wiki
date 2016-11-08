@@ -33,7 +33,7 @@ Approximately 200 years before Linnaeus Konrad Gessner (1516-1565) attempted to 
 
 We rarely open our copy of Gessner's 1551 Conradi Gesneri medici Tigurini Historiæ animalium Lib. I. de quadrupedibus uiuiparis as it is the earliest original binding in our collection. The library would like to be able to display the closed book to the public someday and would like connect visitors with a version of the book which as been scanned and is available in the Biodiversity Heritage Library.
 
-![](https://github.com/amnh/HackTheStacks/blob/master/challenges/Cabinet_Of_Curiosities/b11863985_3 Gessner's Historiae animalium, AMNH Library.jpg)
+![](https://github.com/amnh/HackTheStacks/blob/master/challenges/Cabinet_Of_Curiosities/images/b11863985_3_Gessners_Historiae_animalium_AMNH_Library.jpg)
 
 * [Sierra Library Catalog]() entry: http://libcat1.amnh.org/record=b1186398
 * [BHL]() Entry: http://www.biodiversitylibrary.org/bibliography/68598#/summary
