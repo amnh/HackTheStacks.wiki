@@ -14,23 +14,22 @@ Finally, we have images of specimen catalog cards that have meaningless filename
 
 ##Solutions
  
-1. Extract specimen numbers/names from digitized Scientific Publications (http://digitallibrary.amnh.org/handle/2246/5) and match them to corresponding specimens (Latin name and catalog number) in our collections database and output a bibliography in XML format that could be imported into the bibliography module in KE Emu.
+* _**Extract specimen numbers/names from digitized Scientific Publications.**_ (http://digitallibrary.amnh.org/handle/2246/5) and match them to corresponding specimens (Latin name and catalog number) in our collections database and output a bibliography in XML format that could be imported into the bibliography module in KE Emu.
 --For the schema for Bibliography Module in the documents folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/documents)
 --For a list of  specimens (Latin name and catalog number) in our collections database, see the documents folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/documents).  
 
-2. Extract images from the Scientific Publications (http://digitallibrary.amnh.org/handle/2246/5) that include our specimens (Latin name and catalog number) and save as jpegs. The filename should correspond the the specimen catalog number that is pictured in the image.
+* _**Extract images from the Scientific Publications.**_ [Scientific publications](http://digitallibrary.amnh.org/handle/2246/5) that include our specimens (Latin name and catalog number) have images we would like you to extract and save as jpegs. The filename of the jpeg should correspond the the specimen catalog number that is pictured in the image.
 
-3. Extract the scientific name and the catalog number (if available) from the jpegs of specimen catalog cards and insert this data for each card / catalog page into a spreadsheet with the name of the file in which it appears (ie: p0005_74101.jpg).  The images of the catalog cards will be provided to the team working on this challenge via a flash drive.
+* _**Extract the scientific name and the catalog number from the jpegs of specimen catalog cards.**_ Extract and insert this data for each card / catalog page into a spreadsheet with the name of the file in which it appears (ie: p0005_74101.jpg). The images of the catalog cards will be provided to the team working on this challenge via an external drive.
 
 ---
 
 ##Resources
---All our Scientific Publications can be found in our DSpace Digital Library at this link: http://digitallibrary.amnh.org/handle/2246/5
 
---For the schema for Bibliography Module in the documents folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/documents
+* All our Scientific Publications can be found in our DSpace Digital Library at this link: http://digitallibrary.amnh.org/handle/2246/5
 
---For a list of  specimens (Latin name and catalog number) in our collections database, see the data folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/data
+* For the schema for Bibliography Module in the documents folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/documents
 
---The images of the catalog cards will be provided to the team working on this challenge via a flash drive.
+* For a list of  specimens (Latin name and catalog number) in our collections database, see the data folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/data
 
-
+* The images of the catalog cards will be provided to the team working on this challenge via an external drive. Please ask organizers for it if you're working on this challenge!
