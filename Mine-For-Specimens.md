@@ -14,9 +14,7 @@ Finally, we have images of specimen catalog cards that have meaningless filename
 
 ##Solutions
  
-* _**Extract specimen numbers/names from digitized Scientific Publications.**_ (http://digitallibrary.amnh.org/handle/2246/5) and match them to corresponding specimens (Latin name and catalog number) in our collections database and output a bibliography in XML format that could be imported into the bibliography module in KE Emu.
---For the schema for Bibliography Module in the documents folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/documents)
---For a list of  specimens (Latin name and catalog number) in our collections database, see the documents folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/documents).  
+* _**Extract specimen numbers/names from digitized Scientific Publications.**_ Find known specimen numbers and names in the text of [scientific publications]](http://digitallibrary.amnh.org/handle/2246/5), match them to corresponding specimens (Latin name and catalog number) in our collections database, and output a bibliography in XML format that could be imported into the bibliography module in KE Emu. For the schema for Bibliography Module in the documents folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/documents). For a list of  specimens (Latin name and catalog number) in our collections database, see the documents folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/documents).
 
 * _**Extract images from the Scientific Publications.**_ [Scientific publications](http://digitallibrary.amnh.org/handle/2246/5) that include our specimens (Latin name and catalog number) have images we would like you to extract and save as jpegs. The filename of the jpeg should correspond the the specimen catalog number that is pictured in the image.
 
