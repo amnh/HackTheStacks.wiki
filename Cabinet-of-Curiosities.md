@@ -29,9 +29,10 @@ The challenge is to promote the museum library in a fun and engaging way that en
 ##Resources
 
 ###Dive into a Rare Book - Gessner: The Father of Modern Zoology
-Approximately 200 years before Linnaeus Konrad Gessner (1516-1565) attempted to classify all known animals, this is his resulting work. 
 
-We rarely open our copy of Gessner's 1551 Conradi Gesneri medici Tigurini Historiæ animalium Lib. I. de quadrupedibus uiuiparis as it is the earliest original binding in our collection. The library would like to be able to display the closed book to the public someday and would like connect visitors with a version of the book which as been scanned and is available in the Biodiversity Heritage Library.
+Approximately 200 years before Linnaeus, Konrad Gessner (1516-1565) attempted to classify all known animals and this is book is his resulting work. 
+
+We rarely open our copy of Gessner's 1551 _Conradi Gesneri medici Tigurini Historiæ animalium Lib. I. de quadrupedibus uiuiparis_ as it is the earliest original binding in our collection. The library would like to be able to display the closed book to the public someday and would like connect visitors with a version of the book which has been scanned and is available in the Biodiversity Heritage Library.
 
 ![](https://github.com/amnh/HackTheStacks/blob/master/challenges/Cabinet_Of_Curiosities/images/b11863985_3_Gessners_Historiae_animalium_AMNH_Library.jpg)
 
@@ -56,11 +57,11 @@ http://images.library.amnh.org/digital/item/410760 (dino eggs pic)
 
 http://data.library.amnh.org:8082/orbeon/xeac/id/amnhc_2000167-1 (EAC record for Central Asiatic Expo)
 
-The new conquest of central Asia : a narrative of the explorations of the Central Asiatic expeditions in Mongolia and China, 1921-1930 
+_The new conquest of Central Asia: a narrative of the explorations of the Central Asiatic expeditions in Mongolia and China, 1921-1930_
 http://biodiversitylibrary.org/page/12474243 (scanned book)
 http://www.biodiversitylibrary.org/bibliography/12200#/summary (catalog record for book)
 
-American flag used during the 1925 Central Asiatic Expedition.(Hall outside from Cafe on 4)
+American flag used during the 1925 Central Asiatic Expedition. (Hall outside from Cafe on 4)
 http://tumblr.amnh.org/post/145920391829/happy-flag-day-this-flag-which-hangs-on-the
 
 Dinosaur Eggs. (http://www.amnh.org/exhibitions/permanent-exhibitions/fossil-halls/hall-of-ornithischian-dinosaurs)
