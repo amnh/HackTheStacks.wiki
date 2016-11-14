@@ -2,7 +2,7 @@
 
 ##Background
 
-The digital-images repository of the Darwin Manuscripts Project at AMNH currently holds 25,540 high-resolution digitized images of Charles Darwin's hand-written scientific papers. These include the loose notes that constitute the raw material out of which Darwin wrote _On the Origin of Species_ as well as his 15 other books devoted to solving the riddle of evolution. Many of these digitized images are fragments of no more than one or two pages.
+The digital-images repository of the [Darwin Manuscripts Project](http://www.amnh.org/our-research/darwin-manuscripts-project) at AMNH currently holds 25,540 high-resolution digitized images of Charles Darwin's hand-written scientific papers. These include the loose notes that constitute the raw material out of which Darwin wrote _On the Origin of Species_ as well as his 15 other books devoted to solving the riddle of evolution. Many of these digitized images are fragments of no more than one or two pages.
 
 Darwin was in the habit of frequently reorganizing his notes according to the topics that particularly interested him at a given time. This meant, for example, that a page of observations made in 1840 on bees visiting flowers might, in 1850, have been torn apart or cut up into two pieces and each piece put into a separate topical portfolio. One portfolio could be devoted to the behavior of bees and the other to the anatomy of flowers. In an age of only literal cutting and pasting, this was an important way for Darwin to shuffle and organize his thoughts and his observations.
 
