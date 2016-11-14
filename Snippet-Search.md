@@ -3,10 +3,11 @@
 ##Background
 
 Currently there is no easy way to do a full text search across one or more collections of digitized documents in our Digital Library (http://digitallibrary.amnh.org/handle/2246/6049) which uses DSpace as its platform.  The full text search in DSpace provides some context but is incomplete and inconsistent. However,  we currently have a website that solves this problem perfectly for one collection (Annual Reports). See - [http://lbry-web-003.amnh.org/museum/annual_reports](http://lbry-web-003.amnh.org/museum/annual_reports)
-Unfortunately, the server that this site is running on will be taken down by end of year. We are not able to migrate it without additional expertise.  Additionally, we’d like to have this granular search capability across multiple collections --not just Annual Reports.
 
 **Current annual reports search results interface**
 ![Current annual reports search results interface](https://github.com/amnh/HackTheStacks/blob/master/challenges/Snippet_Search/images/snippet.png)
+
+Unfortunately, the server that this site is running on will be taken down by end of year. We are not able to migrate it without additional expertise.  Additionally, we’d like to have this granular search capability across multiple collections --not just Annual Reports.
 
 We need a new interface that would allow us to search across library resources (including Annual Reports) in our DSpace Digital Library based on keywords and provide browsable “snippets” of information.  The user can then choose to look at the full document(s) based on these “snippet views”. This is a more granular search than the “Dynamic Reference Search” challenge.
 
