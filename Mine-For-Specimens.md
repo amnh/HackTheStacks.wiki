@@ -2,15 +2,11 @@
 
 ##Background
 
-#### Problem: 
-
 Currently there is no easy way to link AMNH science publications in our DSpace Digital Library (http://digitallibrary.amnh.org/handle/2246/5) to specimens (Latin name and catalog number) in our research collections. We would like a solution to dynamically create bibliography that would match references to publications to specimens (Latin name and catalog number) in our collection database (platform = KE EMu (http://www.kesoftware.com/).
-
-There are also images of our specimens in our Scientific Publications.  Could images that match specimen numbers be extracted as saved as jpegs?
 
 ![](https://github.com/amnh/HackTheStacks/blob/master/images/Ornith_00073_1a.jpg)
 
-Finally, we have images of specimen catalog cards that have meaningless filenames... the filenames are **not** by specimen name or catalog number so there is no way to find a card that pertains to a specific specimen. Our goal for this part of the project would be to extract the scientific name and catalog number from the card and dump it into a spreadsheet with the filename, essentially creating an index for all the filenames. This would make it easier for Collections Managers to find specific cards and attach the jpeg of the card to the corresponding specimen record in the collection database.
+There are also images of our specimens in our Scientific Publications.  Could images that match specimen numbers be extracted and saved as jpegs? Finally, we have images of specimen catalog cards that have meaningless filenames... the filenames are **not** by specimen name or catalog number so there is no way to find a card that pertains to a specific specimen. Our goal for this part of the project would be to extract the scientific name and catalog number from the card and dump it into a spreadsheet with the filename, essentially creating an index for all the filenames. This would make it easier for Collections Managers to find specific cards and attach the jpeg of the card to the corresponding specimen record in the collection database.
 
 ---
 
