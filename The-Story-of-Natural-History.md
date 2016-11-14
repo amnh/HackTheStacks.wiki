@@ -4,6 +4,9 @@
 
 People often wonder at all the things they can learn about at natural history museums, but don't necessarily have an understanding of what the study of natural history is all about. What can you make that will communicate to others what natural history is, and include all of the scientific, research, and educational disciplines that relate to it? Tell the world about natural history through the creation of compelling narratives and visualizations of stories, imagery, and data from AMNH.
 
+![](https://github.com/amnh/HackTheStacks/blob/master/images/flickr.png)
+_**Images from the BHL Flickr collection**_
+
 _**This is an open-ended design challenge. The only requirement is that your project must come in the form of an app, a visualization, a video, an infographic, or some other interactive media, and is not to exceed 3 minutes.**_
 
 Here is an example of a similar storytelling challenge posed by NASA - "Why We Explore": 
