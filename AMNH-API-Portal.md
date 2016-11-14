@@ -2,10 +2,12 @@
 
 ##Background
 
-Since its inception, the AMNH Research library has been collecting and generating significant amounts of data pertaining to the Museum's historic halls, exhibitions, expeditions, scientific departments, publications, rare materials and ephemera. In recent years, the Research Library has focused on digitizing its collections and making much of the digital content available online using open source applications and open data standards. Making the Research Library’s digital content available as machine-readable data and accessible via an API not only enables data sharing within AMNH, but allows for other institutions to leverage our digital assets to enrich their own collections and make valuable connections to related content. The challenge here is _**to make an easy to use and accessible API portal and/or series of APIs that enables better and faster access to specific types of resources across all library systems**_.
+Since its inception, the AMNH Research library has been collecting and generating significant amounts of data pertaining to the Museum's historic halls, exhibitions, expeditions, scientific departments, publications, rare materials and ephemera. In recent years, the Research Library has focused on digitizing its collections and making much of the digital content available online using open source applications and open data standards.
 
 ![](https://github.com/amnh/HackTheStacks/blob/master/images/nasa.png)
 _**NASA's own API site at api.nasa.gov as an example**_
+
+Making the Research Library’s digital content available as machine-readable data and accessible via an API not only enables data sharing within AMNH, but allows for other institutions to leverage our digital assets to enrich their own collections and make valuable connections to related content. The challenge here is _**to make an easy to use and accessible API portal and/or series of APIs that enables better and faster access to specific types of resources across all library systems**_.
 
 For an API example: it may make sense to have a "Person" API that unifies and pulls all person related data from every information system. What are the practical considerations for creating such an API call? It may make sense to create an API response which both collects common data into one dictionary, and also maintains dictionary records for all the data from each individual information system. What will fit the use cases of the other challenges? You may need to prioritize the creation of some APIs over others depending on the needs of other participants and their challenges.
 
