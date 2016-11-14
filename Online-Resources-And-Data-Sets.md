@@ -18,7 +18,7 @@ Sierra is the online catalog for all analog library media. It contains *descript
 
 --- 
 
-###[Digital Special Collections (Omeka)](http://images.library.amnh.org/digital/)
+###[Digital Special Collections (Omeka)](http://lbry-web-007.amnh.org/digital/)
 
 Omeka contains *digitized images* and *catalog numbers* from the library's vast photo negative and slide collection, primarily used in web publishing. It also includes *Rare Books and some archives materials*. Pull for image-based results and metadata (location, content, and identities may be included).
 
