@@ -54,7 +54,7 @@ http://images.library.amnh.org/digital/item/6503 (field book image)
 
 http://images.library.amnh.org/digital/item/410760 (dino eggs pic)
 
-http://data.library.amnh.org:8082/orbeon/xeac/id/amnhc_2000167-1 (EAC record for Central Asiatic Expo)
+http://data.library.amnh.org:8082/orbeon/xeac/id/amnhc_2000167 (EAC record for Central Asiatic Expo)
 
 _The new conquest of Central Asia: a narrative of the explorations of the Central Asiatic expeditions in Mongolia and China, 1921-1930_
 http://biodiversitylibrary.org/page/12474243 (scanned book)
