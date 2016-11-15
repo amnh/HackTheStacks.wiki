@@ -31,10 +31,11 @@ This tool would allow for tracking actions on objects our traditional databases/
 
 Consider creating solutions in the languages / platforms that ArchivesSpace is built in to be able to cleanly contribute back to their open source project.
 
-* _**Create a check-in interface.**_ Using the provided use case diagram, and examining the fields available in ArchivesSpace, help us create an easy to use "check-in" app that the creators of field notes can use to register their materials with us.
+* _**Integrate the AMNH xEAC into ArchivesSpace.**_ Look at the Agents and Locations REST objects in ArchivesSpace and determine how the AMNH xEAC can be incorporated into it.
 
-* _**Integrate the AMNH xEAC into ArchivesSpace.**_ Look at the Entities and Locations modules in ArchivesSpace 
+* _**Create a check-in interface for current and new field books.**_ Using the provided use case diagram, and examining the fields available in ArchivesSpace, help us create an easy to use "check-in" app that the creators of field notes can use to register their materials with us.
 
+* _**Create a data entry interface for legacy field books.**_ Using the provided use case diagram, and examining the fields available in ArchivesSpace, help us create an easy to use "check-in" app that the creators of field notes can use to register their materials with us.
 
 ---
 
