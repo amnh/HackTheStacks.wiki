@@ -38,8 +38,8 @@ We rarely open our copy of Gessner's 1551 _Conradi Gesneri medici Tigurini Histo
 * [BHL]() Entry: http://www.biodiversitylibrary.org/bibliography/68598#/summary
 * Internet Archive entry: https://archive.org/details/ConradiGesnerimIGess
 * Omeka:
-http://images.library.amnh.org/digital/item/b11863985_3
-http://images.library.amnh.org/digital/item/b11863985_4
+http://lbry-web-007.amnh.org/digital/item/b11863985_3
+http://lbry-web-007.amnh.org/digital/item/b11863985_4
 
 ###Library in your Pocket - Central Asiatic Expedition Sweater
 
@@ -48,11 +48,11 @@ Dive deeper into something in our exhibit cases or throughout the museum by usin
 ![](https://github.com/amnh/HackTheStacks/blob/master/challenges/Cabinet_Of_Curiosities/images/CAE_Sweater.jpg)
 _**Sweater worn during the Third Asiatic Expedition, pictured in staff photo top of page.**_
 
-http://images.library.amnh.org/digital/item/410730 (3rd expedition staff)
+http://lbry-web-007.amnh.org/digital/item/410730 (3rd expedition staff)
 
-http://images.library.amnh.org/digital/item/6503 (field book image)
+http://lbry-web-007.amnh.org/digital/item/6503 (field book image)
 
-http://images.library.amnh.org/digital/item/410760 (dino eggs pic)
+http://lbry-web-007.amnh.org/digital/item/410760 (dino eggs pic)
 
 http://data.library.amnh.org:8082/orbeon/xeac/id/amnhc_2000167 (EAC record for Central Asiatic Expo)
 
@@ -69,7 +69,7 @@ Dinosaur Eggs. (http://www.amnh.org/exhibitions/permanent-exhibitions/fossil-hal
 
 * BHL: http://www.biodiversitylibrary.org/, https://biodivlib.wikispaces.com/Developer+Tools+and+API
 * Library Catalog: http://www.amnh.org/our-research/research-library/library-catalog
-* Omeka: http://images.library.amnh.org/digital/
+* Omeka: http://lbry-web-007.amnh.org/digital/
 * Natural History Magazine: Internet Archive: https://archive.org/details/naturalhistorymagazine, Dspace: http://digitallibrary.amnh.org/handle/2246/6144
 * MicroRangers Game: http://www.amnh.org/learn-teach/families/microrangers/
 * AMNH Explorer App: http://www.amnh.org/apps/explorer
