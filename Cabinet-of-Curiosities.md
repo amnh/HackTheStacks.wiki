@@ -39,6 +39,7 @@ We rarely open our copy of Gessner's 1551 _Conradi Gesneri medici Tigurini Histo
 * Internet Archive entry: https://archive.org/details/ConradiGesnerimIGess
 * Omeka:
 http://lbry-web-007.amnh.org/digital/item/b11863985_3
+
 http://lbry-web-007.amnh.org/digital/item/b11863985_4
 
 ###Library in your Pocket - Central Asiatic Expedition Sweater
