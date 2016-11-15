@@ -53,6 +53,7 @@ Descriptions of archives on collection and container levels which are specific t
 An outreach tool used to highlight archival material housed in our collections and describe our grant project goals. Posts feature unique artifacts and general backgrounds written by student interns. We published *lists of entities in spreadsheets and other useful resources* as a way of documenting our process of building out our descriptive metadata. This site can be mined for *images relating to search queries*. Not all images are captioned, but the content is described in the blog posts.
 
 * [**WP REST API - plugin**](https://wordpress.org/plugins/json-rest-api/)
+* [Museum Personal Names](http://images.library.amnh.org/hiddencollections/wp-content/uploads/2011/12/MASTER_amnhPersons_20140618.pdf) (example)
 
 ---
 
@@ -88,7 +89,6 @@ AMNH is a participating member of the BHL consortium of natural history and bota
 
 ---
 
-
 #Computer Vision / Text Reading Implementations
 
 * https://bitbucket.org/petermr/imageanalysis: Basic routines for processing scientific and similar diagrams. Primarily works on clear primitives shapes (lines, symbols, curves, polygons, clear text).
@@ -104,3 +104,12 @@ AMNH is a participating member of the BHL consortium of natural history and bota
 * [Facebook DeepMask and SharpMask](https://github.com/facebookresearch/deepmask)
 
 * [ClarifAI](https://www.clarifai.com/)
+---
+
+#Miscellaneous Resources and Other External Systems
+
+* [Library of Congress](http://id.loc.gov/): persons, corporations, subject headings, format, titles, geographic locations, roles
+
+* [Getty, Thesaurus of Geographic Names](http://www.getty.edu/research/tools/vocabularies/tgn/): geographic locations
+
+* [AMNH local lists: persons, corporations, location of material, and anything else that does not have an authority](https://docs.google.com/spreadsheets/d/1uk8RjsOo1F9ErQEn_F-4ymHhCVFPgRWEg_65jHbMry8/edit?usp=sharing)
