@@ -8,7 +8,7 @@ Wouldn't it be cool if we could virtually "recreate" the museum at various point
 
 What if visitors to the Library web site could virtually explore images of Museum galleries at different times over the Museum’s history? While our ‘permanent’ exhibits have changed over time, one thing has remained relatively constant: the buildings and galleries on each level. Thousands of Museum images in the Library’s Digital Special Collections site include a tag “Permanent Hall” and the authoritative name of that exhibit. A spreadsheet named “xxx” includes all the authoritative Permanent Hall names for all the Museum’s exhibits and the building number/section and floor level. A site plan for the Museum complex “AMNH_siteplan_with_sections_hack_bw.tif” includes all the building/section numbers. 
 
-A collection of historic floor plans (in folder “FloorPlans”) will offer additional inspiration along with the more recent interactive floor plans in the folder “xxx”.
+A collection of historic floor plans (in folder “FloorPlans”) will offer additional inspiration along with the more recent interactive floor plans in the Resources list below.
 
 ![](https://github.com/amnh/HackTheStacks/blob/master/challenges/Museum_Time_Machine/images/AMNH_siteplan_with_sections_hack_bw.png)
 
