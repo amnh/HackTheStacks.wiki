@@ -11,6 +11,7 @@ What if visitors to the Library web site could virtually explore images of Museu
 A collection of historic floor plans (in folder “FloorPlans”) will offer additional inspiration along with the more recent interactive floor plans in the Resources list below.
 
 ![](https://github.com/amnh/HackTheStacks/blob/master/challenges/Museum_Time_Machine/images/AMNH_siteplan_with_sections_hack_bw.png)
+_** *This plan shows the building or section numbers.**_
 
 Together these resources will provide for the creation of inventive explorations of the Museum’s images by Library researchers and the general public. More images could be added over time to develop a thorough temporal view of the entire Museum. As other resources are digitized and made available, such as the art used to create exhibits or archival documentation of the exhibits’ creation, these too could be added to this interactive exploratory framework allowing for a time machine-like view of the institution’s history. 
 
