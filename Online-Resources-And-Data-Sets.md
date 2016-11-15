@@ -104,6 +104,7 @@ AMNH is a participating member of the BHL consortium of natural history and bota
 * [Facebook DeepMask and SharpMask](https://github.com/facebookresearch/deepmask)
 
 * [ClarifAI](https://www.clarifai.com/)
+
 ---
 
 #Miscellaneous Resources and Other External Systems
