@@ -6,12 +6,12 @@ Wouldn't it be cool if we could virtually "recreate" the museum at various point
 
 ![AMNH 1880](https://github.com/amnh/HackTheStacks/blob/master/challenges/Museum_Time_Machine/images/324747_FloorPlan_1880.jpg)
 
-What if visitors to the Library web site could virtually explore images of Museum galleries at different times over the Museum’s history? While our ‘permanent’ exhibits have changed over time, one thing has remained relatively constant: the buildings and galleries on each level. Thousands of Museum images in the Library’s Digital Special Collections site include a tag “Permanent Hall” and the authoritative name of that exhibit. A spreadsheet named “xxx” includes all the authoritative Permanent Hall names for all the Museum’s exhibits and the building number/section and floor level. A site plan for the Museum complex “AMNH_siteplan_with_sections_hack_bw.tif” includes all the building/section numbers. 
+What if visitors to the Library web site could virtually explore images of Museum galleries at different times over the Museum’s history? While our ‘permanent’ exhibits have changed over time, one thing has remained relatively constant: the buildings and galleries on each level. Thousands of Museum images in the Library’s Digital Special Collections site include a tag “Permanent Hall” and the authoritative name of that exhibit. A spreadsheet named “AMNH Permanent Halls Master List with Variant Names” includes all the authoritative Permanent Hall names for all the Museum’s exhibits and the building number/section and floor level. A site plan for the Museum complex “AMNH_siteplan_with_sections_hack_bw.tif” includes all the building/section numbers. 
 
 A collection of historic floor plans (in folder “FloorPlans”) will offer additional inspiration along with the more recent interactive floor plans in the Resources list below.
 
 ![](https://github.com/amnh/HackTheStacks/blob/master/challenges/Museum_Time_Machine/images/AMNH_siteplan_with_sections_hack_bw.png)
-_** *This plan shows the building or section numbers.**_
+_**&#42;This plan shows the building or section numbers.**_
 
 Together these resources will provide for the creation of inventive explorations of the Museum’s images by Library researchers and the general public. More images could be added over time to develop a thorough temporal view of the entire Museum. As other resources are digitized and made available, such as the art used to create exhibits or archival documentation of the exhibits’ creation, these too could be added to this interactive exploratory framework allowing for a time machine-like view of the institution’s history. 
 
