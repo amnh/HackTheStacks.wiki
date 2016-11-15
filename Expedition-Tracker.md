@@ -35,8 +35,6 @@ Consider creating solutions in the languages / platforms that ArchivesSpace is b
 
 * _**Create a check-in interface for current and new field books.**_ Using the provided use case diagram, and examining the fields available in ArchivesSpace, help us create an easy to use "check-in" app that the creators of field notes can use to register their materials with us.
 
-* _**Create a data entry interface for legacy field books.**_ Using the provided use case diagram, and examining the fields available in ArchivesSpace, help us create an easy to use "check-in" app that the creators of field notes can use to register their materials with us.
-
 ---
 
 ## Resources
@@ -46,5 +44,4 @@ Consider creating solutions in the languages / platforms that ArchivesSpace is b
 * [Library catalog (Sierra)](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#library-catalog-sierra)
 * [Getty, Thesaurus of Geographic Names](http://www.getty.edu/research/tools/vocabularies/tgn/): geographic locations
 * [AMNH local lists: persons, corporations, location of material, and anything else that does not have an authority](https://docs.google.com/spreadsheets/d/1uk8RjsOo1F9ErQEn_F-4ymHhCVFPgRWEg_65jHbMry8/edit?usp=sharing)
-* Department inventories
 * [2015 Annual Report on CartoDB](https://sineadamnh.carto.com/tables/table_2015_expeditions/public)
