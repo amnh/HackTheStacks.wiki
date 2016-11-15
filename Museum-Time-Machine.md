@@ -10,6 +10,8 @@ What if visitors to the Library web site could virtually explore images of Museu
 
 A collection of historic floor plans (in folder “FloorPlans”) will offer additional inspiration along with the more recent interactive floor plans in the folder “xxx”.
 
+HackTheStacks/challenges/Museum_Time_Machine/images/AMNH_siteplan_with_sections_hack_bw.tif
+
 Together these resources will provide for the creation of inventive explorations of the Museum’s images by Library researchers and the general public. More images could be added over time to develop a thorough temporal view of the entire Museum. As other resources are digitized and made available, such as the art used to create exhibits or archival documentation of the exhibits’ creation, these too could be added to this interactive exploratory framework allowing for a time machine-like view of the institution’s history. 
 
 An overarching goal is to use images that document how the museum's halls change over time. This includes halls whose content (i.e. exhibit) has changed, or where there is some indication that the image was taken at another time (as indicated by visitor garb or by different arrangement of exhibits). We also want to include all images of halls that no longer exist (for example, Eskimo Hall, Earth History Hall, Oil Geology Hall, etc.) and permanent halls with titles similar to current ones that have since changed location. If permanent halls look identical to today's hall, they should not be included.
