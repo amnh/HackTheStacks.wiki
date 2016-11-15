@@ -44,5 +44,7 @@ Consider creating solutions in the languages / platforms that ArchivesSpace is b
 * [ArchivesSpace](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#special-collections-archives-archivesspace)
 * [AMNH xEAC](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#amnh-library-authorities-xeac)
 * [Library catalog (Sierra)](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#library-catalog-sierra)
+* [Getty, Thesaurus of Geographic Names](http://www.getty.edu/research/tools/vocabularies/tgn/): geographic locations
+* [AMNH local lists: persons, corporations, location of material, and anything else that does not have an authority](https://docs.google.com/spreadsheets/d/1uk8RjsOo1F9ErQEn_F-4ymHhCVFPgRWEg_65jHbMry8/edit?usp=sharing)
 * Department inventories
 * [2015 Annual Report on CartoDB](https://sineadamnh.carto.com/tables/table_2015_expeditions/public)
