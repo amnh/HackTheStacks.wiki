@@ -74,7 +74,7 @@ I would like to report on items with Expedition Tracker tag in any ArchivesSpace
 
 ####**Current Location/Status of Item**
 * Provenance
-* state if part of a larger collection
+* State if part of a larger collection
 * **Born-digital/Digitized? If so, where?**
 
 ###**Save**
