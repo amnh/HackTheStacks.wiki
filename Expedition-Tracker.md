@@ -25,28 +25,52 @@ The goal is to create a tool that would allow museum and scientific staff to eas
 
 This tool would allow for tracking actions on objects our traditional databases/tools were not meant to do. Ideally, it will be user-friendly and comfortable for non-archivists/librarians to use, yet integrate into more complex systems for data management by collection managers and library staff.
 
-Fields Needed:
+As a Creator
+I would like to have a place to record basic information about expeditions I have participated in that have generated field documentation and note where it exists today.
+
+As an Archivist
+I would like a place to record expedition and related documentation information that will feed into the two systems that we are using to record this data, Archivesspace for the material descriptions and xEAC for the intellectual description of Creator and Expedition. 
+
+As an Archivist 
+I would like a place to be able to track what work has been done on the materials and if digitized where they can be found. 
+
+As a User 
+I would like to report on items with Expedition Media tag in any ASpace repository and be able to download the results.
+
+## Fields Needed:
 *Please use DACS data standard  
 
  **Expedition/What**
 * should do an autocomplete from xEAC if already existing
 * if possible should offer "did you mean this ___" suggestions based on xEAC data
- **Dates/When**
+
+**Dates/When**
 * [1923 or 1923-1933]
- **Creator/Who**
+
+**Creator/Who**
 * should do an autocomplete from xEAC if already existing
 * if possible should offer "did you mean this ___" suggestions based on xEAC data
- **Local/Where**
+
+**Local/Where**
 * use Getty, Thesaurus of Geographic Names 
- **Notes/Why**
-* free text would like to suggest recording funder, expedition goals
- **Name of Item**
+
+**Notes/Why**
+* free text would like to suggest recording funder, expedition goals, additional participants
+
+**Name of Item**
 * title of object or collection
- **Description of Media**
+
+**Description of Media**
 * may need to provide a pick list
- **Current Location of Item**
+
+**Current Location of Item**
 * Provenance
- **Digitized? If so where?**
+
+**Digitized? If so where?**
+
+**Save**
+Save should write to ASpace "Expediton Media Repository" and generate a xml file for EACx if there are new records being created.
+
 ---
 
 ## Solutions
