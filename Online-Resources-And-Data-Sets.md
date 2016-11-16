@@ -15,7 +15,7 @@ Sierra is the online catalog for all analog library media. It contains *descript
   * [**Sierra REST API documentation: Models, schema, and parameters**](https://sandbox.iii.com/docs/Content/zReference/operations.htm)
   * [**Sierra REST API documentation: REST resource objects**](https://sandbox.iii.com/docs/Content/zReference/resources.htm)
   * [Sierra developer portal](https://developer.iii.com)
-
+  * [AMNH Sierra API] (https://libcat1.amnh.org/iii/sierra-api/swagger/index.html)
 --- 
 
 ###[Digital Special Collections (Omeka)](http://lbry-web-007.amnh.org/digital/)
