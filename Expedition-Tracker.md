@@ -25,7 +25,28 @@ The goal is to create a tool that would allow museum and scientific staff to eas
 
 This tool would allow for tracking actions on objects our traditional databases/tools were not meant to do. Ideally, it will be user-friendly and comfortable for non-archivists/librarians to use, yet integrate into more complex systems for data management by collection managers and library staff.
 
+Fields Needed:
+Please use DACS data standard  
 
+Expedition/What
+should do an autocomplete from xEAC if already existing
+if possible should offer "did you mean this ___" suggestions based on xEAC data
+Dates/When
+[1923 or 1923-1933]
+Creator/Who
+should do an autocomplete from xEAC if already existing
+if possible should offer "did you mean this ___" suggestions based on xEAC data
+Local/Where
+use Getty, Thesaurus of Geographic Names 
+Notes/Why
+free text would like to suggest recording funder, expedition goals
+Name of Item
+title of object or collection
+Description of Media
+may need to provide a pick list
+Current Location of Item
+Provenance
+Digitized? If so where?
 ---
 
 ## Solutions
@@ -45,4 +66,5 @@ Consider creating solutions in the languages / platforms that ArchivesSpace is b
 * [Library catalog (Sierra)](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#library-catalog-sierra)
 * [Getty, Thesaurus of Geographic Names](http://www.getty.edu/research/tools/vocabularies/tgn/): geographic locations
 * [AMNH local lists: persons, corporations, location of material, and anything else that does not have an authority](https://docs.google.com/spreadsheets/d/1uk8RjsOo1F9ErQEn_F-4ymHhCVFPgRWEg_65jHbMry8/edit?usp=sharing)
+* [DACS Data Standard] (http://www2.archivists.org/groups/technical-subcommittee-on-describing-archives-a-content-standard-dacs/dacs)
 * [2015 Annual Report on CartoDB](https://sineadamnh.carto.com/tables/table_2015_expeditions/public)
