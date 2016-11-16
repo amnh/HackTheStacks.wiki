@@ -1,4 +1,4 @@
-> #### Build an ArchivesSpace Integrated Tool to Track/Manage Expedition Media
+> #### Build an ArchivesSpace Integrated Tool to Track/Manage Expedition Fieldnotes
 
 ## Background
 
