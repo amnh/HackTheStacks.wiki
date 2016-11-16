@@ -1,4 +1,4 @@
-> #### Build an ArchivesSpace Integrated Tool to Track/Manage Expedition Data and Related Field Books and Ancillary Materials
+> #### Build an ArchivesSpace Integrated Tool to Track/Manage Expedition Media
 
 ## Background
 
@@ -7,13 +7,14 @@ Field expeditions are a major part of the Museum’s scientific mission, with re
 ![All the AMNH expeditions that took place in 2015](https://github.com/amnh/HackTheStacks/blob/master/images/expeditions.png)
 _**All the AMNH expeditions that took place in 2015**_
 
-The qualitative, observational data recorded by scientists during field expeditions are compiled into fieldnotes, or field books. Fieldnotes primary source specimens, or collections of specimens, that straddle research disciplines. They span the history of the museum in every science department and are still being created today. Fieldnotes are compiled in a wide variety of formats, sometimes as books or papers, but increasingly as born digital objects. They may exist individually or as collections. It is also possible to encounter a set of fieldnotes that has been disassociated materially and rehoused within several different archival collections.
+The qualitative, observational data recorded by scientists during field expeditions are compiled into fieldnotes, or field books. Fieldnotes observe primary source specimens, or collections of specimens, that straddle research disciplines. They span the history of the museum in every science department and are still being created today. Fieldnotes are compiled in a wide variety of formats, sometimes as books or papers, but increasingly as "born-digital" objects. They may exist individually or as collections. It is also possible to encounter a set of fieldnotes that has been disassociated materially and rehoused within several different archival collections.
 
 These records have intrinsic archival value, but they are often deposited by the creator after an expedition without capturing any information about them or registering their existence. Since fieldnote data is always needed and never obsolete, the scientists who create it often keep it close at hand, initially. Over time, and as departments evolve, fieldnotes may find their way into department field book repositories, or they may be transferred to the library as individual objects or as part of an archival collection. Fieldnotes that remain in the science departments are outside the Library's purview. We may not know of their existence unless they have been transferred physically to the Library. Additionally, since the Library has not traditionally tracked fieldnotes, these resources may be integrated into current archival collections, but not defined as such.  
 
 **We need a way to track fieldnotes in the museum as they are created/identified, including if they have been cataloged, scanned, or made available online. This tool would track/manage the life-cycle of fieldnote data, which would allow staff the means to provide access and control over museum resources.**
 
-The goal is to create a tool that would allow museum and scientific staff to easily track these fieldnote items, no matter the format/volume or where they're held or how they're shared over time, including their extent, their location, their ownership, or if they have been physically transferred to or accessioned by the Library. We want to answer questions, such as: 
+The goal is to create a tool that would allow museum and scientific staff to easily track fieldnote items (expedition media), no matter the format/volume or where they're held or how they're shared over time, including their extent, their location, their ownership, or if they have been physically transferred to or accessioned by the Library. We want to answer questions, such as:
+
 * What is this? 
 * What expedition did this come from? 
 * When and where was this created? 
@@ -25,51 +26,59 @@ The goal is to create a tool that would allow museum and scientific staff to eas
 
 This tool would allow for tracking actions on objects our traditional databases/tools were not meant to do. Ideally, it will be user-friendly and comfortable for non-archivists/librarians to use, yet integrate into more complex systems for data management by collection managers and library staff.
 
-As a Creator
+This tool would allow for tracking actions on objects our traditional databases/tools were not meant to do. Ideally, it will be user-friendly and comfortable for non-archivists/librarians to use, yet integrate into more complex systems for data management by collection managers and library staff. One such system, which is open source and becoming a standard for archival collections, is the product called [ArchivesSpace](). We would like to explore the option of using ArchivesSpace for tracking expedition media, but it is still under development and would require customization to get us exactly what's required. In the meantime, we'd like to create a prototype that give us the first iteration of this fieldnote tracker and try to connect it with our systems.
+
+---
+
+## Stories:
+
+###As a Creator
 I would like to have a place to record basic information about expeditions I have participated in that have generated field documentation and note where it exists today.
 
-As an Archivist
-I would like a place to record expedition and related documentation information that will feed into the two systems that we are using to record this data, Archivesspace for the material descriptions and xEAC for the intellectual description of Creator and Expedition. 
+###As an Archivist
+I would like a place to record expedition and related documentation information that will feed into the two systems that we are using to record this data, ArchivesSpace for the material descriptions and xEAC for the intellectual description of Creator and Expedition. 
 
-As an Archivist 
+###As an Archivist 
 I would like a place to be able to track what work has been done on the materials and if digitized where they can be found. 
 
-As a User 
+###As a User 
 I would like to report on items with Expedition Media tag in any ASpace repository and be able to download the results.
 
+--- 
+
 ## Fields Needed:
-*Please use DACS data standard  
+* Please use DACS data standard (in Resources below)
 
- **Expedition/What**
-* should do an autocomplete from xEAC if already existing
-* if possible should offer "did you mean this ___" suggestions based on xEAC data
+###**Expedition/What**
+* Should do an autocomplete from xEAC if already existing
+* If possible should offer "did you mean this ___" suggestions based on xEAC data
 
-**Dates/When**
+###**Dates/When**
 * [1923 or 1923-1933]
 
-**Creator/Who**
-* should do an autocomplete from xEAC if already existing
-* if possible should offer "did you mean this ___" suggestions based on xEAC data
+###**Creator/Who**
+* Should do an autocomplete from xEAC if already existing
+* If possible should offer "did you mean this ___" suggestions based on xEAC data
 
-**Local/Where**
-* use Getty, Thesaurus of Geographic Names 
+###**Local/Where**
+* Use Getty, Thesaurus of Geographic Names 
 
-**Notes/Why**
-* free text would like to suggest recording funder, expedition goals, additional participants
+###**Notes/Why**
+* Free text would like to suggest recording funder, expedition goals, additional participants
 
-**Name of Item**
-* title of object or collection
+###**Name of Item**
+* Title of object or collection
 
-**Description of Media**
-* may need to provide a pick list
+###**Description of Media**
+* May need to provide a pick list
 
-**Current Location of Item**
+###**Current Location of Item**
 * Provenance
 
 **Digitized? If so where?**
 
-**Save**
-Save should write to ASpace "Expediton Media Repository" and generate a xml file for EACx if there are new records being created.
+###**Save**
+Save should write to ArchivesSpace "Expedition Media Repository" and generate a XML file for xEAC if there are new records being created for expeditions or creators of field notes.
 
 ---
 
@@ -79,7 +88,7 @@ Consider creating solutions in the languages / platforms that ArchivesSpace is b
 
 * _**Integrate the AMNH xEAC into ArchivesSpace.**_ Look at the Agents and Locations REST objects in ArchivesSpace and determine how the AMNH xEAC can be incorporated into it.
 
-* _**Create a check-in interface for current and new field books.**_ Using the provided use case diagram, and examining the fields available in ArchivesSpace, help us create an easy to use "check-in" app that the creators of field notes can use to register their materials with us.
+* _**Create the check-in interface for current and new field books.**_ Using the provided use case described above, and examining the fields available in DACS and ArchivesSpace, help us create an easy to use "check-in" app that the creators of field notes can use to register their materials with us.
 
 ---
 
