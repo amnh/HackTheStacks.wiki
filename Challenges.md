@@ -12,7 +12,7 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 * [**Cabinet of Curiosities**](https://github.com/amnh/HackTheStacks/wiki/Cabinet-of-Curiosities): Use the Museum's Library and Special Collections to Create Engaging Experiences (**x-y solutions**) {_Rebecca Morgan_} **_{Expanding Public Access}_**
 
-* [**Expedition Tracker**](https://github.com/amnh/HackTheStacks/wiki/Expedition-Tracker): Build an ArchivesSpace Integrated Tool to Track/Manage Expedition Data and Related Field Books and Ancillary Materials (**x-y solutions**) {_Greg Raml_} **_{Improving AMNH Research}_**
+* [**Expedition Tracker**](https://github.com/amnh/HackTheStacks/wiki/Expedition-Tracker): Build an ArchivesSpace Integrated Tool to Track/Manage Expedition Media (**x-y solutions**) {_Greg Raml_} **_{Improving AMNH Research}_**
 
 * [**Find the Hidden Object**](https://github.com/amnh/HackTheStacks/wiki/Find-the-Hidden-Object): Use Computer Vision, Shape and Object Recognition to Tag Images with Richer Metadata (**x-y solutions**) {_Stacy Schiff_} **_{Improving AMNH Research}_**
 
