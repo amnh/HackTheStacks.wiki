@@ -42,7 +42,7 @@ I would like a place to record expedition and related documentation information 
 I would like a place to be able to track what work has been done on the materials and if digitized where they can be found. 
 
 ####As a User 
-I would like to report on items with Expedition Media tag in any ASpace repository and be able to download the results.
+I would like to report on items with Expedition Media tag in any ArchivesSpace repository and be able to download the results.
 
 --- 
 
@@ -77,7 +77,7 @@ I would like to report on items with Expedition Media tag in any ASpace reposito
 * **Digitized? If so where?**
 
 ###**Save**
-Save should write to ArchivesSpace "Expedition Media Repository" and generate a XML file for xEAC if there are new records being created for expeditions or creators of field notes.
+Save should write to ArchivesSpace "Expedition Tracker" repository and generate a XML file for xEAC if there are new records being created for expeditions or creators of field notes.
 
 ---
 
@@ -87,7 +87,7 @@ Consider creating solutions in the languages / platforms that ArchivesSpace is b
 
 * _**Integrate the AMNH xEAC into ArchivesSpace.**_ Look at the Agents and Locations REST objects in ArchivesSpace and determine how the AMNH xEAC can be incorporated into it.
 
-* _**Create the check-in interface for current and new field books.**_ Using the provided use case described above, and examining the fields available in DACS and ArchivesSpace, help us create an easy to use "check-in" app that the creators of field notes can use to register their materials with us.
+* _**Create the check-in interface for current and new field books.**_ Using the stories described above, and the fields available in DACS and ArchivesSpace, help us create an easy to use "check-in" app where the creators of fieldnotes can register their materials with us.
 
 ---
 
