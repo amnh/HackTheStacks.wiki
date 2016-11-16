@@ -1,4 +1,4 @@
-> #### Build an ArchivesSpace Integrated Tool to Track/Manage Expedition Media
+> #### Build an ArchivesSpace Integrated Tool to Track/Manage Expedition Fieldnotes
 
 ## Background
 
@@ -33,16 +33,16 @@ This tool would allow for tracking actions on objects our traditional databases/
 ### Stories:
 
 ####As a Creator
-I would like to have a place to record basic information about expeditions I have participated in that have generated field documentation and note where it exists today.
+I would like to have a place to record basic information about the field documentation I have generated on expedition and note where it exists today.
 
 ####As an Archivist
-I would like a place to record expedition and related documentation information that will feed into the two systems that we are using to record this data, ArchivesSpace for the material descriptions and xEAC for the intellectual description of Creator and Expedition. 
+I would like a place to record expedition and related documentation metadata that will feed into the two systems that we use: ArchivesSpace for physical material descriptions and xEAC for the intellectual description of Creator and Expedition. 
 
 ####As an Archivist 
-I would like a place to be able to track what work has been done on the materials and if digitized where they can be found. 
+I would like a place to be able to track what work has been done on the materials, if the materials have been digitized, and where they can be found. 
 
 ####As a User 
-I would like to report on items with Expedition Media tag in any ArchivesSpace repository and be able to download the results.
+I would like to report on items with Expedition Tracker tag in any ArchivesSpace repository and to be able to download the results.
 
 --- 
 
@@ -50,15 +50,15 @@ I would like to report on items with Expedition Media tag in any ArchivesSpace r
 * Please use DACS data standard (in Resources below)
 
 ####**Expedition/What**
-* Should do an autocomplete from xEAC if already existing
-* If possible should offer "did you mean this ___" suggestions based on xEAC data
+* Autocomplete from xEAC if already existing
+* Offer "did you mean this ___" suggestions based on xEAC data, if possible
 
 ####**Dates/When**
 * [1923 or 1923-1933]
 
 ####**Creator/Who**
-* Should do an autocomplete from xEAC if already existing
-* If possible should offer "did you mean this ___" suggestions based on xEAC data
+* Autocomplete from xEAC if already existing
+* Offer "did you mean this ___" suggestions based on xEAC data, if possible
 
 ####**Local/Where**
 * Use Getty, Thesaurus of Geographic Names 
@@ -74,7 +74,7 @@ I would like to report on items with Expedition Media tag in any ArchivesSpace r
 
 ####**Current Location/Status of Item**
 * Provenance
-* **Digitized? If so where?**
+* **Born-digital/Digitized? If so, where?**
 
 ###**Save**
 Save should write to ArchivesSpace "Expedition Tracker" repository and generate a XML file for xEAC if there are new records being created for expeditions or creators of field notes.
