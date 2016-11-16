@@ -31,22 +31,22 @@ Fields Needed:
 * **Expedition/What**
 * should do an autocomplete from xEAC if already existing
 * if possible should offer "did you mean this ___" suggestions based on xEAC data
-* *** Dates/When**
+* **Dates/When**
 * [1923 or 1923-1933]
-* *** Creator/Who**
+* **Creator/Who**
 * should do an autocomplete from xEAC if already existing
 * if possible should offer "did you mean this ___" suggestions based on xEAC data
-* *** Local/Where**
+* **Local/Where**
 * use Getty, Thesaurus of Geographic Names 
-* *** Notes/Why**
+* **Notes/Why**
 * free text would like to suggest recording funder, expedition goals
-* *** Name of Item**
+* **Name of Item**
 * title of object or collection
-* ***Description of Media**
+* **Description of Media**
 * may need to provide a pick list
-* ***Current Location of Item**
+* **Current Location of Item**
 * Provenance
-* ***Digitized? If so where?**
+* **Digitized? If so where?**
 ---
 
 ## Solutions
