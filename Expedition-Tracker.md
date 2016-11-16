@@ -25,6 +25,7 @@ The goal is to create a tool that would allow museum and scientific staff to eas
 
 This tool would allow for tracking actions on objects our traditional databases/tools were not meant to do. Ideally, it will be user-friendly and comfortable for non-archivists/librarians to use, yet integrate into more complex systems for data management by collection managers and library staff.
 
+
 ---
 
 ## Solutions
