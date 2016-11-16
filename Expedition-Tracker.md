@@ -30,52 +30,51 @@ This tool would allow for tracking actions on objects our traditional databases/
 
 ---
 
-## Stories:
+### Stories:
 
-###As a Creator
+####As a Creator
 I would like to have a place to record basic information about expeditions I have participated in that have generated field documentation and note where it exists today.
 
-###As an Archivist
+####As an Archivist
 I would like a place to record expedition and related documentation information that will feed into the two systems that we are using to record this data, ArchivesSpace for the material descriptions and xEAC for the intellectual description of Creator and Expedition. 
 
-###As an Archivist 
+####As an Archivist 
 I would like a place to be able to track what work has been done on the materials and if digitized where they can be found. 
 
-###As a User 
+####As a User 
 I would like to report on items with Expedition Media tag in any ASpace repository and be able to download the results.
 
 --- 
 
-## Fields Needed:
+### Fields Needed:
 * Please use DACS data standard (in Resources below)
 
-###**Expedition/What**
+####**Expedition/What**
 * Should do an autocomplete from xEAC if already existing
 * If possible should offer "did you mean this ___" suggestions based on xEAC data
 
-###**Dates/When**
+####**Dates/When**
 * [1923 or 1923-1933]
 
-###**Creator/Who**
+####**Creator/Who**
 * Should do an autocomplete from xEAC if already existing
 * If possible should offer "did you mean this ___" suggestions based on xEAC data
 
-###**Local/Where**
+####**Local/Where**
 * Use Getty, Thesaurus of Geographic Names 
 
-###**Notes/Why**
+####**Notes/Why**
 * Free text would like to suggest recording funder, expedition goals, additional participants
 
-###**Name of Item**
+####**Name of Item**
 * Title of object or collection
 
-###**Description of Media**
+####**Description of Media**
 * May need to provide a pick list
 
-###**Current Location of Item**
+####**Current Location/Status of Item**
 * Provenance
-
-**Digitized? If so where?**
+* **Digitized? If so where?**
 
 ###**Save**
 Save should write to ArchivesSpace "Expedition Media Repository" and generate a XML file for xEAC if there are new records being created for expeditions or creators of field notes.
