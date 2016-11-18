@@ -12,7 +12,7 @@ Each challenge has a channel on the Slack - join the channel for the challenge y
 
 * [**AMNH API Portal**](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal): A Unified Online Gateway for AMNH APIs (**4 solutions**) {_Jen Cwiok_} **_{Expanding Public Access}_**
 
-* [**Cabinet of Curiosities**](https://github.com/amnh/HackTheStacks/wiki/Cabinet-of-Curiosities): Use the Museum's Library and Special Collections to Create Engaging Experiences (**3-4 solutions**) {_Rebecca Morgan_} **_{Expanding Public Access}_**
+* [**Cabinet of Curiosities**](https://github.com/amnh/HackTheStacks/wiki/Cabinet-of-Curiosities): Use the Museum's Library and Special Collections to Create Engaging Experiences (**As many solutions as needed**) {_Rebecca Morgan_} **_{Expanding Public Access}_**
 
 * [**Expedition Tracker**](https://github.com/amnh/HackTheStacks/wiki/Expedition-Tracker): Build an ArchivesSpace Integrated Tool to Track/Manage Expedition Media (**2 solutions**) {_Greg Raml_} **_{Improving AMNH Research}_**
 
