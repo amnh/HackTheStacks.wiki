@@ -35,7 +35,7 @@ Some possible solutions:
 
 ##Resources
 
-* [Entity records for Halls](https://github.com/amnh/HackTheStacks/blob/master/challenges/Museum_Time_Machine/data/PermHalls_allFloors_hackathon.xlsx)
+* [Entity records for Permanent Halls](https://github.com/amnh/HackTheStacks/blob/master/challenges/Museum_Time_Machine/data/PH_all_floors.csv)
 * [Collected images of floor plans](https://github.com/amnh/HackTheStacks/tree/master/challenges/Museum_Time_Machine/images)
 * [Annual Reports](http://lbry-web-003.amnh.org/museum/annual_reports)
 * [Natural History Magazine (DSpace)](http://digitallibrary.amnh.org/handle/2246/6144)
@@ -43,9 +43,9 @@ Some possible solutions:
 * [AMNH Permanent Halls Master List with Variant Names](https://github.com/amnh/HackTheStacks/blob/master/challenges/Museum_Time_Machine/data/README.md)
 * [Museum General Hall Guides (BHL)](http://www.biodiversitylibrary.org/bibliography/68174#/summary)
 * [Digital Special Collections (Omeka)](http://images.library.amnh.org/digital/): Use the "Permanent Hall" field to determine which halls are permanent.
-* [Previous Floorplans (Internet Archive Wayback Machine)](
+* [Previous floor plans (Internet Archive Wayback Machine)](
 https://web.archive.org/web/20110429074932/http://www.amnh.org/exhibitions/permanent/flash.php?framenum=1)
 * [Interactive floor plan of current space](http://www.amnh.org/plan-your-visit/interactive-floor-plan)
 * [OLD Interactive floor plan of current space](https://web.archive.org/web/20111028071211/http://www.amnh.org/exhibitions/permanent/flash.php?framenum=1)
 * [AMNH website] (http://www.amnh.org)
-* any other publicly available and license free resource you can find (digitized newspapers with images?)
+* any other publicly available and license free resources you can find (digitized newspapers with images?)
