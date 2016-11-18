@@ -17,7 +17,8 @@ Together these resources will provide for the creation of inventive explorations
 
 An overarching goal is to use images that document how the museum's halls change over time. This includes halls whose content (i.e. exhibit) has changed, or where there is some indication that the image was taken at another time (as indicated by visitor garb or by different arrangement of exhibits). We also want to include all images of halls that no longer exist (for example, Eskimo Hall, Earth History Hall, Oil Geology Hall, etc.) and permanent halls with titles similar to current ones that have since changed location. If permanent halls look identical to today's hall, they should not be included.
 
-You may want to review and collaborate with [AMNH API Portal](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal) hackathon teams to discuss working with API wrappers around DSpace, Omeka, and BHL as documented on the [Online Resources And Data Sets](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets) page.
+>    You may want to review and collaborate with [AMNH API Portal](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal) hackathon teams to discuss 
+>    working with API wrappers around DSpace, Omeka, and BHL as documented on the [Online Resources And Data Sets](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets) page.
 
 ---
 
