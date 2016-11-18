@@ -48,13 +48,10 @@ Dive deeper into something in our exhibit cases or throughout the museum by usin
 ![](https://github.com/amnh/HackTheStacks/blob/master/challenges/Cabinet_Of_Curiosities/images/CAE_Sweater.jpg)
 _**Sweater worn during the Third Asiatic Expedition, pictured in staff photo top of page.**_
 
-http://lbry-web-007.amnh.org/digital/item/410730 (3rd expedition staff)
-
-http://lbry-web-007.amnh.org/digital/item/6503 (field book image)
-
-http://lbry-web-007.amnh.org/digital/item/410760 (dino eggs pic)
-
-http://data.library.amnh.org:8082/orbeon/xeac/id/amnhc_2000167 (EAC record for Central Asiatic Expo)
+* [3rd Asiatic Expedition staff](http://lbry-web-007.amnh.org/digital/item/410730)
+* [Fieldbook image](http://lbry-web-007.amnh.org/digital/item/6503)
+* [Dino eggs pic](http://lbry-web-007.amnh.org/digital/item/410760)
+* [xEAC record for Central Asiatic Expo](http://data.library.amnh.org:8082/orbeon/xeac/id/amnhc_2000167)
 
 _The new conquest of Central Asia: a narrative of the explorations of the Central Asiatic expeditions in Mongolia and China, 1921-1930_
 http://biodiversitylibrary.org/page/12474243 (scanned book)
