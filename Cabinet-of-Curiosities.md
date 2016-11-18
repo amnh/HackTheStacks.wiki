@@ -30,16 +30,18 @@ Many people don't know the museum has always had a library and that it is a part
 
 Approximately 200 years before Linnaeus, Konrad Gessner (1516-1565) attempted to classify all known animals and this book is his resulting work. 
 
-We rarely open our copy of Gessner's 1551 _Conradi Gesneri medici Tigurini Historiæ animalium Lib. I. de quadrupedibus uiuiparis_ as it is the earliest original binding in our collection. The library would like to be able to display the closed book to the public someday and would like connect visitors with a version of the book which has been scanned and is available in the Biodiversity Heritage Library.
+We rarely open our copy of Gessner's 1551 "_Conradi Gesneri medici Tigurini Historiæ animalium Lib. I. de quadrupedibus uiuiparis_" as it is the earliest original binding in our collection. The library would like to be able to display the closed book to the public someday and would like connect visitors with a version of the book which has been scanned and is available in the Biodiversity Heritage Library.
 
 ![](https://github.com/amnh/HackTheStacks/blob/master/challenges/Cabinet_Of_Curiosities/images/b11863985_3_Gessners_Historiae_animalium_AMNH_Library.jpg)
 
-* [Sierra Library Catalog]() entry: http://libcat1.amnh.org/record=b1186398
-* [BHL]() Entry: http://www.biodiversitylibrary.org/bibliography/68598#/summary
-* Internet Archive entry: https://archive.org/details/ConradiGesnerimIGess
-* Omeka:
+* [Library Catalog (Sierra)](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#library-catalog-sierra) has this [entry for Gessner](http://libcat1.amnh.org/record=b1186398)
+* [BHL](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#biodiversity-heritage-library-bhl) has this [entry](http://www.biodiversitylibrary.org/bibliography/68598#/summary)
+* Internet Archive [entry](https://archive.org/details/ConradiGesnerimIGess)
+* [Digital Special Collections (Omeka)](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#digital-special-collections-omeka) has these links: 
 http://lbry-web-007.amnh.org/digital/item/b11863985_3
 http://lbry-web-007.amnh.org/digital/item/b11863985_4
+
+---
 
 ###Library in your Pocket - Central Asiatic/Third Asiatic Expedition Sweater
 
@@ -55,6 +57,8 @@ _**Sweater worn during the Third Asiatic Expedition, pictured in staff photo top
 * [American flag](http://tumblr.amnh.org/post/145920391829/happy-flag-day-this-flag-which-hangs-on-the) used during the 1925 Central Asiatic Expedition (in the Hall outside from Cafe on 4)
 * [xEAC record for Central Asiatic Expo](http://data.library.amnh.org:8082/orbeon/xeac/id/amnhc_2000167)
 * "_The New Conquest of Central Asia: a Narrative of the Explorations of the Central Asiatic Expeditions in Mongolia and China, 1921-1930_" - [scanned book at BHL](http://biodiversitylibrary.org/page/12474243) and [BHL catalog record for book](http://www.biodiversitylibrary.org/bibliography/12200#/summary)
+
+---
 
 ###Other Resources:
 
