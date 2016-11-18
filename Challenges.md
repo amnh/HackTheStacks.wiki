@@ -14,7 +14,7 @@ Each challenge has a channel on the Slack - join the channel for the challenge y
 
 * [**Cabinet of Curiosities**](https://github.com/amnh/HackTheStacks/wiki/Cabinet-of-Curiosities): Use the Museum's Library and Special Collections to Create Engaging Experiences (**As many solutions as needed**) {_Rebecca Morgan_} **_{Expanding Public Access}_**
 
-* [**Expedition Tracker**](https://github.com/amnh/HackTheStacks/wiki/Expedition-Tracker): Build an ArchivesSpace Integrated Tool to Track/Manage Expedition Media (**2 solutions**) {_Greg Raml_} **_{Improving AMNH Research}_**
+* [**Expedition Tracker**](https://github.com/amnh/HackTheStacks/wiki/Expedition-Tracker): Build an ArchivesSpace Integrated Tool to Track/Manage Fieldnotes / Expedition Media (**2 solutions**) {_Greg Raml_} **_{Improving AMNH Research}_**
 
 * [**Find the Hidden Object**](https://github.com/amnh/HackTheStacks/wiki/Find-the-Hidden-Object): Use Computer Vision, Shape and Object Recognition to Tag Images with Richer Metadata (**3 solutions**) {_Stacy Schiff_} **_{Improving AMNH Research}_**
 
