@@ -7,7 +7,7 @@ People often wonder at all the things they can learn about at natural history mu
 ![](https://github.com/amnh/HackTheStacks/blob/master/images/flickr.png)
 _**Images from the BHL Flickr collection**_
 
-Tell the world about natural history through the creation of compelling narratives and visualizations of stories, imagery, and data from AMNH. _**This is an open-ended design challenge. The only requirement is that your project must come in the form of an app, a visualization, a video, an infographic, or some other interactive media, and is not to exceed 3 minutes.**_
+Tell the world about natural history through the creation of compelling narratives and visualizations of stories, imagery, and data from AMNH. _**This is an open-ended design challenge. The only requirement is that your project must come in the form of an app, a visualization, a video, an infographic, or some other interactive media, and is not to exceed 3 minutes if it has a fixed playback length.**_
 
 Here is an example of a similar storytelling challenge posed by NASA - "Why We Explore": 
 * [Space Apps Challenge - "Why We Explore"](https://2013.spaceappschallenge.org/challenge/why-we-explore/)
