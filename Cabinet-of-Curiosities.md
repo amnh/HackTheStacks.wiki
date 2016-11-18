@@ -41,7 +41,7 @@ We rarely open our copy of Gessner's 1551 _Conradi Gesneri medici Tigurini Histo
 http://lbry-web-007.amnh.org/digital/item/b11863985_3
 http://lbry-web-007.amnh.org/digital/item/b11863985_4
 
-###Library in your Pocket - Central Asiatic Expedition Sweater
+###Library in your Pocket - Central Asiatic/Third Asiatic Expedition Sweater
 
 Dive deeper into something in our exhibit cases or throughout the museum by using library resources! We have records for items in the library and we would like to connect them to items displayed with objects/specimens in the public halls. Allow people to play onsite or at home!
 
@@ -52,10 +52,7 @@ _**Sweater worn during the Third Asiatic Expedition, pictured in staff photo top
 * [Fieldbook image](http://lbry-web-007.amnh.org/digital/item/6503)
 * [Dino eggs pic](http://lbry-web-007.amnh.org/digital/item/410760)
 * [xEAC record for Central Asiatic Expo](http://data.library.amnh.org:8082/orbeon/xeac/id/amnhc_2000167)
-
-_The new conquest of Central Asia: a narrative of the explorations of the Central Asiatic expeditions in Mongolia and China, 1921-1930_
-http://biodiversitylibrary.org/page/12474243 (scanned book)
-http://www.biodiversitylibrary.org/bibliography/12200#/summary (catalog record for book)
+* "_The New Conquest of Central Asia: a Narrative of the Explorations of the Central Asiatic Expeditions in Mongolia and China, 1921-1930_" [scanned book at BHL](http://biodiversitylibrary.org/page/12474243) and [BHL catalog record for book](http://www.biodiversitylibrary.org/bibliography/12200#/summary)
 
 American flag used during the 1925 Central Asiatic Expedition. (Hall outside from Cafe on 4)
 http://tumblr.amnh.org/post/145920391829/happy-flag-day-this-flag-which-hangs-on-the
