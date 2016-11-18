@@ -47,5 +47,5 @@ Some possible solutions:
 https://web.archive.org/web/20110429074932/http://www.amnh.org/exhibitions/permanent/flash.php?framenum=1)
 * [Interactive floor plan of current space](http://www.amnh.org/plan-your-visit/interactive-floor-plan)
 * [OLD Interactive floor plan of current space](https://web.archive.org/web/20111028071211/http://www.amnh.org/exhibitions/permanent/flash.php?framenum=1)
-* [AMNH website] (http://www.amnh.org)
+* [AMNH website](http://www.amnh.org)
 * any other publicly available and license free resources you can find (digitized newspapers with images?)
