@@ -52,30 +52,41 @@ I would like to report on items with Expedition Tracker tag in any ArchivesSpace
 ####**Expedition/What**
 * Autocomplete from xEAC if already existing
 * Offer "did you mean this ___" suggestions based on xEAC data, if possible
+* Data field: Agent > Corporate Entity
 
 ####**Dates/When**
 * [1923 or 1923-1933]
+* Data field: Resource > Dates (can expand to 'Begin' and 'End')
 
 ####**Creator/Who**
 * Autocomplete from xEAC if already existing
 * Offer "did you mean this ___" suggestions based on xEAC data, if possible
+* Data field: Agent > Person
 
 ####**Local/Where**
 * Use Getty, Thesaurus of Geographic Names 
+* Data field: Subjects
 
 ####**Notes/Why**
 * Free text would like to suggest recording funder, expedition goals, additional participants
+* Data field: Resource > Notes > General
 
 ####**Name of Item**
 * Title of object or collection
+* Data field: Resource > Title
 
 ####**Description of Media**
 * May need to provide a pick list
+* Data field: Resource > Notes > Physical Description
+* **Born-digital/Digitized? If so, where?**
+* Data field: Resource > Notes > Physical Characteristics and Technical Requirements
 
 ####**Current Location/Status of Item**
 * Provenance
+* Data field: Resource > Notes > General
 * State if part of a larger collection
-* **Born-digital/Digitized? If so, where?**
+* Data field: Resource > Notes > Related Material
+
 
 ###**Save**
 Save should write to ArchivesSpace "Expedition Tracker" repository and generate a XML file for xEAC if there are new records being created for expeditions or creators of field notes.
