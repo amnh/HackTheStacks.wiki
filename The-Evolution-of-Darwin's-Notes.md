@@ -33,7 +33,7 @@ At a minimum, we think the simplest deliverable would be producing two lists of 
 
 The Darwin Manuscript Project (DMP) website is located at http://www.amnh.org/our-research/darwin-manuscripts-project. The original manuscripts are mainly located at Cambridge University Library, with which DMP has been collaborating over the past decade. Each scanned image has a unique file name, which is coordinated with a database record in Darbase, the project's MySQL database. The Darbase records include XML transcriptions of the manuscripts. The image files are jpegs about 2MB in size; each has a 2" ruler in the image for scale. The images and XML text data will be available at the hackathon via an external hard drive. _**If you have a Mac, you will need the NTFS for Mac software in this repository in the data directory for this challenge to access the hard drive!**_
 
-* The data are divided into folders that correspond to physical volumes filled with Darwin manuscripts & mounted on acid free paper.
+* The images and data are divided into folders that correspond to physical volumes filled with Darwin manuscripts & mounted on acid free paper.
 
 * Each folder corresponds to one DAR volume. Our database is organized on the same basis: 
 http://www.amnh.org/our-research/darwin-manuscripts-project/catalogues/union-catalogue/cambridge-university-library
@@ -41,3 +41,5 @@ http://www.amnh.org/our-research/darwin-manuscripts-project/catalogues/union-cat
 * The image file names give you the DAR volume number as well as the image numbers in the sequence in which the manuscripts were photographed. For example: MS-DAR-00205-00001-000-00047, corresponds to image 47 in the volume DAR 205.1
 
 * Darwin Project staff will help translate the image file names into database page numbers.
+
+See the [presentation PDF](https://github.com/amnh/HackTheStacks/blob/master/challenges/The_Evolution_Of_Darwins_Notes/documents/hackathon_dmp_v3.pdf) in this repository within this challenge's documents directory for more details!
