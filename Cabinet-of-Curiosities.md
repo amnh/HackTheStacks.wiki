@@ -67,9 +67,9 @@ Dinosaur Eggs. (http://www.amnh.org/exhibitions/permanent-exhibitions/fossil-hal
 
 ###Other Resources:
 
-* BHL: http://www.biodiversitylibrary.org/, https://biodivlib.wikispaces.com/Developer+Tools+and+API
-* Library Catalog: http://www.amnh.org/our-research/research-library/library-catalog
-* Omeka: http://lbry-web-007.amnh.org/digital/
-* Natural History Magazine: Internet Archive: https://archive.org/details/naturalhistorymagazine, Dspace: http://digitallibrary.amnh.org/handle/2246/6144
-* MicroRangers Game: http://www.amnh.org/learn-teach/families/microrangers/
-* AMNH Explorer App: http://www.amnh.org/apps/explorer
+* [BHL](http://www.biodiversitylibrary.org/) and the [BHL API](https://biodivlib.wikispaces.com/Developer+Tools+and+API)
+* [Library Catalog (Sierra)](http://www.amnh.org/our-research/research-library/library-catalog)
+* [Digital Special Collections (Omeka)](http://lbry-web-007.amnh.org/digital/)
+* [Natural History Magazine on Internet Archive](https://archive.org/details/naturalhistorymagazine) and [in Dspace](http://digitallibrary.amnh.org/handle/2246/6144)
+* [MicroRangers Game](http://www.amnh.org/learn-teach/families/microrangers/)
+* [AMNH Explorer App](http://www.amnh.org/apps/explorer)
