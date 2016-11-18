@@ -33,6 +33,7 @@ The Anthropology Collections Database has images of many of the same items for w
 ##Resources
 
 * [Digital Special Collections (Omeka)](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#digital-special-collections-omeka)
+* [Starting matched data set](https://github.com/amnh/HackTheStacks/blob/master/challenges/Find_The_Hidden_Object/data/Find_the_Hidden_Object_Data_Set.csv)
 * [Anthropology Collections Database Search](https://anthro.amnh.org/collections)
 * Anthropology DB records (see the challenge directory in this repository)
 * [Expedition Names](http://images.library.amnh.org/hiddencollections/wp-content/uploads/2011/12/MASTER_amnhExpeditions_20140618.pdf)
