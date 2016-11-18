@@ -31,7 +31,7 @@ At a minimum, we think the simplest deliverable would be producing two lists of 
 
 ##Resources
 
-The Darwin Manuscript Project (DMP) website is located at http://www.amnh.org/our-research/darwin-manuscripts-project. The original manuscripts are mainly located at Cambridge University Library, with which DMP has been collaborating over the past decade. Each scanned image has a unique file name, which is coordinated with a database record in Darbase, the project's MySQL database. The Darbase records include XML transcriptions of the manuscripts. The image files are jpegs about 2MB in size; each has a 2" ruler in the image for scale. The images and data will be available at the hackathon via an external hard drive. 
+The Darwin Manuscript Project (DMP) website is located at http://www.amnh.org/our-research/darwin-manuscripts-project. The original manuscripts are mainly located at Cambridge University Library, with which DMP has been collaborating over the past decade. Each scanned image has a unique file name, which is coordinated with a database record in Darbase, the project's MySQL database. The Darbase records include XML transcriptions of the manuscripts. The image files are jpegs about 2MB in size; each has a 2" ruler in the image for scale. The images and data will be available at the hackathon via an external hard drive. _If you have a Mac, you will need the NTFS for Mac software in the data directory for this challenge to access the hard drive!_
 
 * The data are divided into folders that correspond to physical volumes filled with Darwin manuscripts & mounted on acid free paper.
 
