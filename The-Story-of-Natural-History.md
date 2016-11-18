@@ -22,12 +22,12 @@ One particularly great recent example of a narrative that highlights the study o
 
 We'd like to go broader in scope for this challenge, and explore the "why" and the "what" more than the "how" (as Shelf Life is more about "how"). This challenge can cover any topic related to natural history but some particularly useful questions to answer would be:
 
-    What do we gain from studying natural history?
-    What disciplines and studies relate to natural history?
-    AMNH Expeditions - A historical overview
-    AMNH Expeditions – What do we learn from exploring and collecting?
-    The importance of conservation
-    The breadth of recent research at AMNH
+    * What do we gain from studying natural history?
+    * What disciplines and studies relate to natural history?
+    * AMNH Expeditions - A historical overview
+    * AMNH Expeditions – What do we learn from exploring and collecting?
+    * The importance of conservation
+    * The breadth of recent research at AMNH
 
 Some possible solutions might be:
 
