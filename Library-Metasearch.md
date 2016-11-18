@@ -2,10 +2,9 @@
 
 ##Background
 
-The AMNH library holds an extensive collection of publications and archives, most of which can be found in catalogs available online (Sierra). Additionally, the Museum's publications are available in full text in the library's digital repository (DSpace). The Digital Special Collections (Omeka) holds thousands of images from digitized photographic negatives, archives and rare books. To support archive materials and primary resources, the library has been creating entity records of museum expeditions and expedition personnel, departments, permanent halls, and temporary exhibitions (xEAC). These entity records provide general descriptions offering context and sometimes links to related resources in the museum.
+The AMNH library holds an extensive collection of analog publications and archives, most of which can be found in catalogs available online (Sierra). Additionally, the full digitized text of Museum publications are available in the library's digital repository (DSpace). The Digital Special Collections (Omeka) holds thousands of images from digitized photographic negatives, archives, and rare books. To support archive materials and primary resources, the library has been creating unique entity records of museum expeditions and expedition personnel, departments, permanent halls, and temporary exhibitions (xEAC). These entity records provide general descriptions offering context and sometimes links to related resources in the museum.
 
 ![database diagram for whitney south sea expedition resources](https://github.com/amnh/HackTheStacks/blob/master/images/databases.png)
-
 _**The library has resources about the Whitney South Sea Expedition in all of our systems. Currently you have to query each database separately to pull this set of information.**_
 
 All of these resources combined provide a rich history of the museum itself through its staff, scientific research and expeditions or exhibitions and special events. To find this material efficiently, a user has to know where to search for a particular asset. For instance, a search for digitized images should be done using the [Digital Special Collections (Omeka) public interface](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#digital-special-collections-omeka). Primary materials (like field books and other expedition related items) are found in our [ArchivesSpace catalog](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#special-collections-archives-archivesspace) of archives and special collections. The [library's online catalog in Sierra](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#library-catalog-sierra) contains the majority of the library’s holdings, but descriptions are limited.
@@ -16,7 +15,7 @@ _**An example of a Google Instant Answer card with myriad related resources**_
 
 Links to external databases can be entered manually in any one of these systems but it would be great to _**virtually browse all of our descriptions using a single interface.**_ Similar to the example from a Google search pictured above, the library wants to dynamically pull data and generate a visually appealing "instant answer" or info sheet / card that displays relevant images and basic data with links to fuller descriptions. Information can be generated from metadata in the catalogs and from content from digitized publications - maybe it's possible to grab relevant images and text from museum publication PDFs? How should we store search logs, tracking information or analytics about searches? It's up to you, we need you to show us what can be done!
 
-Example search terms to use: 
+Example search terms to try using: 
 * Hyman, Libbie Henrietta, 1888-1969
 * Whitney South Sea Expedition of the American Museum of Natural History (1920-1941)
 * Akeley, Carl Ethan, 1864-1926
