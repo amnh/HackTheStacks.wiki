@@ -37,9 +37,8 @@ We rarely open our copy of Gessner's 1551 "_Conradi Gesneri medici Tigurini Hist
 * [Library Catalog (Sierra)](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#library-catalog-sierra) has this [entry for Gessner](http://libcat1.amnh.org/record=b1186398)
 * [BHL](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#biodiversity-heritage-library-bhl) has this [entry](http://www.biodiversitylibrary.org/bibliography/68598#/summary)
 * Internet Archive [entry](https://archive.org/details/ConradiGesnerimIGess)
-* [Digital Special Collections (Omeka)](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#digital-special-collections-omeka) has these links: 
-http://lbry-web-007.amnh.org/digital/item/b11863985_3
-http://lbry-web-007.amnh.org/digital/item/b11863985_4
+* [Digital Special Collections (Omeka)](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#digital-special-collections-omeka) has more; here are two links: [Book image and catalog number](http://lbry-web-007.amnh.org/digital/item/b11863985_3) and
+[Albrecht Durer's 1515 rhinoceros image](http://lbry-web-007.amnh.org/digital/item/b11863985_4)
 
 ---
 
