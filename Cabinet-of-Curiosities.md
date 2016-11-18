@@ -51,13 +51,10 @@ _**Sweater worn during the Third Asiatic Expedition, pictured in staff photo top
 * [3rd Asiatic Expedition staff](http://lbry-web-007.amnh.org/digital/item/410730)
 * [Fieldbook image](http://lbry-web-007.amnh.org/digital/item/6503)
 * [Dino eggs pic](http://lbry-web-007.amnh.org/digital/item/410760)
+* [Dino Eggs on exhibit](http://www.amnh.org/exhibitions/permanent-exhibitions/fossil-halls/hall-of-ornithischian-dinosaurs)
+* [American flag](http://tumblr.amnh.org/post/145920391829/happy-flag-day-this-flag-which-hangs-on-the) used during the 1925 Central Asiatic Expedition (in the Hall outside from Cafe on 4)
 * [xEAC record for Central Asiatic Expo](http://data.library.amnh.org:8082/orbeon/xeac/id/amnhc_2000167)
 * "_The New Conquest of Central Asia: a Narrative of the Explorations of the Central Asiatic Expeditions in Mongolia and China, 1921-1930_" - [scanned book at BHL](http://biodiversitylibrary.org/page/12474243) and [BHL catalog record for book](http://www.biodiversitylibrary.org/bibliography/12200#/summary)
-
-American flag used during the 1925 Central Asiatic Expedition. (Hall outside from Cafe on 4)
-http://tumblr.amnh.org/post/145920391829/happy-flag-day-this-flag-which-hangs-on-the
-
-Dinosaur Eggs. (http://www.amnh.org/exhibitions/permanent-exhibitions/fossil-halls/hall-of-ornithischian-dinosaurs)
 
 ###Other Resources:
 
