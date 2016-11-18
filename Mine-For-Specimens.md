@@ -12,9 +12,15 @@ There are also images of our specimens in our Scientific Publications.  Could im
 
 ##Solutions
  
-* _**Extract specimen numbers/names from digitized Scientific Publications.**_ Find known specimen numbers and names in the text of [scientific publications]](http://digitallibrary.amnh.org/handle/2246/5), match them to corresponding specimens (Latin name and catalog number) in our collections database, and output a bibliography in XML format that could be imported into the bibliography module in KE Emu. For the schema for Bibliography Module in the documents folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/documents). For a list of  specimens (Latin name and catalog number) in our collections database, see the documents folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/documents).
+* _**Extract specimen numbers/names from digitized Scientific Publications.**_ Find known specimen numbers and names in the text of [scientific publications]](http://digitallibrary.amnh.org/handle/2246/5), match them to corresponding specimens (Latin name and catalog number) in our collections database, and output a bibliography in XML format that could be imported into the bibliography module in KE Emu. For the schema for Bibliography Module in the documents folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/documents). For a list of  specimens (Latin name and catalog number) in our collections database, see the documents folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/documents).  Please note that for IZ (Invertebrate Zoology), we do not have a list of specimens, however, the Barcode Labels for specimen records include the following prefixes: AMNH_PBI 01234567, AMNH_ENT 01234567, PBI_OON 01234567, AMNH_IZC 01235467, AMNH_ARA 01235467, AMNH_HYM 01235467
+Note for these: In the text portion of the pub, they are likely to be found 1 time with the range of numbers following. 
+AMNH_PBI 00000001 – 00369799
+AMNH_ENT 00000001 – 00150000
+PBI_OON 00000001 – 00020000
+AMNH_ARA 00000001 – 0005000
+AMNH_HYM 00000001 - 00002341
 
-* _**Extract images from the Scientific Publications.**_ [Scientific publications](http://digitallibrary.amnh.org/handle/2246/5) that include our specimens (Latin name and catalog number) have images we would like you to extract and save as jpegs. The filename of the jpeg should correspond the the specimen catalog number that is pictured in the image.
+* _**Extract images from the Scientific Publications.**_ [Scientific publications](http://digitallibrary.amnh.org/handle/2246/5) that include our specimens (Latin name and catalog number) have images we would like you to extract and save as jpegs. The filename of the jpeg should correspond the the specimen catalog number that is pictured in the image. For IZ images, the image is likely to be labeled with the specimen (catalog/database) number as specified above.
 
 * _**Extract the scientific name and the catalog number from the jpegs of specimen catalog cards.**_ Extract and insert this data for each card / catalog page into a spreadsheet with the name of the file in which it appears (ie: p0005_74101.jpg). The images of the catalog cards will be provided to the team working on this challenge via an external drive.
 
