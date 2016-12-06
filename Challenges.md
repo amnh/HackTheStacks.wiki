@@ -2,7 +2,7 @@ All challenge pages are listed below; every challenge has sections titled "Backg
 
 The **Background** describes the problem(s) that the challenge is attempting to solve and overall goals.
 
-Each challenge proposes several **Solutions** which a team of 5 or more people can successfully build a working prototype of during the hackathon - but if you have more ideas for solutions that use the data in a novel way or achieve the goals of the challenge, please suggest them to Hack The Stacks organizers!
+Each challenge proposes several **Solutions** which a team of 5 or more people could successfully build a working prototype of during the hackathon.
 
 Lastly, the **Resources** section contains links to relevant datasets, documentation, formats, or downloads of sample files specifically for the solutions to that challenge. Sample files are often included in this GitHub repository (_<> Code_ tab above), under the "challenges" directory, in a sub-directory named for the challenge.
 
