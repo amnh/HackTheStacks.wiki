@@ -11,6 +11,6 @@ Held on November 18th to 20th, 2016 at the [American Museum of Natural History](
 ![](https://github.com/amnh/HackTheStacks/blob/master/images/winners.jpg)
 _**The winning project teams posing with 3D printed busts of museum founder Albert Bickmore**_
 
-17 project teams built 18 working prototypes, laying a solid foundation to build upon and making a huge step forward for the advancement of library science and benefit of museums, galleries, libraries, and cultural institutions around the world (OpenGLAM). The demonstrations of their projects will soon be available to view on YouTube! (Watch this space!)
+17 project teams built [18 working prototypes](https://github.com/HackTheStacks/), laying a solid foundation to build upon and making a huge step forward for the advancement of library science and benefit of museums, galleries, libraries, and cultural institutions around the world (OpenGLAM). The demonstrations of their projects will soon be available to view on YouTube! (Watch this space!)
 
 We hope that this challenge wiki will act as a touchstone for other institutions and serve as a guiding vision for the future of museums and libraries. Within this wiki's pages you will find descriptions of museum library systems and the challenges the library faces, as well as links to the open source solutions that were created by participants. Just check out each of the challenges for more detail!
