@@ -6,8 +6,6 @@ Each challenge proposes several **Solutions** which a team of 5 or more people c
 
 Lastly, the **Resources** section contains links to relevant datasets, documentation, formats, or downloads of sample files specifically for the solutions to that challenge. Sample files are often included in this GitHub repository (_<> Code_ tab above), under the "challenges" directory, in a sub-directory named for the challenge.
 
-Each challenge has a channel on the Slack - join the channel for the challenge you decide to tackle!
-
 ---
 
 * [**AMNH API Portal**](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal): A Unified Online Gateway for AMNH APIs (**4 solutions**) {_Jen Cwiok_} **_{Expanding Public Access}_**
