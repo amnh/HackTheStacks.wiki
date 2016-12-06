@@ -1,5 +1,11 @@
 > ####Use the Museum's Library and Special Collections to Create Engaging Experiences
 
+##Hackathon Projects
+
+* [QR_iousities](https://github.com/HackTheStacks/qr_iousities) and its [demo and presentation](https://drive.google.com/drive/folders/0B-KBtZjrF1GxYzEzbUlXa0hzRTA)
+* [My Curator](https://github.com/HackTheStacks/my-curator), [its iOS app](https://github.com/HackTheStacks/my-curator-ios) and [presentation](https://prezi.com/qbr1hzyi2z2a/my-curator/?utm_campaign=share&utm_medium=copy)
+* [Butterfly Effect](https://github.com/HackTheStacks/ButterflyEffect) and its [presentation](https://www.dropbox.com/s/16d7290hax7qzpj/Butterfly%20Effect%20Presentation%20v1.pptx?dl=0) and [demo](https://www.youtube.com/watch?v=FmiIt2Jo9Ms)
+
 ##Background
 
 The Museum's Library and Special Collections tells the story of the museum. We manage rare books, personal paper and research collections, over a million photos, scientific artwork, and exhibition tools and objects which tell the story of the creation of the dioramas and museum displays. Our memorabilia collection is often considered "the museum of the museum", and like our other special collections it usually connects with other spaces in the museum.
