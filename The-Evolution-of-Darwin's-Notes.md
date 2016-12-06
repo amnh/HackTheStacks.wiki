@@ -1,5 +1,15 @@
 > ####Use Computer Vision to Explore Darwin's Own "Excised" Notes on Evolution and Piece Them Together
 
+##Hackathon Projects
+
+* [Team DarWIN machine learning functions](https://github.com/HackTheStacks/TeamDarWin-darwin-cluster)
+* [Darwin cluster ML](https://github.com/HackTheStacks/darwin-cluster)
+* [Darwin image pre-processing](https://github.com/HackTheStacks/darwin-image-preprocessing)
+* [Initial image processing](https://github.com/HackTheStacks/darwin-notes-image-processing)
+* [Darwin viewer](https://github.com/HackTheStacks/darwin-viewer)
+* [Darwin viewer mobile](https://github.com/HackTheStacks/darwin-viewer-mobile)
+* [Team presentation](https://docs.google.com/presentation/d/1UTmFRhRUZX39BidE1qS52Vgtm6KRH3L51piaHyVcK8c/edit?usp=sharing)
+
 ##Background
 
 The digital-images repository of the [Darwin Manuscripts Project](http://www.amnh.org/our-research/darwin-manuscripts-project) at AMNH currently holds 25,540 high-resolution digitized images of Charles Darwin's hand-written scientific papers. These include the loose notes that constitute the raw material out of which Darwin wrote _On the Origin of Species_ as well as his 15 other books devoted to solving the riddle of evolution. Many of these digitized images are fragments of no more than one or two pages.
