@@ -1,5 +1,9 @@
 > ####Build an Improved Interface on DSpace to Add Context to Keyword Searches and Provide "Snippet" Search Results
 
+##Hackathon Projects
+
+* No projects created
+
 ##Background
 
 Currently there is no easy way to do a full text search across one or more collections of digitized documents in our Digital Library (http://digitallibrary.amnh.org/handle/2246/6049) which uses DSpace as its platform.  The full text search in DSpace provides some context but is incomplete and inconsistent. However,  we currently have a website that solves this problem perfectly for one collection (Annual Reports). See - [http://lbry-web-003.amnh.org/museum/annual_reports](http://lbry-web-003.amnh.org/museum/annual_reports)
