@@ -1,5 +1,11 @@
 > #### Build an ArchivesSpace Integrated Tool to Track/Manage Fieldnotes & Expedition Media
 
+## Hackathon Projects
+
+* [Lucinda](https://github.com/HackTheStacks/lucinda) and its [presentation](https://docs.google.com/presentation/d/1BoCTG8vudWISQQ4EAejh4000eQWnjRFzcJuq1vbojXU/edit?usp=sharing)
+* [Octopus Garden Expedition Tracker](https://github.com/HackTheStacks/OctopusGardenExpeditionTracker) and its [presentation](https://docs.google.com/presentation/d/1Kv8VEGyLmh6EBOW6KcBQepQgqnCfzrm8pc3T9offToI/edit#slide=id.p)
+* [Fun Expeditions](https://github.com/HackTheStacks/fun-expeditions) and its [demo](https://www.youtube.com/watch?v=UmVUMh7fBQs)
+
 ## Background
 
 Field expeditions are a major part of the Museum’s scientific mission, with researchers, students, and curators participating in dozens of expeditions annually. From studying primates in Vietnam to surveying crocodiles in Cuba, fieldwork adds to the Museum's preeminent collections and informs its exhibitions and educational efforts.
