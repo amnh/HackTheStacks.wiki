@@ -1,5 +1,9 @@
 > ####Use Computer Vision, Shape and Object Recognition to Tag Images with Richer Metadata
 
+##Hackathon Projects
+
+* [Image ArtifCats](https://github.com/HackTheStacks/ImageArtifcats) and its [presentation](https://docs.google.com/presentation/d/1kuj-l0sENOyYHcobQ6fzM0OtamjIBFHsZnV6shHZh_g/edit?usp=sharing)
+
 ##Background
 
 [Digital Special Collections (Omeka)](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#digital-special-collections-omeka) is an ongoing effort to provide Museum staff, researchers, and the general public with access to the rich Photographic Collection in the Museum's Library of over a million images. More than 20,000 images are currently cataloged and public, with more added each week and assigned to 15 named collections, thus far, and a larger general collection. There are images from all of the topics in the natural sciences including ethnology.
