@@ -1,5 +1,10 @@
 > ####Discover and Dynamically Create Reference Links Between Publications and Catalogued Specimens
 
+##Hackathon Projects
+
+* [Mine For Specimens](https://github.com/HackTheStacks/MineForSpecimens) and its [presentation](https://drive.google.com/file/d/0B8Sjuj-f1dl7OFRxTDVNc25Ydms/view?usp=sharing)
+* [Mine the Catalog Cards](https://github.com/HackTheStacks/MineTheCatalogCards) and its [presentation](https://docs.google.com/presentation/d/1ZYIRsSaRAdm22DAZs9Z1OrCzC9yxe_z5J99md7rfOeg/edit?usp=sharing)
+
 ##Background
 
 Currently there is no easy way to link AMNH science publications in our DSpace Digital Library (http://digitallibrary.amnh.org/handle/2246/5) to specimens (Latin name and catalog number) in our research collections. We would like a solution to dynamically create bibliography that would match references to publications to specimens (Latin name and catalog number) in our collection database (platform = KE EMu (http://www.kesoftware.com/).
