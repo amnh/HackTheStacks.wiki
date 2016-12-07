@@ -1,5 +1,9 @@
 > ####Create A Narrative that Answers the Question: "What is Natural History?"
 
+##Hackathon Projects
+
+* Climate Change Choose Your Own Adventure
+
 ##Background
 
 People often wonder at all the things they can learn about at natural history museums, but don't necessarily have an understanding of what the study of natural history is all about. What can you make that will communicate to others what natural history is, and include all of the scientific, research, and educational disciplines that relate to it?
