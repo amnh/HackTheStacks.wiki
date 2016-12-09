@@ -1,4 +1,4 @@
-All challenge pages are listed below; every challenge has sections titled "Background", "Solutions", and "Resources". Each of these challenges has a museum librarian listed as the owner, and lists a primary goal of either: expanding public access, improving AMNH research, or enhancing education.
+All challenge pages are listed below; every challenge has sections titled "Background", "Solutions", and "Resources". Each of these challenges has a museum librarian listed as the owner, and lists a primary goal of either: expanding public access, improving AMNH research, or enhancing education. The top of every challenge page has a listing of all the hackathon project solutions created for it.
 
 The **Background** describes the problem(s) that the challenge is attempting to solve and overall goals.
 
