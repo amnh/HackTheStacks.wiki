@@ -24,7 +24,7 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 * [**Museum Time Machine**](https://github.com/amnh/HackTheStacks/wiki/Museum-Time-Machine): Create a User Experience that Virtually "Recreates" the Museum at Various Points in History (**2-3 solutions**) {_Tom Baione_} **_{Enhancing Education}_**
 
-* [**Snippet Search**](https://github.com/amnh/HackTheStacks/wiki/Snippet-Search): Build an Improved Interface on DSpace to Add Context to Keyword Searches and Provide "Snippet" Search Results (**1 solutions**) {_Mai Reitmeyer_} **_{Improving AMNH Research}_**
+* [**Snippet Search**](https://github.com/amnh/HackTheStacks/wiki/Snippet-Search): Build an Improved Interface on DSpace to Add Context to Keyword Searches and Provide "Snippet" Search Results (**1 solution**) {_Mai Reitmeyer_} **_{Improving AMNH Research}_**
 
 * [**The Evolution of Darwin's Notes**](https://github.com/amnh/HackTheStacks/wiki/The-Evolution-of-Darwin's-Notes): Use Computer Vision to Explore Darwin's Own "Excised" Notes on Evolution and Piece Them Together (**2-3 solutions**) {_David Kohn_} **_{Enhancing Education}_**
 
