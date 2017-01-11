@@ -4,6 +4,7 @@
 * [Hackathon Project Repositories](https://github.com/HacktheStacks)
 * [Online Resources And Data Sets](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets)
 * [Code of Conduct](https://github.com/amnh/HacktheStacks/blob/master/README.md)
+* [2016 infographic](https://github.com/amnh/HackTheStacks/blob/master/documents/amnh_infographic20170111.pdf)
 
 ---
 
