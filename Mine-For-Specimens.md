@@ -1,5 +1,9 @@
 > ####Discover and Dynamically Create Reference Links Between Publications and Catalogued Specimens
 
+##Hackathon Findings
+
+[insert additional info here]
+
 ##Hackathon Projects
 
 * [Mine For Specimens](https://github.com/HackTheStacks/MineForSpecimens) and its [presentation](https://drive.google.com/file/d/0B8Sjuj-f1dl7OFRxTDVNc25Ydms/view?usp=sharing)
