@@ -1,5 +1,9 @@
 > ####Use Computer Vision to Explore Darwin's Own "Excised" Notes on Evolution and Piece Them Together
 
+##Hackathon Findings
+
+The DarWIN team continues to work on finding matches. [insert additional info here]
+
 ##Hackathon Projects
 
 * [Team DarWIN machine learning functions](https://github.com/HackTheStacks/TeamDarWin-darwin-cluster)
