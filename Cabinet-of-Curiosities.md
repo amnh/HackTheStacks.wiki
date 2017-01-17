@@ -1,5 +1,9 @@
 > ####Use the Museum's Library and Special Collections to Create Engaging Experiences
 
+##Hackathon Findings
+
+[insert additional info here]
+
 ##Hackathon Projects
 
 * [QR_iousities](https://github.com/HackTheStacks/qr_iousities) and its [demo and presentation](https://drive.google.com/drive/folders/0B-KBtZjrF1GxYzEzbUlXa0hzRTA)
