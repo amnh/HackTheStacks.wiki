@@ -2,7 +2,7 @@
 
 ##Hackathon Findings
 
-[insert additional info here]
+Additional work on configuration of DSpace solves this challenge. [insert additional info here]
 
 ##Hackathon Projects
 
