@@ -1,5 +1,9 @@
 > ####Build an Improved Interface on DSpace to Add Context to Keyword Searches and Provide "Snippet" Search Results
 
+##Hackathon Findings
+
+[insert additional info here]
+
 ##Hackathon Projects
 
 * No projects created
