@@ -1,5 +1,9 @@
 > #### Build an ArchivesSpace Integrated Tool to Track/Manage Fieldnotes & Expedition Media
 
+##Hackathon Findings
+
+[insert additional info here]
+
 ## Hackathon Projects
 
 * [Lucinda](https://github.com/HackTheStacks/lucinda) and its [presentation](https://docs.google.com/presentation/d/1BoCTG8vudWISQQ4EAejh4000eQWnjRFzcJuq1vbojXU/edit?usp=sharing)
