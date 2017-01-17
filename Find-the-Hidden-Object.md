@@ -1,5 +1,9 @@
 > ####Use Computer Vision, Shape and Object Recognition to Tag Images with Richer Metadata
 
+##Hackathon Findings
+
+[insert additional info here]
+
 ##Hackathon Projects
 
 * [Image ArtifCats](https://github.com/HackTheStacks/ImageArtifcats) and its [presentation](https://docs.google.com/presentation/d/1kuj-l0sENOyYHcobQ6fzM0OtamjIBFHsZnV6shHZh_g/edit?usp=sharing)
