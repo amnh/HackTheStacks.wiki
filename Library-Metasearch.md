@@ -1,5 +1,9 @@
 > ####Create a Unified Interface to Browse All Internal and External Reference Descriptions
 
+##Hackathon Findings
+
+[insert additional info here]
+
 ##Hackathon Projects
 
 * [One Big Search](https://github.com/HackTheStacks/one-big-room) and its [prototype](http://amnh-meta-search.herokuapp.com/)
