@@ -1,5 +1,9 @@
 > ####Create a User Experience that Virtually "Recreates" the Museum at Various Points in History
 
+##Hackathon Findings
+
+[insert additional info here]
+
 ##Hackathon Projects
 
 * [Tango Time Machine](https://github.com/HackTheStacks/TangoTimeMachine) and its [presentation](https://docs.google.com/presentation/d/1p8FYb0Bf-LD3g4QEUbHWZbNIg5068ABSmhNuLE796hc/edit?usp=sharing)
