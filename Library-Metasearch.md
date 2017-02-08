@@ -2,7 +2,9 @@
 
 ##Hackathon Findings
 
-[insert additional info here]
+* Should have stressed the importance of this challenge working alongside [API Portal](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal) challenge
+* Structured metadata could have been better illustrated. A diagram of key fields and naming mechanisms could have been useful for hackers to have before the event
+* One Big Search conceptually answered the challenge, but further requirements from the library staff will help address the needs of our users
 
 ##Hackathon Projects
 
