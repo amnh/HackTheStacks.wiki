@@ -2,7 +2,7 @@
 
 ##Hackathon Findings
 
-[insert additional info here]
+Three creative projects proved that the general concept is doable. In future Hackathons, work closely with teams to define the scope of the problem and the needs of the client more clearly. Since the event, we determined that this project is worth pursuing in greater depth, possibly as a pre-accessioning tool to capture metadata for future (EAC) harvesting--will apply for grant funding (NEH). Must conduct a user needs and interface analysis. 
 
 ## Hackathon Projects
 
