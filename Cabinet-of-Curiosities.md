@@ -2,8 +2,17 @@
 
 ##Hackathon Findings
 
-[insert additional info here]
+#Lessons Learned
+* Interesting to see how VR might be used
+* QR_iousities is something we are interested in using 
 
+#QR_iousities
+* We are interested in investigating how we can start to leverage QR_iousities in upcoming exhibits as a library service
+* Also thinking of it for use in the new library space. 
+* Plan to introduce it to other departments to see if they can help us implement it
+* Giving it a forked github page for further development
+
+ 
 ##Hackathon Projects
 
 * [QR_iousities](https://github.com/HackTheStacks/qr_iousities) and its [demo and presentation](https://drive.google.com/drive/folders/0B-KBtZjrF1GxYzEzbUlXa0hzRTA)
