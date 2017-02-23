@@ -2,7 +2,21 @@
 
 ##Hackathon Findings
 
-[insert additional info here]
+
+Tango Augmented Reality Tablet
+This solution ‘gamified’ collecting floorplans and pages from Hall Guides from specific dates, using these guidebook pages – rather than historic photographic images -- to explore the Museum. The Use of a vertical slider to compare old and new images was fun and highlighted the interest in seeing and exploring with the old floorplan graphics.
+
+Octopuses’ Garden
+Using Bluetooth beacons, this solution proposed a mobile app that would allow users to see historic hall images (that would be coupled with historic exhibit information) while they explored today’s Museum, using a vertical slider to move between old and new images. 
+The use of new images of specimens or spaces that mimic old images of specimens or spaces is a good one. 
+* This challenge’s main image (found online?) depicted the main hall of the Natural History Museum in London (d’oh!). Ouch.
+
+Polygon Time Machine
+This solution traced floor plan spaces on the floorplan to provide location-based interaction with the map, employing Lat and Long data. Users employ a ‘temporal slider’ to see the spaces emerge over time, but this was not linked to an images. Potentially, with a link to images and additional work on the map tracing, this could develop into a useful tool 
+
+The owner of this challenge might have better described the desired outcome of the project more explicitly so it stated that the historic images must be presented, along with (and in the same view as) information about date and space, preferably with a floor plan. While provided, the instructions for this challenge didn’t explicitly require use of the AMNH Permanent Halls Master List with Variant Names – and it should have.
+
+
 
 ##Hackathon Projects
 
