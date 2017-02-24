@@ -2,7 +2,7 @@
 
 ##Hackathon Findings
 
-[insert additional info here]
+[Hackathon team Image ArtifCats created a solution that would recognize and link elements of objects within images and link data between the Museum's Library Image Database, Digital Special Collections (Omeka) and the Anthropology Collections database.  The object, using specimen numbers and object recognition, is to link data with pictures between the two departments with assets in 2 different databases. The result potential is quite rich with an opportunity to link thousands of artifact images in Anthropology with thousands of expedition photos in the Library.  To create a solution that would meet this potential, future attempts at creating this bridge of context would need to incorporate several key elements for the hackathon team.]  
 
 ##Hackathon Projects
 
