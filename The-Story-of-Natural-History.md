@@ -2,7 +2,12 @@
 
 ##Hackathon Findings
 
-[insert additional info here]
+This challenge was selected by the Brown Scholars team, but no professional technologists chose to pursue this open ended challenge. It may be worth considering why it wasn't chosen by other hackathon participants. Some speculations for lack of interest include: 
+
+* Perhaps too open ended, or possible solutions not described well enough
+* Maybe not a technical enough challenge for a hackathon; very design and storytelling focused
+
+If more design/storytelling focused challenges of this type are considered valuable to experiment with it may be that another type of innovation event should be pursued - perhaps an "artathon" or "designathon" style event where more traditionally creative professionals could be recruited (video editors, writers, transmedia specialists, graphic designers, subject matter experts).
 
 ##Hackathon Projects
 
