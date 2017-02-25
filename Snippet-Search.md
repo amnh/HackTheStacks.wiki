@@ -2,7 +2,12 @@
 
 ##Hackathon Findings
 
-Additional work on configuration of DSpace solves this challenge. [insert additional info here]
+No teams at the hackathon worked on this challenge, so a primary consideration would be to speculate on why it wasn't chosen. It was assumed that a simple challenge might have been a "gimme" for a team interested in doing something relatively straightforward, especially because a solution could have potentially be incorporated back into the open source Dspace software. Some speculations for lack of interest include: 
+
+* Maybe the project was too much like something one would make at work
+* The challenge was not exploratory or creative or interesting enough, not really related to science per se
+
+As it was discovered that there was a problem with text indexing on Dspace during the hackathon (because the DSpace API was not returning enough relevant or correct results), library staff spent time post-hackathon trying to fix DSpace indexing. As they solved that problem, they realized that some additional work on configuration of DSpace actually solved this challenge and provides the indexed text as snippets. Therefore a secondary learning would be to _spend additional time on tech analysis of existing systems prior to the hackathon, testing thoroughly to make sure everything operates as it should (APIs, data, and system configuration overall)_.
 
 ##Hackathon Projects
 
