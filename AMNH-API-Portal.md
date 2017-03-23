@@ -1,6 +1,6 @@
-####A Unified Online Gateway for AMNH APIs
+## A Unified Online Gateway for AMNH APIs
 
-##Hackathon Findings
+### Hackathon Findings
 
 The prototype for a unified Library API and a portal for museum APIs is currently in development and will eventually push to production.
 
@@ -17,11 +17,11 @@ _**Considerations for future Hackathons**_
 * Test all of the ports to ensure that they are open on whatever network the programmers are using
 
 
-##Hackathon Projects
+## Hackathon Projects
 
 * [AMNH API Portal](https://github.com/HackTheStacks/API-Portal) and its [presentation](https://docs.google.com/presentation/d/163vev-7-nU701YB1IRpbRkR4BonHA5CvfoCKCICpUQs/edit?usp=sharing)
 
-##Background
+## Background
 
 Since its inception, the AMNH Research library has been collecting and generating significant amounts of data pertaining to the Museum's historic halls, exhibitions, expeditions, scientific departments, publications, rare materials and ephemera. In recent years, the Research Library has focused on digitizing its collections and making much of the digital content available online using open source applications and open data standards.
 
@@ -40,7 +40,7 @@ We are relying upon your experience in developing APIs and API portals to help u
 
 ---
 
-##Solutions
+## Solutions
 
 Below are a few example sites from other institutions who have created API portals:
 
@@ -62,7 +62,7 @@ And here are a few possible solutions:
 
 ---
 
-##Resources
+## Resources
 
 * [Online Resources And Data Sets](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets): All links and documentation for Library information system APIs
 * [Library of Congress](http://id.loc.gov/): persons, corporations, subject headings, format, titles, geographic locations, roles
