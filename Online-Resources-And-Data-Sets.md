@@ -1,10 +1,10 @@
-#AMNH Library Systems
+# AMNH Library Systems
 
 These systems are the central focus of the [AMNH API Portal challenge](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal) and are key resources for many of the challenges - see each [challenge](https://github.com/amnh/HackTheStacks/wiki/Challenges) for details. Teams working on challenges that use these systems should collaborate with teams working on the AMNH API Portal and determine what calls / API wrappers they need!
 
 ---
 
-###[Library catalog (Sierra)](http://www.amnh.org/our-research/research-library/library-catalog/)
+### [Library catalog (Sierra)](http://www.amnh.org/our-research/research-library/library-catalog/)
 
 Sierra is the online catalog for all analog library media. It contains *descriptions of books, serials, archives, art, videos, and special collections*. Some records have links to [[DSpace|https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#digital-library-dspace]] (the digital library) and [[Biodiversity Heritage Library|https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#biodiversity-heritage-library-bhl]]. It's the best place to begin a search as it crosses formats and location. Downside: for collections-based material, the descriptions may be too general and relevant content may not come up in a search.
 
@@ -17,7 +17,7 @@ Sierra is the online catalog for all analog library media. It contains *descript
 
 --- 
 
-###[Digital Special Collections (Omeka)](http://lbry-web-007.amnh.org/digital/)
+### [Digital Special Collections (Omeka)](http://lbry-web-007.amnh.org/digital/)
 
 Omeka contains *digitized images* and *catalog numbers* from the library's vast photo negative and slide collection, primarily used in web publishing. It also includes *Rare Books and some archives materials*. Pull for image-based results and metadata (location, content, and identities may be included).
 
@@ -26,7 +26,7 @@ Omeka contains *digitized images* and *catalog numbers* from the library's vast 
 
 --- 
 
-###[Digital Library (DSpace)](http://digitallibrary.amnh.org/handle/2246/6049)
+### [Digital Library (DSpace)](http://digitallibrary.amnh.org/handle/2246/6049)
 
 DSpace is a digital repository for *AMNH publications such as scientific publications, Annual Reports, and other documents*. It also includes some *research data sets, manuscripts and dissertations* from the Richard Gilder Graduate School. There is duplication of metadata from [[Sierra|https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#library-catalog-sierra]], the Library's catalog. It can possibly be used for keyword search of OCR text for relevant hits. This could borrow from the results display made for [Snippet Search](https://github.com/amnh/HackTheStacks/wiki/Snippet-Search) to highlight the best matches. Publication covers may be used as graphic representations. Images may be searched based on their captions.
 
@@ -38,7 +38,7 @@ DSpace is a digital repository for *AMNH publications such as scientific publica
 
 ---
 
-###[Special Collections Archives (ArchivesSpace)](http://data.library.amnh.org:8081/)
+### [Special Collections Archives (ArchivesSpace)](http://data.library.amnh.org:8081/)
 
 Descriptions of archives on collection and container levels which are specific to series or folders within a collection. An abbreviated collection description is also available in the Library catalog. ArchivesSpace goes deeper in describing the materials found _in a collection_. Can be used to pull relevant data from folder-level descriptions, offering better potential for discovery.
 
@@ -47,7 +47,7 @@ Descriptions of archives on collection and container levels which are specific t
 
 ---
 
-###[Hidden Collections (Wordpress, blog platform for special projects)](http://images.library.amnh.org/hiddencollections/)
+### [Hidden Collections (Wordpress, blog platform for special projects)](http://images.library.amnh.org/hiddencollections/)
 
 An outreach tool used to highlight archival material housed in our collections and describe our grant project goals. Posts feature unique artifacts and general backgrounds written by student interns. We published *lists of entities in spreadsheets and other useful resources* as a way of documenting our process of building out our descriptive metadata. This site can be mined for *images relating to search queries*. Not all images are captioned, but the content is described in the blog posts.
 
@@ -56,7 +56,7 @@ An outreach tool used to highlight archival material housed in our collections a
 
 ---
 
-###[AMNH Library Authorities (xEAC)](http://data.library.amnh.org:8082/orbeon/xeac/results/)
+### [AMNH Library Authorities (xEAC)](http://data.library.amnh.org:8082/orbeon/xeac/results/)
 
  	
 EAC-CPF - Encoded Archival Context for Corporate Bodies, Persons, and Families - is an XML-Schema. It provides a grammar for encoding names of creators of archival materials and related information. xEAC is an open-source XForms-based application for creating and managing EAC-CPF collections. The AMNH implmentation is a database of museum related entities: people, departments (some), permanent halls, expeditions. it provides general information about the entities, some entries more detailed than others. It includes links to related entities and related materials providing a very rich resource for entity networks, or identity constellations.
@@ -71,7 +71,7 @@ See the [Whitney South Sea Expedition](http://data.library.amnh.org:8082/orbeon/
 
 ---
 
-###[SNAC, International cooperative for entities](http://socialarchive.iath.virginia.edu/snac/search)
+### [SNAC, International cooperative for entities](http://socialarchive.iath.virginia.edu/snac/search)
 
 SNAC is also a database for entities using EAC-CPF. It has been called the "Facebook for dead people" because of the relational networks. The current beta prototype includes hundreds of thousands of records, mostly derived from catalog and finding aid (archives) descriptions. Because there is no automated way to pull records, this site may not be helpful in particular challenges, but we are planning to contribute many of our records to their database. Below is a [rough visualization](http://socialarchive.iath.virginia.edu/ark:/99166/w6wx3qrw?mode=RGraph) of their [Whitney South Sea Expedition](http://socialarchive.iath.virginia.edu/ark:/99166/w6wx3qrw) identity constellation.
 
@@ -79,7 +79,7 @@ SNAC is also a database for entities using EAC-CPF. It has been called the "Face
 
 ---
 
-###[Biodiversity Heritage Library (BHL)](http://www.biodiversitylibrary.org)
+### [Biodiversity Heritage Library (BHL)](http://www.biodiversitylibrary.org)
 
 AMNH is a participating member of the BHL consortium of natural history and botanical libraries. We contribute *digitized publications and field work* to be accessed openly in a global "biodiversity commons." There is some overlap between [[DSpace|https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#digital-library-dspace]] and BHL. Like DSpace, this is useful for searching content within a resource and pulling graphic elements or images for the results page.
 
@@ -88,7 +88,7 @@ AMNH is a participating member of the BHL consortium of natural history and bota
 
 ---
 
-#Computer Vision / Text Reading Implementations
+# Computer Vision / Text Reading Implementations
 
 * https://bitbucket.org/petermr/imageanalysis: Basic routines for processing scientific and similar diagrams. Primarily works on clear primitives shapes (lines, symbols, curves, polygons, clear text).
 
@@ -106,7 +106,7 @@ AMNH is a participating member of the BHL consortium of natural history and bota
 
 ---
 
-#Miscellaneous Resources and Other External Systems
+# Miscellaneous Resources and Other External Systems
 
 * [Library of Congress](http://id.loc.gov/): persons, corporations, subject headings, format, titles, geographic locations, roles
 
