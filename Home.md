@@ -1,4 +1,4 @@
-##Welcome To The Hack The Stacks Challenge Wiki!
+## Welcome To The Hack The Stacks Challenge Wiki!
 
 * [Challenges](https://github.com/amnh/HacktheStacks/wiki/Challenges)
 * [Hackathon Project Repositories](https://github.com/HacktheStacks)
