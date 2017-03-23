@@ -1,4 +1,4 @@
-> ####A Unified Online Gateway for AMNH APIs
+####A Unified Online Gateway for AMNH APIs
 
 ##Hackathon Findings
 
