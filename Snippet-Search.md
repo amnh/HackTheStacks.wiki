@@ -1,6 +1,6 @@
-> ####Build an Improved Interface on DSpace to Add Context to Keyword Searches and Provide "Snippet" Search Results
+> #### Build an Improved Interface on DSpace to Add Context to Keyword Searches and Provide "Snippet" Search Results
 
-##Hackathon Findings
+## Hackathon Findings
 
 No teams at the hackathon worked on this challenge, so a primary consideration would be to speculate on why it wasn't chosen. It was assumed that a simple challenge might have been a "gimme" for a team interested in doing something relatively straightforward, especially because a solution could have potentially be incorporated back into the open source Dspace software. Some speculations for lack of interest include: 
 
@@ -9,11 +9,11 @@ No teams at the hackathon worked on this challenge, so a primary consideration w
 
 As it was discovered that there was a problem with text indexing on Dspace during the hackathon (because the DSpace API was not returning enough relevant or correct results), library staff spent time post-hackathon trying to fix DSpace indexing. As they solved that problem, they realized that some additional work on configuration of DSpace actually solved this challenge and provides the indexed text as snippets. Therefore a secondary learning would be to _spend additional time on tech analysis of existing systems prior to the hackathon, testing thoroughly to make sure everything operates as it should (APIs, data, and system configuration overall)_.
 
-##Hackathon Projects
+## Hackathon Projects
 
 * No projects created
 
-##Background
+## Background
 
 Currently there is no easy way to do a full text search across one or more collections of digitized documents in our Digital Library (http://digitallibrary.amnh.org/handle/2246/6049) which uses DSpace as its platform.  The full text search in DSpace provides some context but is incomplete and inconsistent. However,  we currently have a website that solves this problem perfectly for one collection (Annual Reports). See - [http://lbry-web-003.amnh.org/museum/annual_reports](http://lbry-web-003.amnh.org/museum/annual_reports)
 
@@ -46,7 +46,7 @@ Our current Digital Library utilizes DSPACE (http://www.dspace.org/), an open so
 
 ---
 
-##Resources
+## Resources
 
 * [http://lbry-web-003.amnh.org/museum/annual_reports/sorted?m=r&srch=boas](http://lbry-web-003.amnh.org/museum/annual_reports/sorted?m=r&srch=boas)
 * DSpace Library Collections (http://digitallibrary.amnh.org/handle/2246/6049)
