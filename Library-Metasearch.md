@@ -1,18 +1,18 @@
-> ####Create a Unified Interface to Browse All Internal and External Reference Descriptions
+> #### Create a Unified Interface to Browse All Internal and External Reference Descriptions
 
-##Hackathon Findings
+## Hackathon Findings
 
 * Should have stressed the importance of this challenge working alongside [API Portal](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal) challenge
 * Structured metadata could have been better illustrated. A diagram of key fields and naming mechanisms could have been useful for hackers to have before the event
 * One Big Search conceptually answered the challenge, but further requirements from the library staff will help address the needs of our users
 
-##Hackathon Projects
+## Hackathon Projects
 
 * [One Big Search](https://github.com/HackTheStacks/one-big-room) and its [prototype](http://amnh-meta-search.herokuapp.com/)
 * [metabunz](https://github.com/HackTheStacks/metabunz) and its [presentation](https://docs.google.com/presentation/d/1JM69DM127BnX_miRYRft8m3xI0eqAn7tOkAYUMVmHvY/edit?usp=sharing)
 * [AMNH metasearch](https://github.com/HackTheStacks/amnh-meta-search)
 
-##Background
+## Background
 
 The AMNH library holds an extensive collection of analog publications and archives, most of which can be found in catalogs available online (Sierra). Additionally, the full digitized text of Museum publications are available in the library's digital repository (DSpace). The Digital Special Collections (Omeka) holds thousands of images from digitized photographic negatives, archives, and rare books. To support archive materials and primary resources, the library has been creating unique entity records of museum expeditions and expedition personnel, departments, permanent halls, and temporary exhibitions (xEAC). These entity records provide general descriptions offering context and sometimes links to related resources in the museum.
 
