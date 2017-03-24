@@ -1,6 +1,6 @@
-> ####Create a User Experience that Virtually "Recreates" the Museum at Various Points in History
+> #### Create a User Experience that Virtually "Recreates" the Museum at Various Points in History
 
-##Hackathon Findings
+## Hackathon Findings
 
 **Tango Augmented Reality Tablet.**  This solution 'gamified' collecting floorplans and pages from Hall Guides from specific dates, using these guidebook pages – rather than historic photographic images -- to explore the Museum. The Use of a vertical slider to compare old and new images was fun and highlighted the interest in seeing and exploring with the old floorplan graphics.
 
@@ -10,14 +10,14 @@
 
 **_This challenge might have better described the desired outcomes/outputs of the project more explicitly so it stated that the historic images must be presented, along with (and in the same view as) information about date and space, preferably with a floor plan. While provided, the instructions for this challenge didn’t explicitly require use of the AMNH Permanent Halls Master List with Variant Names – and it should have._**
 
-##Hackathon Projects
+## Hackathon Projects
 
 * [Tango Time Machine](https://github.com/HackTheStacks/TangoTimeMachine) and its [presentation](https://docs.google.com/presentation/d/1p8FYb0Bf-LD3g4QEUbHWZbNIg5068ABSmhNuLE796hc/edit?usp=sharing)
 * [Octopus Garden Time Machine](https://github.com/HackTheStacks/OctopusGarden-MuseumTimeMachine) and its [demo](https://slack-files.com/T0F1RNWJE-F352ANEA0-90568e8d70) and [presentation](https://docs.google.com/presentation/d/1bRmrGjIRHY3Wi3xN_tgS8nPozluf6eSMXxfVtpOMsz8/edit?usp=sharing)
 * [Polygon Map](https://github.com/HackTheStacks/map) and its [presentation](https://docs.google.com/presentation/d/1Uzc0dj9mUH_LvWRbEHbbAUrSSGk0kKQcZj2ql3nLtsg/edit#slide=id.gc6f80d1ff_0_0)
 * [The Room Where It Happens](https://github.com/HackTheStacks/TheRoomWhereItHappens) {not finished, not presented}
 
-##Background
+## Background
 
 Wouldn't it be cool if we could virtually "recreate" the museum at various points in history? Museum Time Machine would create a user experience that virtually shows people what the museum has looked like and what was exhibited in the past, using images, floor plans, and information from museum publications. The goal is to _**create a user experience that shows people what the museum looked like and what was exhibited in the past.**_ 
 
@@ -39,7 +39,7 @@ An overarching goal is to use images that document how the museum's halls change
 
 ---
 
-##Solutions
+## Solutions
 
 Some possible solutions: 
 
@@ -51,7 +51,7 @@ Some possible solutions:
 
 ---
 
-##Resources
+## Resources
 
 * [Entity records for Permanent Halls](https://github.com/amnh/HackTheStacks/blob/master/challenges/Museum_Time_Machine/data/PH_all_floors.csv)
 * [Collected images of floor plans](https://github.com/amnh/HackTheStacks/tree/master/challenges/Museum_Time_Machine/images)
