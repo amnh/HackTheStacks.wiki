@@ -1,10 +1,10 @@
-> ####Use Computer Vision to Explore Darwin's Own "Excised" Notes on Evolution and Piece Them Together
+> #### Use Computer Vision to Explore Darwin's Own "Excised" Notes on Evolution and Piece Them Together
 
-##Hackathon Findings
+## Hackathon Findings
 
 The DarWIN team continues to work on finding matches. [insert additional info here]
 
-##Hackathon Projects
+## Hackathon Projects
 
 * [Team DarWIN machine learning functions](https://github.com/HackTheStacks/TeamDarWin-darwin-cluster)
 * [Darwin cluster ML](https://github.com/HackTheStacks/darwin-cluster)
@@ -14,7 +14,7 @@ The DarWIN team continues to work on finding matches. [insert additional info he
 * [Darwin viewer mobile](https://github.com/HackTheStacks/darwin-viewer-mobile)
 * [Team presentation](https://docs.google.com/presentation/d/1UTmFRhRUZX39BidE1qS52Vgtm6KRH3L51piaHyVcK8c/edit?usp=sharing)
 
-##Background
+## Background
 
 The digital-images repository of the [Darwin Manuscripts Project](http://www.amnh.org/our-research/darwin-manuscripts-project) at AMNH currently holds 25,540 high-resolution digitized images of Charles Darwin's hand-written scientific papers. These include the loose notes that constitute the raw material out of which Darwin wrote _On the Origin of Species_ as well as his 15 other books devoted to solving the riddle of evolution. Many of these digitized images are fragments of no more than one or two pages.
 
@@ -31,7 +31,7 @@ The ultimate goal is to digitally reassemble Darwin's notes to understand the ch
 
 ---
 
-##Solutions
+## Solutions
 
 At a minimum, we think the simplest deliverable would be producing two lists of image file names: (1) all saw-toothed images found in the repository and (2) all matches of saw-toothed fragments. Overall the potential solutions we are looking for:
 
@@ -43,7 +43,7 @@ At a minimum, we think the simplest deliverable would be producing two lists of 
 
 ---
 
-##Resources
+## Resources
 
 The Darwin Manuscript Project (DMP) website is located at http://www.amnh.org/our-research/darwin-manuscripts-project. The original manuscripts are mainly located at Cambridge University Library, with which DMP has been collaborating over the past decade. Each scanned image has a unique file name, which is coordinated with a database record in Darbase, the project's MySQL database. The Darbase records include XML transcriptions of the manuscripts. The image files are jpegs about 2MB in size; each has a 2" ruler in the image for scale. The images and XML text data will be available at the hackathon via an external hard drive. _**If you have a Mac, you will need the NTFS for Mac software in this repository in the data directory for this challenge to access the hard drive!**_
 
