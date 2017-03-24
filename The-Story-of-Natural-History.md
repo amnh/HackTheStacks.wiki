@@ -1,6 +1,6 @@
-> ####Create A Narrative that Answers the Question: "What is Natural History?"
+> #### Create A Narrative that Answers the Question: "What is Natural History?"
 
-##Hackathon Findings
+## Hackathon Findings
 
 This challenge was selected by the Brown Scholars team, but no professional technologists chose to pursue this open ended challenge. It may be worth considering why it wasn't chosen by other hackathon participants. Some speculations for lack of interest include: 
 
@@ -9,11 +9,11 @@ This challenge was selected by the Brown Scholars team, but no professional tech
 
 If more design/storytelling focused challenges of this type are considered valuable to experiment with it may be that another type of innovation event should be pursued - perhaps an "artathon" or "designathon" style event where more traditionally creative professionals could be recruited (video editors, writers, transmedia specialists, graphic designers, subject matter experts).
 
-##Hackathon Projects
+## Hackathon Projects
 
 * Climate Change Choose Your Own Adventure
 
-##Background
+## Background
 
 People often wonder at all the things they can learn about at natural history museums, but don't necessarily have an understanding of what the study of natural history is all about. What can you make that will communicate to others what natural history is, and include all of the scientific, research, and educational disciplines that relate to it?
 
@@ -29,7 +29,7 @@ Here is an example of a similar storytelling challenge posed by NASA - "Why We E
 
 ---
 
-##Solutions
+## Solutions
 
 One particularly great recent example of a narrative that highlights the study of the natural sciences at the museum is the Shelf Life series of videos: http://www.amnh.org/shelf-life
 
@@ -52,7 +52,7 @@ Some possible solutions might be:
 
 ---
 
-##Resources
+## Resources
 
 * [AMNH Research](http://www.amnh.org/our-research): Every area of study at the museum is listed here in the "Our Research" section of amnh.org, and you can explore each of those sections in depth to learn more.
 * [AMNH Press Center](http://www.amnh.org/about-the-museum/press-center/(category)/science/(year)/any): Our Press Center publishes all the latest discoveries and learnings from our studies.
