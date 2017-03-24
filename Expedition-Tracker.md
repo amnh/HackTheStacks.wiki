@@ -1,6 +1,6 @@
 > #### Build an ArchivesSpace Integrated Tool to Track/Manage Fieldnotes & Expedition Media
 
-##Hackathon Findings
+## Hackathon Findings
 
 Three creative projects proved that the general concept is doable. In future Hackathons, work closely with teams to define the scope of the problem and the needs of the client more clearly. Since the event, we determined that this project is worth pursuing in greater depth, possibly as a pre-accessioning tool to capture metadata for future (EAC) harvesting--will apply for grant funding (NEH). Must conduct a user needs and interface analysis. 
 
@@ -42,16 +42,16 @@ One such system, which is open source and becoming a standard for archival colle
 
 ### Stories:
 
-####As a Creator
+#### As a Creator
 I would like to have a place to record basic information about the field documentation I have generated on expedition and note where it exists today.
 
-####As an Archivist
+#### As an Archivist
 I would like a place to record expedition and related documentation metadata that will feed into the two systems that we use: ArchivesSpace for physical material descriptions and xEAC for the intellectual description of Creator and Expedition. 
 
-####As an Archivist 
+#### As an Archivist 
 I would like a place to be able to track what work has been done on the materials, if the materials have been digitized, and where they can be found. 
 
-####As a User 
+#### As a User 
 I would like to report on items with Expedition Tracker tag in any ArchivesSpace repository and to be able to download the results.
 
 --- 
@@ -59,46 +59,46 @@ I would like to report on items with Expedition Tracker tag in any ArchivesSpace
 ### Fields Needed:
 * Please use DACS data standard (in Resources below)
 
-####**Expedition/What**
+#### **Expedition/What**
 * Autocomplete from xEAC if already existing
 * Offer "did you mean this ___" suggestions based on xEAC data, if possible
 * Data field: Agent > Corporate Entity
 
-####**Dates/When**
+#### **Dates/When**
 * [1923 or 1923-1933]
 * Data field: Resource > Dates (can expand to 'Begin' and 'End')
 
-####**Creator/Who**
+#### **Creator/Who**
 * Autocomplete from xEAC if already existing
 * Offer "did you mean this ___" suggestions based on xEAC data, if possible
 * Data field: Agent > Person
 
-####**Local/Where**
+#### **Local/Where**
 * Use Getty, Thesaurus of Geographic Names 
 * Data field: Subjects
 
-####**Notes/Why**
+#### **Notes/Why**
 * Free text would like to suggest recording funder, expedition goals, additional participants
 * Data field: Resource > Notes > General
 
-####**Name of Item**
+#### **Name of Item**
 * Title of object or collection
 * Data field: Resource > Title
 
-####**Description of Media**
+#### **Description of Media**
 * May need to provide a pick list
 * Data field: Resource > Notes > Physical Description
 * **Born-digital/Digitized? If so, where?**
 * Data field: Resource > Notes > Physical Characteristics and Technical Requirements
 
-####**Current Location/Status of Item**
+#### **Current Location/Status of Item**
 * Provenance
 * Data field: Resource > Notes > General
 * State if part of a larger collection
 * Data field: Resource > Notes > Related Material
 
 
-###**Save**
+### **Save**
 Save should write to ArchivesSpace "Expedition Tracker" repository and generate a XML file for xEAC if there are new records being created for expeditions or creators of field notes.
 
 ---
