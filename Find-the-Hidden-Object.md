@@ -1,16 +1,16 @@
-> ####Use Computer Vision, Shape and Object Recognition to Tag Images with Richer Metadata
+> #### Use Computer Vision, Shape and Object Recognition to Tag Images with Richer Metadata
 
-##Hackathon Findings
+## Hackathon Findings
 
 The Hackathon team created a solution that could recognize like objects and suggest matches in the Museum's Library Image Database, Digital Special Collections (Omeka). 
 
 _The solution regarding the object matching was impressive.  Going farther with this challenge could address the rich opportunity to link thousands of artifact images in the ethnology collections with thousands of expedition photos in the Library. To create a solution that would meet this potential, future attempts at creating this bridge would incorporate additional key elements for the Hackathon team such as a more comprehensive discussion regarding expeditions and related collections, as well as defining each data field within Digital Special Collections, which would help capture more access points from which to find relationships. This would allow for more widely applicable solutions more representative of the collections. Future events might solve this issue by incorporating 2 presentations, a brief first challenge introduction to the entire participant group, followed by a second more detailed presentation, with Q&A, to the participants who selected the challenge, highlighting access points within the image records and an explanation of how missing data could be found using other various fields as clues to greater context._
 
-##Hackathon Projects
+## Hackathon Projects
 
 * [Image ArtifCats](https://github.com/HackTheStacks/ImageArtifcats) and its [presentation](https://docs.google.com/presentation/d/1kuj-l0sENOyYHcobQ6fzM0OtamjIBFHsZnV6shHZh_g/edit?usp=sharing)
 
-##Background
+## Background
 
 [Digital Special Collections (Omeka)](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#digital-special-collections-omeka) is an ongoing effort to provide Museum staff, researchers, and the general public with access to the rich Photographic Collection in the Museum's Library of over a million images. More than 20,000 images are currently cataloged and public, with more added each week and assigned to 15 named collections, thus far, and a larger general collection. There are images from all of the topics in the natural sciences including ethnology.
 
@@ -30,7 +30,7 @@ The Anthropology Collections Database has images of many of the same items for w
 
 ---
 
-##Solutions
+## Solutions
 
 * _**Vision match human assisted training system.**_ Use computer vision to recognize objects for which there is no data in Omeka and suggest possible matches for object name, material, design, or technique and utilize the data available. Allow a human to indicate actual matches.
 
@@ -40,7 +40,7 @@ The Anthropology Collections Database has images of many of the same items for w
 
 ---
 
-##Resources
+## Resources
 
 * [Digital Special Collections (Omeka)](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#digital-special-collections-omeka)
 * [Starting matched data set](https://github.com/amnh/HackTheStacks/blob/master/challenges/Find_The_Hidden_Object/data/Find_the_Hidden_Object_Data_Set.csv)
