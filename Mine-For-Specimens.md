@@ -1,15 +1,15 @@
-> ####Discover and Dynamically Create Reference Links Between Publications and Catalogued Specimens
+> #### Discover and Dynamically Create Reference Links Between Publications and Catalogued Specimens
 
-##Hackathon Findings
+## Hackathon Findings
 
 [insert additional info here]
 
-##Hackathon Projects
+## Hackathon Projects
 
 * [Mine For Specimens](https://github.com/HackTheStacks/MineForSpecimens) and its [presentation](https://drive.google.com/file/d/0B8Sjuj-f1dl7OFRxTDVNc25Ydms/view?usp=sharing)
 * [Mine the Catalog Cards](https://github.com/HackTheStacks/MineTheCatalogCards) and its [presentation](https://docs.google.com/presentation/d/1ZYIRsSaRAdm22DAZs9Z1OrCzC9yxe_z5J99md7rfOeg/edit?usp=sharing)
 
-##Background
+## Background
 
 Currently there is no easy way to link AMNH science publications in our DSpace Digital Library (http://digitallibrary.amnh.org/handle/2246/5) to specimens (Latin name and catalog number) in our research collections. We would like a solution to dynamically create bibliography that would match references to publications to specimens (Latin name and catalog number) in our collection database (platform = KE EMu (http://www.kesoftware.com/).
 
@@ -19,7 +19,7 @@ There are also images of our specimens in our Scientific Publications.  Could im
 
 ---
 
-##Solutions
+## Solutions
  
 * _**Extract specimen numbers/names from digitized Scientific Publications.**_ Find known specimen numbers and names in the text of [scientific publications]](http://digitallibrary.amnh.org/handle/2246/5), match them to corresponding specimens (Latin name and catalog number) in our collections database, and output a bibliography in XML format that could be imported into the bibliography module in KE Emu. For the schema for Bibliography Module in the documents folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/documents). For a list of  specimens (Latin name and catalog number) in our collections database, see the documents folder for this project - https://github.com/amnh/HackTheStacks/tree/master/challenges/Mine_For_Specimens/documents).  Please note that for IZ (Invertebrate Zoology), we do not have a list of specimens, however, the Barcode Labels for specimen records include the following prefixes: AMNH_PBI 01234567, AMNH_ENT 01234567, PBI_OON 01234567, AMNH_IZC 01235467, AMNH_ARA 01235467, AMNH_HYM 01235467
 Note for these: In the text portion of the pub, they are likely to be found 1 time with the range of numbers following. 
@@ -35,7 +35,7 @@ AMNH_HYM 00000001 - 00002341
 
 ---
 
-##Resources
+## Resources
 
 * All our Scientific Publications can be found in our DSpace Digital Library at this link: http://digitallibrary.amnh.org/handle/2246/5
 
