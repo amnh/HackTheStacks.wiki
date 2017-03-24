@@ -1,25 +1,25 @@
 > #### Use the Museum's Library and Special Collections to Create Engaging Experiences
 
-##Hackathon Findings
+## Hackathon Findings
 
-#Lessons Learned
+# Lessons Learned
 * Interesting to see how VR might be used
 * QR_iousities is something we are interested in using 
 
-#QR_iousities
+# QR_iousities
 * We are interested in investigating how we can start to leverage QR_iousities in upcoming exhibits as a library service
 * Also thinking of it for use in the new library space. 
 * Plan to introduce it to other departments to see if they can help us implement it
 * Giving it a forked github page for further development
 
  
-##Hackathon Projects
+## Hackathon Projects
 
 * [QR_iousities](https://github.com/HackTheStacks/qr_iousities) and its [demo and presentation](https://drive.google.com/drive/folders/0B-KBtZjrF1GxYzEzbUlXa0hzRTA)
 * [My Curator](https://github.com/HackTheStacks/my-curator), [its iOS app](https://github.com/HackTheStacks/my-curator-ios) and [presentation](https://prezi.com/qbr1hzyi2z2a/my-curator/?utm_campaign=share&utm_medium=copy)
 * [Butterfly Effect](https://github.com/HackTheStacks/ButterflyEffect) and its [presentation](https://www.dropbox.com/s/16d7290hax7qzpj/Butterfly%20Effect%20Presentation%20v1.pptx?dl=0) and [demo](https://www.youtube.com/watch?v=FmiIt2Jo9Ms)
 
-##Background
+## Background
 
 The Museum's Library and Special Collections tells the story of the museum. We manage rare books, personal paper and research collections, over a million photos, scientific artwork, and exhibition tools and objects which tell the story of the creation of the dioramas and museum displays. Our memorabilia collection is often considered "the museum of the museum", and like our other special collections it usually connects with other spaces in the museum.
 
@@ -31,7 +31,7 @@ Many people don't know the museum has always had a library and that it is a part
 
 ---
 
-##Solutions
+## Solutions
 
 * _**Dive into a Rare Book.**_ Help us connect a visitor who is looking at a rare book on display with the complete digitized book on BHL, allowing them to take in more context and allowing them to view the rest of the book.
 
@@ -43,11 +43,11 @@ Many people don't know the museum has always had a library and that it is a part
 
 ---
 
-##Resources
+## Resources
 
-###Dive into a Rare Book - Gessner: The Father of Modern Zoology
+### Dive into a Rare Book - Gessner: The Father of Modern Zoology
 
-Approximately 200 years before Linnaeus, Konrad Gessner (1516-1565) attempted to classify all known animals and this book is his resulting work. 
+Approximately 200 years before Linnaeus, Conrad Gessner (1516-1565) a.k.a. Konrad Gesner, attempted to classify all known animals and this book is his resulting work. 
 
 We rarely open our copy of Gessner's 1551 "_Conradi Gesneri medici Tigurini Historiæ animalium Lib. I. de quadrupedibus uiuiparis_" as it is the earliest original binding in our collection. The library would like to be able to display the closed book to the public someday and would like connect visitors with a version of the book which has been scanned and is available in the Biodiversity Heritage Library.
 
@@ -61,7 +61,7 @@ We rarely open our copy of Gessner's 1551 "_Conradi Gesneri medici Tigurini Hist
 
 ---
 
-###Library in your Pocket - Central Asiatic/Third Asiatic Expedition Sweater
+### Library in your Pocket - Central Asiatic/Third Asiatic Expedition Sweater
 
 Dive deeper into something in our exhibit cases or throughout the museum by using library resources! We have records for items in the library and we would like to connect them to items displayed with objects/specimens in the public halls. Allow people to play onsite or at home!
 
@@ -78,7 +78,7 @@ _**Sweater worn during the Third Asiatic Expedition, pictured in staff photo top
 
 ---
 
-###Other Resources:
+### Other Resources:
 
 * [Library Catalog (Sierra)](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#library-catalog-sierra)
 * [Digital Special Collections (Omeka)](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets#digital-special-collections-omeka)
