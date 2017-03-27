@@ -4,6 +4,9 @@
 
 The idea of using computer vision and machine learning to detect and match edges of manuscript fragments has been fully proven! The DarWIN team continues to work on finding matches and has formed a Special Interest Group working directly with the Darwin Manuscripts Project at the museum.
 
+* ["How Darwin Evolved: 25,540 Paper Fragments Tell the Story" - The New York Times](https://www.nytimes.com/2017/03/13/arts/design/charles-darwin-research-notes-hackers-project.html)
+* ["Piecing Together Charles Darwin's evolution" - CBC](http://www.cbc.ca/radio/popup/audio/listen.html?autoPlay=true&mediaIds=905825347615)
+
 ## Hackathon Projects
 
 * [Team DarWIN machine learning functions](https://github.com/HackTheStacks/TeamDarWin-darwin-cluster)
