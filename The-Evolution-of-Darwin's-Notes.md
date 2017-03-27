@@ -2,7 +2,7 @@
 
 ## Hackathon Findings
 
-The DarWIN team continues to work on finding matches and has formed a Special Interest Group working directly with the Darwin Manuscripts Project at the museum.
+The idea of using computer vision and machine learning to detect and match edges of manuscript fragments has been fully proven! The DarWIN team continues to work on finding matches and has formed a Special Interest Group working directly with the Darwin Manuscripts Project at the museum.
 
 ## Hackathon Projects
 
