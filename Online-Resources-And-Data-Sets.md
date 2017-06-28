@@ -12,7 +12,7 @@ Sierra is the online catalog for all analog library media. It contains *descript
  
   * [**Sierra REST API documentation: Models, schema, and parameters**](https://sandbox.iii.com/docs/Content/zReference/operations.htm)
   * [**Sierra REST API documentation: REST resource objects**](https://sandbox.iii.com/docs/Content/zReference/resources.htm)
-  * [AMNH Sierra API] (https://libcat1.amnh.org/iii/sierra-api/swagger/index.html)
+  * [AMNH Sierra API](https://libcat1.amnh.org/iii/sierra-api/swagger/index.html)
   * [Sierra developer portal](https://developer.iii.com)
 
 --- 
@@ -31,9 +31,9 @@ Omeka contains *digitized images* and *catalog numbers* from the library's vast 
 DSpace is a digital repository for *AMNH publications such as scientific publications, Annual Reports, and other documents*. It also includes some *research data sets, manuscripts and dissertations* from the Richard Gilder Graduate School. There is duplication of metadata from [[Sierra|https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#library-catalog-sierra]], the Library's catalog. It can possibly be used for keyword search of OCR text for relevant hits. This could borrow from the results display made for [Snippet Search](https://github.com/amnh/HackTheStacks/wiki/Snippet-Search) to highlight the best matches. Publication covers may be used as graphic representations. Images may be searched based on their captions.
 
 * [AMNH DSpace Digital Repository](http://digitallibrary.amnh.org/)
-* [DSpace REST API Documentation](https://wiki.duraspace.org/display/DSDOC5x/REST+API)
+* [**DSpace REST API Documentation**](https://wiki.duraspace.org/display/DSDOC5x/REST+API)
 * [AMNH DSpace Digital Repository REST API](https://digitallibrary.amnh.org/rest)
-* [AMNH DSpace OAI Documentation](https://wiki.duraspace.org/display/DSDOC5x/OAI)
+* [**AMNH DSpace OAI Documentation**](https://wiki.duraspace.org/display/DSDOC5x/OAI)
 * [DSpace Open Archives Initiative Harvesting](http://digitallibrary.amnh.org/oai/request?verb=Identify)
 
 ---
