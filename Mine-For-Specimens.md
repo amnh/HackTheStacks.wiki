@@ -2,7 +2,7 @@
 
 ## Hackathon Findings
 
-[Article "Text Mining For Museum Specimen Identifiers"](http://rossmounce.co.uk/2015/05/19/text-mining-for-museum-specimen-identifiers/)
+Article: ["Text Mining For Museum Specimen Identifiers"](http://rossmounce.co.uk/2015/05/19/text-mining-for-museum-specimen-identifiers/)
 
 ## Hackathon Projects
 
