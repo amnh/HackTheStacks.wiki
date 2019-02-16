@@ -7,7 +7,7 @@
 
 ---
 
-Held on November 18th to 20th, 2016 at the [American Museum of Natural History](http://www.amnh.org/), the **Hack The Stacks** challenge was a 24 hour solution-building event produced by [AMNH's BridgeUp: STEM](http://www.amnh.org/learn-teach/adults/bridgeup-stem), an educational initiative focused on the intersection of computer science and science with [an after-school program for high school girls](http://www.amnh.org/learn-teach/grades-9-12/bridgeup-stem/brown-scholars) and underrepresented middle schoolers and the awarding of [annual fellowships](http://www.amnh.org/learn-teach/adults/bridgeup-stem/helen-fellowship) to women scientists to pursue their research at the museum.
+Held on November 18th to 20th, 2016 at the [American Museum of Natural History](http://www.amnh.org/), the **Hack The Stacks** challenge was a 24 hour solution-building event produced by [AMNH's BridgeUP: STEM](https://www.amnh.org/learn-teach/bridgeup-stem), an educational initiative focused on the intersection of computer science and science with [an after-school program for high school girls](http://www.amnh.org/learn-teach/grades-9-12/bridgeup-stem/brown-scholars) and underrepresented middle schoolers and the awarding of [annual fellowships](http://www.amnh.org/learn-teach/adults/bridgeup-stem/helen-fellowship) to women scientists to pursue their research at the museum.
 
 ![](https://github.com/amnh/HackTheStacks/blob/master/images/winners.jpg)
 _**The winning project teams posing with 3D printed busts of museum founder Albert Bickmore**_
