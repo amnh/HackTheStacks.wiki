@@ -1,5 +1,3 @@
-![](https://github.com/amnh/HackTheStacks/blob/master/images/hack-the-stacks_hackathon-2016_body_large.png)
-
 ### [Challenges](https://github.com/amnh/HacktheStacks/wiki/Challenges)
 
 * [**AMNH API Portal**](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal)
@@ -14,3 +12,5 @@
 * [**The Story of Natural History**](https://github.com/amnh/HackTheStacks/wiki/The-Story-of-Natural-History)
 
 ### [Online Resources And Data Sets](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets)
+
+![](https://github.com/amnh/HackTheStacks/blob/master/images/hack-the-stacks_hackathon-2016_body_large.png)
