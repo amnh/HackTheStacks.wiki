@@ -1,9 +1,7 @@
 ## Welcome To The Hack The Stacks Challenge Wiki!
 
-* [Challenges](https://github.com/amnh/HacktheStacks/wiki/Challenges)
 * [Hackathon Project Repositories](https://github.com/HacktheStacks)
 * Video demonstrations of Hack The Stacks projects _coming soon_
-* [Online Resources And Data Sets](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets)
 * [Code of Conduct](https://github.com/amnh/HacktheStacks/blob/master/README.md)
 * [2016 infographic](https://github.com/amnh/HackTheStacks/blob/master/documents/amnh_infographic20170111.pdf)
 
