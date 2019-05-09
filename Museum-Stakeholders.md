@@ -1,3 +1,4 @@
+The Museum researchers and staff below are the owners of the challenges that have been compiled for this year's hackathon. Click on any of the names below to learn more about their work!
 
 * [**Tom Baione**](https://github.com/amnh/HacktheStacks/wiki/Tom_Baione)
 * [**Mai Reitmeyer**](https://github.com/amnh/HacktheStacks/wiki/Mai_Reitmeyer)
