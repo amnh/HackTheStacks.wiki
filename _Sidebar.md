@@ -13,4 +13,12 @@
 
 ### [Online Resources And Data Sets](https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets)
 
+### [Museum Stakeholders](https://github.com/amnh/HacktheStacks/wiki/Museum-Stakeholders)
+
+* [**Brian Abbott**](https://github.com/amnh/HacktheStacks/wiki/Brian-Abbott)
+* [**Vivian Trakinski**](https://github.com/amnh/HacktheStacks/wiki/Vivian-Trakinski)
+* [**Carter Emmart**](https://github.com/amnh/HacktheStacks/wiki/Carter-Emmart)
+
+### [Home](https://github.com/amnh/HacktheStacks/wiki)
+
 ![](https://github.com/amnh/HackTheStacks/blob/master/images/hack-the-stacks_hackathon-2016_body_large.png)
